@@ -29,6 +29,8 @@ Kosken rivi on muotoa `(nimi, joen kilometri, taso, ohje)`. Tasot: `carry` = kan
 
 Jokaisella koskella on lisäksi rivi `NAYTTO`-listassa, samassa järjestyksessä: `(maihinnousun tai kosken alun km, kosken lopun km, lyhyt ohje)`. Seuraavan kosken näyttö laskee matkan ensimmäiseen kilometriin, joten merkitse se mieluummin liian aikaiseksi kuin liian myöhäiseksi. Jos lisäät kosken, lisää rivi molempiin listoihin.
 
+Vedenkorkeuden linkit ovat jokaisen joen `build.py`:n `VESI`-listassa. Ensimmäinen aukeaa kartan Vedenkorkeus-napista. Etusivun linkki on erikseen tiedostossa `index.html`.
+
 Karvianjoen, Vantaanjoen ja Mustijoen `build.py` korvaa `pohja.html`:n Keravanjoki-tekstejä omillaan (`rp(...)`). Jos muutat niitä tekstejä pohjassa, päivitä myös korvaukset. Muuten skripti pysähtyy virheeseen.
 
 ## Turvallisuus

@@ -6,7 +6,7 @@
 #map{flex:1;height:100%;background:#1d2a22}#side{width:340px;height:100%;overflow:auto;background:#fff;padding:18px}
 h1{font-size:22px;line-height:1.15;margin:0 0 6px}h2{font-size:15px;margin:20px 0 6px}p{margin:0 0 8px}
 button{font:inherit;color:inherit;cursor:pointer}.row{display:flex;gap:10px;width:100%;min-height:40px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid #e3e8ea;padding:7px 2px}
-.row:hover,.row:focus-visible{background:#eef6f8}.row span:nth-child(2){flex:1}.km{color:#50626c;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row:hover,.row:focus-visible{background:#eef6f8}.row span:nth-child(2){flex:1}a.row{color:#0b5fa5;font-weight:600}.km{color:#50626c;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bar{width:26px;height:7px;border-radius:4px;border:1px solid #0008;flex:none}.dot{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0008;flex:none}
 .small{font-size:13px;color:#50626c}.pin{display:grid;place-items:center;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 5px #000a;color:#fff;font:700 13px system-ui}
 .kmm{background:#fff;color:#111;border-radius:9px;font:700 12px system-ui;text-align:center;line-height:18px;box-shadow:0 1px 4px #000a;white-space:nowrap}
@@ -23,6 +23,7 @@ button{font:inherit;color:inherit;cursor:pointer}.row{display:flex;gap:10px;widt
 <aside id="side"><h1>Keravanjoki</h1><p>Ridasjärven lähtörannalta Vanhankaupunginlahdelle on kartan mukaan <b id="tot"></b>. Paina osuutta tai koskea, niin kartta siirtyy siihen. Rannat, taukopaikat ja kilometrit tulevat näkyviin, kun zoomaat lähemmäs.</p>
 <h2>Osuudet</h2><div id="segs"></div><h2>Kosket ja padot</h2>
 <p class="small"><span style="color:#d3202a">●</span> kanna ohi &nbsp;<span style="color:#e07a00">●</span> vaikea, tarkista rannalta &nbsp;<span style="color:#13863f">●</span> laskettava</p><div id="raps"></div>
+<h2>Vedenkorkeus nyt</h2><div id="vesi"></div><p class="small">Sivulla sininen viiva on vedenkorkeus ja vaaleansininen alue ennuste. Harmaa viiva on tavallinen taso, jos se näkyy. Kun vettä on tavallista vähemmän, kosket ovat kivisempiä. Kun vettä on paljon enemmän, virta on kovempi ja kosket vaarallisempia. Lähde: Suomen ympäristökeskus, vesi.fi.</p>
 <h2>Muista</h2><p class="small">Sijainnit ovat suuntaa antavia. Kun painat Näytä sijaintini, kartta kertoo myös matkan seuraavalle koskelle alavirtaan. Kaatuneet puut, vedenkorkeus ja patotyöt eivät näy kartalla. Satelliittikuva vaatii verkkoyhteyden, joten vie GPX-tiedosto puhelimen karttasovellukseen ennen lähtöä.</p>
 <p class="small">Koskitiedot: VHVSY, Virkisty Keravanjoella 2025. Joki ja kohteet: © OpenStreetMapin tekijät.</p></aside><div id="next" role="status" hidden></div><div id="msg" role="status"></div><button id="t">Kosket ja osuudet</button>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -49,6 +50,7 @@ A.bridges.forEach(b=>L.circleMarker(b.p,{radius:4,color:'#111',weight:1.5,fillCo
 const dot=(k,t)=>'<span style="color:'+S[k][0]+'">●</span> '+t;
 L.control.layers({'Satelliitti':sat,'Kartta':topo},{'Paikannimet ja tiet':names,'Joki ja kilometrit':G.river,'Kosket ja padot':G.rap,[dot('ranta','Rantautumispaikat')]:G.ranta,[dot('tauko','Laavut ja tulipaikat')]:G.tauko,[dot('juna','Juna-asemat')]:G.juna,[dot('uinti','Uimapaikat')]:G.uinti,[dot('palvelu','Kaupat, ruoka, WC')]:G.palvelu,[dot('nahta','Nähtävyydet')]:G.nahta,[dot('park','Pysäköinti')]:G.park,'Sillat':G.bridges,'Suojelualueet':G.areas},{collapsed:innerWidth<1000}).addTo(map);
 const row=(a,b,c,f)=>{const e=document.createElement('button');e.className='row';e.innerHTML=a+'<span>'+h(b)+'</span><span class="km">'+c+'</span>';e.onclick=()=>{$('side').classList.remove('o');f()};return e};
+A.vesi.forEach(([n,u])=>{const a=document.createElement('a');a.className='row';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=n;$('vesi').append(a)});
 $('tot').textContent='noin '+Math.round(A.total)+' km';
 A.segs.forEach(s=>$('segs').append(row('<span class="bar" style="background:'+s.c+'"></span>',s.t,Math.round(s.k)+' km',()=>map.fitBounds(s.l.getBounds(),{padding:[30,30]}))));
 A.rap.forEach((r,i)=>$('raps').append(row('<span class="dot" style="background:'+RC[r.l]+'"></span>',(i+1)+'. '+r.n,'km '+n1(r.km),()=>{G.rap.addTo(map);map.setView(r.p,17);r.m.openPopup()})));
@@ -56,7 +58,7 @@ $('t').onclick=()=>$('side').classList.toggle('o');
 map.on('zoomend',()=>$('map').classList.toggle('far',map.getZoom()<12));
 map.fitBounds(L.latLngBounds(A.segs.flatMap(s=>s.g)),{padding:[20,20]});$('map').classList.toggle('far',map.getZoom()<12);
 // Takaisin joen valintaan
-{const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div'),a=L.DomUtil.create('a','back',d);a.href=location.protocol==='file:'?'https://frendiseveri.github.io/melontakartat/':'./';a.textContent='← Valitse joki';L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);const e=c.getContainer();e.parentNode.prepend(e)}
+{const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div'),a=L.DomUtil.create('a','back',d);a.href=location.protocol==='file:'?'https://frendiseveri.github.io/melontakartat/':'./';a.textContent='← Valitse joki';const w=L.DomUtil.create('a','back',d);w.href=A.vesi[0][1];w.target='_blank';w.rel='noopener';w.textContent='Vedenkorkeus';d.style.cssText='display:flex;gap:8px';L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);const e=c.getContainer();e.parentNode.prepend(e)}
 // Seuraava koski: sijainti joen kilometreiksi ja matka maihinnousukohtaan (r.a), ei kosken keskelle
 const LINE=[],CUM=[0];A.segs.forEach(s=>s.g.forEach(p=>{const q=LINE[LINE.length-1];if(q&&q[0]===p[0]&&q[1]===p[1])return;if(q)CUM.push(CUM[CUM.length-1]+map.distance(q,p));LINE.push(p)}));
 const onRiver=q=>{let d=1e12,m=0;const k=Math.cos(q[0]*Math.PI/180);for(let i=1;i<LINE.length;i++){const a=LINE[i-1],b=LINE[i],x=(b[1]-a[1])*k,y=b[0]-a[0],l=x*x+y*y,t=l?Math.max(0,Math.min(1,((q[1]-a[1])*k*x+(q[0]-a[0])*y)/l)):0,p=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],e=map.distance(q,p);if(e<d){d=e;m=CUM[i-1]+t*(CUM[i]-CUM[i-1])}}return{d,km:m/1000}};

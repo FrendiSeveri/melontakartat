@@ -103,7 +103,9 @@ def seg(a,b):
     i,p=at(a);j,q=at(b);return [p]+[[round(x,6),round(y,6)] for x,y in P[i+1:j+1]]+[q]
 END=CUM[-1]/1000
 segs=[dict(t=t,c=c,g=seg(a,b),k=b-a) for t,c,a,b in[("Karvia–Jylli (ei suunnitelmassa)","#ffffff",0,32.9),("Päivä 1: Jylli–Santaniemi","#22e0ff",32.9,61.0),("Päivä 2: Santaniemi–Veneskoski","#ffe81f",61.0,84.1),("Päivä 3: Veneskoski–Majankoski","#ff9d2e",84.1,91.0),("Vaarallinen: Majankoski","#ff3d3d",91.0,91.8),("Majankoski–Inhottujärvi (ei suunnitelmassa)","#ffffff",91.8,END)]]
-data=dict(rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
+# Vedenkorkeuden mittausasemat (nimi, osoite). Ensimmäinen aukeaa kartan napista.
+VESI=[('Veneskoski', 'https://wwwi2.ymparisto.fi/i2/36/q3601000y/wqfi.html')]
+data=dict(vesi=VESI,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
 print('total',END,collections.Counter(o['c'] for o in pois),len(areas),len(bridges))
 e=html.escape
 g='<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Karvianjoki-kartta" xmlns="http://www.topografix.com/GPX/1/1">\n'

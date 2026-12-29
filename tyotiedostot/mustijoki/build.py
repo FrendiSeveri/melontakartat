@@ -112,7 +112,9 @@ def seg(a,b):
 END=CUM[-1]/1000
 segs=[dict(t=t,c=c,g=seg(a,b),k=b-a) for t,c,a,b in[("Latva–Kalkinkoski (ennen merkittyä reittiä)","#ffffff",0,13.5),("Kalkinkoski–Nummistenkoski","#22e0ff",13.5,35.4),("Nummistenkoski–Pornainen","#ffe81f",35.4,47.25),("Pornainen–Vekkoski","#ff9d2e",47.25,62.1),("Vekkoski–Brasaksen pato","#ff8df0",62.1,75.15),("Brasaksen pato–meri","#ffffff",75.15,END)]]
 CAR=[seg(a,b) for a,b in[(15.15,15.27),(19.3,19.4),(26.0,26.1),(27.46,27.71),(29.05,29.3),(35.38,35.6),(39.82,40.13),(44.33,44.71),(47.64,47.86),(54.56,54.76),(55.18,55.38),(62.1,62.22),(70.1,70.4),(75.15,75.32)]]
-data=dict(port=PORT,carry=CAR,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
+# Vedenkorkeuden mittausasemat (nimi, osoite). Ensimmäinen aukeaa kartan napista.
+VESI=[('Vekkoski, joen alaosa', 'https://wwwi2.ymparisto.fi/i2/19/q1900100y/wqfi.html'), ('Hirvihaara, joen yläosa', 'https://wwwi2.ymparisto.fi/i2/19/q1900400y/wqfi.html')]
+data=dict(vesi=VESI,port=PORT,carry=CAR,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
 print('total',END,len(rap),'port',len(PORT),collections.Counter(o['c'] for o in pois),len(areas),len(bridges))
 e=html.escape
 g='<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Mustijoki-kartta" xmlns="http://www.topografix.com/GPX/1/1">\n'

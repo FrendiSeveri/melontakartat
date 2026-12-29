@@ -150,7 +150,9 @@ def seg(a,b):
     i,p=at(a);j,q=at(b);return [p]+[[round(x,6),round(y,6)] for x,y in P[i+1:j+1]]+[q]
 END=CUM[-1]/1000
 segs=[dict(t=t,c=c,g=seg(a,b),k=b-a) for t,c,a,b in[("Erkylänjärvi–Hyvinkää (kapea latva)","#ffffff",0,21.95),("Hyvinkää–Nukari","#22e0ff",21.95,44.55),("Kanna: Nukarinkosket","#ff3d3d",44.55,46.1),("Nukari–Myllykoski","#ffe81f",46.1,57.05),("Kanna: Myllykoski","#ff3d3d",57.05,57.45),("Myllykoski–Vantaankoski","#ff9d2e",57.45,86.2),("Kanna: Vantaankoski","#ff3d3d",86.2,86.9),("Vantaankoski–Vanhankaupunginkoski","#ff8df0",86.9,102.9),("Kanna: Vanhankaupunginkoski","#ff3d3d",102.9,END)]]
-data=dict(port=PORT,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
+# Vedenkorkeuden mittausasemat (nimi, osoite). Ensimmäinen aukeaa kartan napista.
+VESI=[('Myllymäki, Vantaankosken vieressä', 'https://wwwi2.ymparisto.fi/i2/21/q2101220y/wqfi.html'), ('Ylikylä, Nurmijärvi', 'https://wwwi2.ymparisto.fi/i2/21/q2101500y/wqfi.html')]
+data=dict(vesi=VESI,port=PORT,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=[[n,at(n)[1]] for n in range(5,int(END)+1,5)],total=round(END,1))
 print('total',END,len(rap),'port',len(PORT),collections.Counter(o['c'] for o in pois),len(areas),len(bridges))
 e=html.escape
 g='<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Vantaanjoki-kartta" xmlns="http://www.topografix.com/GPX/1/1">\n'

@@ -122,7 +122,9 @@ dict(t="Lisäpäivä: Kerava–Tikkurila",c="#ff9d2e",g=seg(43.22,61.22)),
 dict(t="Tikkurila–Vanhankaupunginlahti",c="#ff7ae0",g=seg(61.22,74.33))]
 for s in segs:s['a']=0
 kms=[[n,at(n)[1]] for n in range(5,int(k(74.3))+1,5)]
-data=dict(rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=kms,total=k(74.33),lake=round(LK,1))
+# Vedenkorkeuden mittausasemat (nimi, osoite). Ensimmäinen aukeaa kartan napista.
+VESI=[('Hanala, Vantaa', 'https://wwwi2.ymparisto.fi/i2/21/q2101520y/wqfi.html')]
+data=dict(vesi=VESI,rap=rap,pois=pois,areas=areas,bridges=sorted(bridges,key=lambda b:b['km']),segs=segs,kms=kms,total=k(74.33),lake=round(LK,1))
 print('launch-outlet',LK,'total',data['total'],'pois',len(pois),'areas',len(areas),'bridges',len(bridges))
 import collections;print(collections.Counter(o['c'] for o in pois)); print([ (s['t'],round(sum(D(a,b) for a,b in zip(s['g'],s['g'][1:]))/1000,1)) for s in segs])
 esc=html.escape

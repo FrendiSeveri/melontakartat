@@ -1,0 +1,169 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T16:27:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 265949341,
+  "lat": 60.3636629,
+  "lon": 24.1668977,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Hiidenpirtin veneluiska"
+  }
+},
+{
+  "type": "node",
+  "id": 852886276,
+  "lat": 60.3758438,
+  "lon": 24.2392526,
+  "tags": {
+    "addr:city": "Vihti",
+    "addr:housenumber": "649",
+    "addr:postcode": "03400",
+    "addr:street": "Irjalantie",
+    "name": "Pääkslahti Caravan",
+    "tourism": "camp_site",
+    "website": "https://www.paakslahti.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 1488775415,
+  "lat": 60.4048599,
+  "lon": 24.2187616,
+  "tags": {
+    "amenity": "shelter",
+    "fireplace": "yes",
+    "name": "Vanhasalvo",
+    "shelter_type": "basic_hut",
+    "source": "http://www.laavu.org/kohde.php?id=1365",
+    "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "node",
+  "id": 3765714201,
+  "lat": 60.4289271,
+  "lon": 24.2040728,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Klubiravintola"
+  }
+},
+{
+  "type": "node",
+  "id": 6179745403,
+  "lat": 60.3738718,
+  "lon": 24.2365667,
+  "tags": {
+    "leisure": "slipway"
+  }
+},
+{
+  "type": "node",
+  "id": 8000946645,
+  "lat": 60.3919083,
+  "lon": 24.1559877,
+  "tags": {
+    "leisure": "firepit"
+  }
+},
+{
+  "type": "node",
+  "id": 8000946649,
+  "lat": 60.3780692,
+  "lon": 24.1852449,
+  "tags": {
+    "leisure": "firepit"
+  }
+},
+{
+  "type": "node",
+  "id": 8000946650,
+  "lat": 60.3798705,
+  "lon": 24.1839651,
+  "tags": {
+    "leisure": "firepit"
+  }
+},
+{
+  "type": "node",
+  "id": 8000946651,
+  "lat": 60.3792910,
+  "lon": 24.1841637,
+  "tags": {
+    "leisure": "firepit"
+  }
+},
+{
+  "type": "node",
+  "id": 10138396997,
+  "lat": 60.3970631,
+  "lon": 24.2059083,
+  "tags": {
+    "addr:street": "Peparintie",
+    "amenity": "shelter",
+    "fireplace": "yes",
+    "name": "Jokikunnan metsästäjien kota",
+    "operator": "Jokikunnan metsästäjät",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 373811617,
+  "center": {
+    "lat": 60.3720688,
+    "lon": 24.2374028
+  },
+  "tags": {
+    "name": "Varikkaan uimaranta",
+    "natural": "beach",
+    "sport": "swimming",
+    "tourism": "picnic_site"
+  }
+},
+{
+  "type": "way",
+  "id": 660046026,
+  "center": {
+    "lat": 60.3759176,
+    "lon": 24.2380941
+  },
+  "tags": {
+    "name": "Pääkslahden leirintäalue",
+    "tourism": "camp_site",
+    "website": "https://www.paakslahti.fi/"
+  }
+},
+{
+  "type": "way",
+  "id": 1082817641,
+  "center": {
+    "lat": 60.3630477,
+    "lon": 24.1658906
+  },
+  "tags": {
+    "addr:city": "Lohja",
+    "addr:housenumber": "922",
+    "addr:postcode": "09630",
+    "addr:street": "Turuntie",
+    "amenity": "restaurant",
+    "building": "retail",
+    "cuisine": "burger;barbecue",
+    "email": "hiidenvedengrilli@gmail.com",
+    "name": "Hiidenveden Grilli ja BBQ",
+    "opening_hours": "Mo-Tu off; We-Su 11:00-18:00",
+    "phone": "+358 9 461234",
+    "website": "https://hiidenvedenbbq.fi/"
+  }
+}
+
+  ]
+}

@@ -62,4 +62,7 @@ with ThreadPoolExecutor() as ex:
 print("\n".join(tulokset))
 if not any(t.startswith("VIRHE") for t in tulokset):
     etusivun_reitit()
+    r = subprocess.run([sys.executable, "-X", "utf8", "build.py"], cwd=TYO / "suunnitelmat", capture_output=True, text=True, encoding="utf-8")
+    if r.returncode:
+        sys.exit("VIRHE suunnitelmat:\n" + r.stderr)
 sys.exit(any(t.startswith("VIRHE") for t in tulokset))

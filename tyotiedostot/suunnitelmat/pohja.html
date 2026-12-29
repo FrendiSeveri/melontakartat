@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8">
+<!--MUISTIO--><title>Melontapäiväkirja</title><!--/--><!--JULKINEN--><title>Retkisuunnitelmat</title><!--/-->
+<!--MUISTIO--><meta name="claude:search" content="Melontapäiväkirja: 23 melontareitin alustavat retkisuunnitelmat ja omat muistiinpanot. Valitse reitti, katso päivämatkat, yöpaikat ja kannot reitin kuvasta ja kirjaa käynnistä keli, vedenkorkeus, arvosanat ja ajatukset. Paddling trip planner and trip log."><!--/-->
+<!--JULKINEN--><meta name="robots" content="noindex"><!--/-->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a20);--ink:light-dark(#10242c,#e6eff1);--dim:light-dark(#4b626c,#a3b8bf);--line:light-dark(#cfdadd,#2b4049);--soft:light-dark(#eef4f3,#14272f);--water:#12404f;--acc:light-dark(#c63f00,#ff8a4c);--btn:#c63f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Semi Condensed',Barlow,system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:34px}h2{font-size:28px;margin-bottom:14px}h3{font-size:21px}p{margin:0 0 10px;max-width:68ch}
+a{color:var(--acc)}.dim{color:var(--dim);font-size:15px}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.top{background:var(--water);color:#f2f8f8;padding-bottom:0}.top a{color:#ffd0b5}.top .dim{color:#bcd3d8}
+.pick{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0 20px}.pick label{flex:1 1 260px}
+label{display:block;font-weight:600;font-size:15px}
+input,select,textarea,button{font:inherit;font-size:16px;color:inherit}
+input,select,textarea{display:block;width:100%;min-height:46px;margin-top:4px;padding:9px 11px;border:1px solid light-dark(#8fa3ab,#4d666f);border-radius:6px;background:var(--bg);color:var(--ink);font-weight:400}
+textarea{min-height:92px;resize:vertical}
+button{min-height:46px;padding:8px 18px;border-radius:6px;border:1px solid currentColor;background:none;font-weight:600;cursor:pointer}
+button.p{background:var(--btn);border-color:var(--btn);color:#fff}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #ff9a5c;outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:end}.hero .tx{padding-bottom:28px;align-self:center}
+.hero h2{font-size:clamp(32px,4.6vw,48px);margin-bottom:6px}.hero p{font-size:18px}
+#kuva{display:block;width:100%;height:clamp(300px,44vw,470px)}#kuva text{font:600 14px Barlow,system-ui,sans-serif;fill:#fff;paint-order:stroke;stroke:#12404f;stroke-width:4px;stroke-linejoin:round}
+.tag{display:inline-block;padding:3px 12px;border-radius:99px;font-weight:600;font-size:15px;margin-bottom:12px;background:#fff;color:#10242c}
+.tag.varoen{background:#ffd34d}.tag.vaativa{background:#e0402c;color:#fff}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px;margin:0;padding:0;list-style:none}
+.days li{border-top:6px solid var(--c);padding-top:12px}.days .km{font:700 34px/1.1 'Barlow Semi Condensed',system-ui,sans-serif;margin:4px 0}
+.days ul{margin:8px 0 0;padding-left:20px}.days li li{border:0;padding:2px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}.two ul{margin:8px 0 0;padding-left:20px}
+.soft{background:var(--soft)}
+fieldset{border:0;padding:0;margin:0 0 22px}legend{font:700 21px 'Barlow Semi Condensed',system-ui,sans-serif;margin-bottom:10px;padding:0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+.star{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.star>span{font-weight:600}.star div{display:flex}.star button{min-height:44px;width:44px;padding:0;border:0;font-size:27px;line-height:1;color:light-dark(#9aabb1,#5c747d)}.star button.on{color:var(--acc)}
+#tahdet{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 32px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{border-top:1px solid var(--line);padding:18px 0}.note p{white-space:pre-wrap;overflow-wrap:anywhere}.note dl{display:flex;flex-wrap:wrap;gap:4px 20px;margin:8px 0}.note dl div{display:flex;gap:6px}.note dt{color:var(--dim)}.note dd{margin:0;font-weight:600}
+.msg{min-height:24px;font-weight:600;margin:0}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--dim)}td button{border:0;padding:0;min-height:44px;color:var(--acc);text-align:left;text-decoration:underline}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero .tx{padding-bottom:0}.x{display:none}td,th{padding-right:8px;font-size:15px}}
+</style></head><body>
+<header class="band top"><div class="in">
+<!--JULKINEN--><p><a href="./">← Kaikki melontakartat</a></p><!--/-->
+<!--MUISTIO--><h1>Melontapäiväkirja</h1><!--/--><!--JULKINEN--><h1>Retkisuunnitelmat</h1><!--/-->
+<div class="pick"><label for="reitti">Reitti<select id="reitti"></select></label><button id="ed" type="button">Edellinen</button><button id="se" type="button">Seuraava</button></div>
+<div class="hero"><div class="tx" id="alku"></div><svg id="kuva" role="img" aria-label="Reitin muoto, päivämatkat ja kannot"></svg></div>
+</div></header>
+<main>
+<section class="band"><div class="in"><h2>Alustava suunnitelma</h2><ol class="days" id="paivat"></ol><p class="dim" style="margin-top:18px">Ajat ovat arvioita. Ne on laskettu 3–4 km:n tuntivauhdilla, ja jokaiselle kannolle on varattu puolesta tunnista tuntiin. Tauot tulevat päälle.</p></div></section>
+<section class="band soft"><div class="in two"><div><h3>Kulku</h3><p id="kulku" style="margin-top:8px"></p><p id="linkit"></p></div><div><h3>Selvitä ennen lähtöä</h3><ul id="avoin"></ul></div><div><h3>Aina mukaan ja muistiin</h3><ul><li>Liivit kaikilla päällä koko ajan</li><li>Uittoköysi, paikkaussarja ja pumppu</li><li>Puhelin ja virtapankki vesitiiviisti</li><li>Reitti ja paluuaika jollekin kotiin</li><li>Sää- ja maastopalovaroitukset: ilmatieteenlaitos.fi</li></ul></div></div></section>
+<!--MUISTIO-->
+<section class="band" id="muistio"><div class="in"><h2>Omat muistiinpanot</h2>
+<p class="msg" id="yhteys" role="status">Avataan muistiinpanoja…</p>
+<div class="two"><div class="g"><label for="tila">Mitä tästä reitistä ajatellaan?<select id="tila"><option value="">Ei vielä päätetty</option><option>Haluan mennä</option><option>Suunnitteilla</option><option>Käyty</option><option>Ei meille</option></select></label></div>
+<label for="ideat">Ajatuksia ennen retkeä<textarea id="ideat" placeholder="Kuka lähtee, milloin, mitä pitää selvittää"></textarea></label></div>
+<p class="row" style="margin:12px 0 36px"><button id="tallennaIdeat" type="button" disabled>Tallenna ajatukset</button><span id="ideaMsg" class="dim" role="status"></span></p>
+<form id="lomake"><h3 id="lotsikko" style="margin-bottom:16px;font-size:25px">Kirjaa käynti</h3>
+<fieldset><legend>Reitti</legend><div class="g"><label for="pvm">Päivä<input type="date" id="pvm"></label><label for="osuus">Mitä melottiin?<input id="osuus" placeholder="Esim. Hartola–Haavistonniemi"></label><label for="ketka">Ketkä olivat mukana?<input id="ketka"></label></div>
+<label for="reittinote" style="margin-top:14px">Huomioita reitistä<textarea id="reittinote" placeholder="Kosket, kannot, kaatuneet puut, rantautumispaikat, yöpaikat"></textarea></label></fieldset>
+<fieldset><legend>Keli</legend><div class="g"><label for="saa">Sää<select id="saa"><option value="">Valitse</option><option>Aurinkoista</option><option>Puolipilvistä</option><option>Pilvistä</option><option>Sadekuuroja</option><option>Sateista</option><option>Ukkosta</option></select></label><label for="lampo">Lämpötila (°C)<input id="lampo" type="number" min="-30" max="40"></label><label for="tuuli">Tuuli<select id="tuuli"><option value="">Valitse</option><option>Tyyntä</option><option>Heikkoa</option><option>Kohtalaista</option><option>Kovaa</option></select></label><label for="vesi">Veden määrä<select id="vesi"><option value="">Valitse</option><option>Liian vähän</option><option>Vähän</option><option>Sopivasti</option><option>Paljon</option><option>Liikaa</option></select></label></div></fieldset>
+<fieldset><legend>Arvosanat</legend><p class="dim">Viisi tähteä on paras. Paina samaa tähteä uudelleen, niin arvosana poistuu.</p><div class="two" id="tahdet"></div></fieldset>
+<fieldset><legend>Ajatukset</legend><label for="ajatus">Mikä jäi mieleen?<textarea id="ajatus" placeholder="Paras hetki, mitä tekisit toisin, lähtisitkö uudelleen"></textarea></label></fieldset>
+<p class="row"><button class="p" id="tallenna" disabled>Tallenna käynti</button><button type="button" id="peru" hidden>Peru muokkaus</button><span id="msg" class="msg" role="status"></span></p></form>
+<h3 style="margin:36px 0 12px;font-size:25px">Tallennetut käynnit</h3><div id="kaynnit"></div>
+</div></section>
+<!--/-->
+<section class="band soft"><div class="in"><h2>Kaikki reitit</h2><table><thead><tr><th>Reitti</th><th>Suunnitelma</th><th class="x">Helsingistä linnuntietä</th><th>Meille</th><!--MUISTIO--><th>Oma arvio</th><!--/--></tr></thead><tbody id="kaikki"></tbody></table>
+<p class="dim" style="margin-top:18px">Suunnitelmat on tehty kartoista ja melontaoppaista, eikä niitä ole kokeiltu. Arvio on tehty puhallettavia veneitä ja 2–3 melojaa varten. Tarkista kosket, padot ja yöpaikat aina itse.</p></div></section>
+</main>
+<script>{
+const R=/*DATA*/;
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),pil=x=>String(Math.round(x*10)/10).replace('.',','),V=['#ffd34d','#ff8f8f','#7fe3f0'],SOP={hyva:'Sopii teille hyvin',varoen:'Sopii varauksin',vaativa:'Vaatii kokemusta'},LY={hyva:'Hyvin',varoen:'Varauksin',vaativa:'Kokeneille'};
+const M=!!$('muistio'),URL_=M?'https://frendiseveri.github.io/melontakartat/':'';
+let r=R[0],vaihdettu=()=>{},arvio=()=>'';
+$('reitti').innerHTML=R.map(o=>`<option value="${o.k}">${esc(o.n)}</option>`).join('');
+const kohta=km=>{const i=r.g.findIndex(p=>p[2]>=km);if(i<1)return r.g[i<0?r.g.length-1:0];const a=r.g[i-1],b=r.g[i],t=(km-a[2])/((b[2]-a[2])||1);return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,km]};
+const piirra=()=>{const s=$('kuva'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+ const lo=r.d[0].a,hi=r.d.at(-1).b,osa=r.g.filter(p=>p[2]>=lo&&p[2]<=hi).concat([kohta(lo),kohta(hi)]),k=Math.cos(osa[0][0]*Math.PI/180),xs=osa.map(p=>p[1]*k),ys=osa.map(p=>-p[0]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),
+ z=Math.min((W-110)/((x1-x0)||1e-6),(H-90)/((y1-y0)||1e-6)),X=p=>(W-(x1-x0)*z)/2+(p[1]*k-x0)*z,Y=p=>(H-(y1-y0)*z)/2+(-p[0]-y0)*z,viiva=ps=>ps.map(p=>X(p).toFixed(1)+','+Y(p).toFixed(1)).join(' ');
+ let o=`<polyline points="${viiva(r.g)}" fill="none" stroke="#4d7f8d" stroke-width="4" stroke-linejoin="round"/>`;
+ r.d.forEach((d,i)=>{o+=`<polyline points="${viiva([kohta(d.a),...r.g.filter(p=>p[2]>d.a&&p[2]<d.b),kohta(d.b)])}" fill="none" stroke="${V[i]}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>`});
+ r.d.forEach(d=>d.kanna.forEach(c=>{const p=kohta(c[1]);o+=`<circle cx="${X(p)}" cy="${Y(p)}" r="6" fill="#e0402c" stroke="#fff" stroke-width="2"><title>Kanna ohi: ${esc(c[0])}</title></circle>`}));
+ const t=[];const nimi=(km,x)=>{const p=kohta(km);let px=X(p),py=Y(p);o+=`<circle cx="${px}" cy="${py}" r="8" fill="#fff" stroke="#12404f" stroke-width="3"/>`;const w=x.length*7.6,oik=px+16+w<W-4,tx=oik?px+15:Math.max(4,px-15-w);let ty=py+5;for(const d of[0,-22,22,-44,44,66,-66])if(!t.some(q=>Math.abs(q[1]-(py+5+d))<19&&q[0]<tx+w&&tx<q[0]+q[2])){ty=py+5+d;break}ty=Math.max(16,Math.min(H-6,ty));t.push([tx,ty,w]);return`<text x="${tx}" y="${ty}">${esc(x)}</text>`};
+ let l=nimi(lo,'Lähtö');r.d.forEach((d,i)=>{l+=nimi(d.b,i===r.d.length-1?'Perillä':'Yö '+(i+1));const n=r.d[i+1];if(n&&n.a>d.b+.5)l+=nimi(n.a,'Päivän '+(i+2)+' lähtö')});
+ s.innerHTML=o+l};
+const nayta=()=>{const d=r.d,n=d.length,km=d.reduce((a,x)=>a+x.km,0),c=d.reduce((a,x)=>a+x.kanna.length,0);
+ $('reitti').value=r.k;$('alku').innerHTML=`<span class="tag ${r.s}">${SOP[r.s]}</span><h2>${esc(r.n)}</h2><p><b>${n===1?'Päiväretki':n+' päivää'}, noin ${km} km, ${c?c+(c===1?' kanto':' kantoa'):'ei merkittyjä kantoja'}</b></p><p>${esc(r.y)}</p>`+(c?'<p class="dim">Punainen piste on kohta, joka kannetaan ohi.</p>':'');
+ $('paivat').innerHTML=d.map((x,i)=>`<li style="--c:${['#d9a400','#e06a6a','#2ba3b5'][i]}"><h3>${n===1?'Päiväretki':'Päivä '+(i+1)}</h3><p class="km">${x.km} km</p><p><b>${esc(x.an)} – ${esc(x.bn)}</b><br><span class="dim">Kartan kilometrit ${pil(x.a)}–${pil(x.b)}. Aikaa ${x.t[0]}–${x.t[1]} tuntia.</span></p><p>${esc(x.yo)}</p>`+(x.kanna.length?`<b>Kannettavat</b><ul>${x.kanna.map(q=>`<li>${esc(q[0])}, km ${pil(q[1])}. ${esc(q[2])}.</li>`).join('')}</ul>`:'')+(x.vaikea.length?`<b>Katso ennen laskua</b><ul>${x.vaikea.map(q=>`<li>${esc(q[0])}, km ${pil(q[1])}</li>`).join('')}</ul>`:'')+(!x.kanna.length&&!x.vaikea.length?'<p class="dim">Kartalla ei ole vaikeita koskia eikä kantoja tällä matkalla.</p>':'')+'</li>').join('');
+ $('kulku').textContent=r.kulku;$('avoin').innerHTML=r.av.map(x=>`<li>${esc(x)}</li>`).join('');
+ $('linkit').innerHTML=`<a href="${URL_+r.k}.html">Avaa satelliittikartta</a><br><a href="${esc(r.vesi)}">Katso vedenkorkeus</a>`;piirra();vaihdettu()};
+const lista=()=>{$('kaikki').innerHTML=R.map((o,i)=>`<tr><td><button type="button" data-i="${i}">${esc(o.n)}</button></td><td>${o.d.length} pv, ${o.d.reduce((a,x)=>a+x.km,0)} km</td><td class="x">noin ${o.hki} km</td><td>${LY[o.s]}</td>${M?`<td>${arvio(o.k)}</td>`:''}</tr>`).join('')};
+const valitse=k=>{const o=R.find(x=>x.k===k);if(!o||o===r)return;r=o;nayta()};
+const mene=k=>{valitse(k);try{history.replaceState(null,'','#'+k)}catch{location.hash=k}};
+$('reitti').onchange=e=>mene(e.target.value);const askel=n=>mene(R[(R.indexOf(r)+n+R.length)%R.length].k);$('ed').onclick=()=>askel(-1);$('se').onclick=()=>askel(1);
+$('kaikki').onclick=e=>{const b=e.target.closest('button');if(b){mene(R[b.dataset.i].k);scrollTo({top:0})}};
+addEventListener('hashchange',()=>valitse(location.hash.slice(1)));
+r=R.find(o=>o.k===location.hash.slice(1))||R.find(o=>o.k==='vanajavesi');
+/*MUISTIOKOODI*/
+nayta();lista();const ro=new ResizeObserver(piirra);ro.observe($('kuva'));
+}</script></body></html>

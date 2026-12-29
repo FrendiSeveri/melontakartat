@@ -24,6 +24,8 @@ Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
 | `tyotiedostot/<joki>/build.py` | Joen kosket ja ohjeet (`RAP`), osuudet (`segs`) ja rantautumispaikat |
 | `tyotiedostot/<joki>/lib.py` | Jokilinja ja kilometrien laskeminen |
 | `tyotiedostot/<joki>/*.json` | OpenStreetMapista haettu aineisto |
+| `tyotiedostot/suunnitelmat/suunnitelmat.py` | Retkisuunnitelmat: päivät, yöpaikat ja selvitettävät asiat. `suunnitelmat.html` tehdään näistä |
+| `tyotiedostot/suunnitelmat/pohja.html`, `muistio.js` | Suunnitelmasivun ulkoasu. `muistio.js` on vain yksityisessä päiväkirjassa |
 | `tyotiedostot/yleinen/reitit.py` | 16 muun reitin kosket, osuudet, tekstit ja vedenkorkeuden linkit |
 | `tyotiedostot/yleinen/build.py` | Tekee kartan yhdestä `reitit.py`:n reitistä |
 | `tyotiedostot/yleinen/<reitti>_*.json` | Reitin linja, kohteet ja ohituspolut |

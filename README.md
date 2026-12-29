@@ -14,7 +14,7 @@ Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
 4. Katso tulos: `python3 -m http.server 8000` ja avaa http://localhost:8000
 5. Tallenna muutos (`git add`, `git commit`, `git push`). Sivu päivittyy `main`-haarasta muutamassa minuutissa.
 
-**Älä muokkaa juuren karttoja (`vantaanjoki.html` jne.) tai GPX-tiedostoja käsin.** `tee_kartat.py` kirjoittaa ne aina uudelleen. `index.html` on tavallinen käsin muokattava sivu.
+**Älä muokkaa juuren karttoja (`vantaanjoki.html` jne.) tai GPX-tiedostoja käsin.** `tee_kartat.py` kirjoittaa ne aina uudelleen. `index.html` on tavallinen käsin muokattava sivu. Sen kartan viivat ovat tiedostossa `reitit.js`, jonka `tee_kartat.py` tekee listassa olevista reiteistä.
 
 ## Mitä missäkin on
 

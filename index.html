@@ -1,6 +1,9 @@
 <!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Melontakartat</title>
-<style>body{font:17px/1.5 system-ui,sans-serif;color:#13222b;max-width:620px;margin:0 auto;padding:24px 18px}h1{font-size:28px;margin:0 0 8px}h2{font-size:20px;margin:24px 0 0}ul{list-style:none;padding:0}li{border-bottom:1px solid #dfe6e9;padding:14px 0}.k{font-weight:700;font-size:20px;color:#0b5fa5}a{color:#0b5fa5;display:inline-block;padding:6px 0}.s{color:#50626c;font-size:15px}</style></head><body>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>body{font:17px/1.5 system-ui,sans-serif;color:#13222b;max-width:620px;margin:0 auto;padding:24px 18px}h1{font-size:28px;margin:0 0 8px}h2{font-size:20px;margin:24px 0 0}ul{list-style:none;padding:0}li{border-bottom:1px solid #dfe6e9;padding:14px 0}.k{font-weight:700;font-size:20px;color:#0b5fa5}a{color:#0b5fa5;display:inline-block;padding:6px 0}.s{color:#50626c;font-size:15px}#kartta{height:min(100vw,72vh,540px);border-radius:10px;border:1px solid #c9d4d9;margin:14px 0 4px;z-index:0}.num{display:flex;align-items:center;justify-content:center;box-sizing:border-box;border-radius:50%;border:2px solid #fff;color:#fff;font:700 12px system-ui,sans-serif;box-shadow:0 1px 4px #0008;background:#0b5fa5}.num.j,.n.j{background:#a03a00}.n{display:inline-block;min-width:26px;height:26px;line-height:26px;border-radius:13px;background:#0b5fa5;color:#fff;text-align:center;font-weight:700;font-size:14px;margin-right:8px}.leaflet-popup-content{font:15px/1.45 system-ui,sans-serif}.leaflet-popup-content b{font-size:17px}.leaflet-container a.avaa{color:#0b5fa5;font-weight:700}</style></head><body>
 <h1>Melontakartat</h1><p>Satelliittikartat 23 melontareitistä Etelä-Suomessa: kosket, padot, rantautumispaikat ja ohitukset.</p>
+<div id="kartta" role="region" aria-label="Reittien sijainnit kartalla"></div>
+<p class="s">Paina reittiä tai numeroa, niin näet sen nimen ja voit avata kartan. <span style="color:#0b5fa5">●</span> joki &nbsp;<span style="color:#a03a00">●</span> järvireitti</p>
 <h2>Joet</h2>
 <ul>
 <li><a class="k" href="vantaanjoki.html">Vantaanjoki</a><br>Hyvinkää–Helsinki, noin 81 km<br><a href="https://wwwi2.ymparisto.fi/i2/21/q2101220y/wqfi.html" target="_blank" rel="noopener">Vedenkorkeus</a> &nbsp; <a href="vantaanjoki.gpx" download>Lataa GPX</a></li>
@@ -31,4 +34,18 @@
 <li><a class="k" href="suolajarvi-karijarvi.html">Suolajärvi–Karijärvi</a><br>Jaala, noin 25 km<br><span class="s">Reitistä on vähän tietoa</span><br><a href="https://wwwi2.ymparisto.fi/i2/14/l141211004y/wqfi.html" target="_blank" rel="noopener">Vedenkorkeus</a> &nbsp; <a href="suolajarvi-karijarvi.gpx" download>Lataa GPX</a></li>
 </ul>
 <p class="s">Sijainnit ovat suuntaa antavia, ja osa koskitiedoista on vanhoja tai puutteellisia. Tarkista jokainen koski rannalta ja nouse maihin hyvissä ajoin ennen patoja. Satelliittikuva vaatii nettiyhteyden, joten lataa GPX puhelimen karttasovellukseen ennen lähtöä.</p>
-<p class="s">Joet ja kohteet: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMapin tekijät</a> (ODbL).</p></body></html>
+<p class="s">Joet ja kohteet: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMapin tekijät</a> (ODbL).</p><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="reitit.js"></script>
+<script>
+// Nimet ja pituudet luetaan alla olevasta listasta, viivat tiedostosta reitit.js (tee_kartat.py tekee sen)
+const map=L.map('kartta',{scrollWheelZoom:false,zoomSnap:.25,zoomControl:false}),kaikki=L.featureGroup();
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:17,attribution:'Kartta: Esri'}).addTo(map);
+document.querySelectorAll('a.k').forEach((a,i)=>{const li=a.closest('li'),j=li.parentNode!==document.querySelector('ul'),r=REITIT[a.getAttribute('href').replace('.html','')],n=document.createElement('span');
+ n.className='n'+(j?' j':'');n.textContent=i+1;a.before(n);if(!r)return;
+ const d=document.createElement('div'),b=document.createElement('b'),o=document.createElement('a');b.textContent=(i+1)+'. '+a.textContent;o.className='avaa';o.href=a.href;o.textContent='Avaa kartta';d.append(b,document.createElement('br'),li.querySelector('br').nextSibling.textContent,document.createElement('br'),o);
+ const g=L.featureGroup([L.polyline(r.v,{color:'#fff',weight:7,opacity:.9}),L.polyline(r.v,{color:j?'#a03a00':'#0b5fa5',weight:4}),L.polyline(r.v,{weight:22,opacity:0}),
+  L.marker(r.p,{title:a.textContent,icon:L.divIcon({className:'num'+(j?' j':''),html:i+1,iconSize:innerWidth<500?[20,20]:[24,24]})})]).bindPopup(d);
+ g.addTo(kaikki)});
+L.control.zoom({position:'bottomleft',zoomInTitle:'Lähennä',zoomOutTitle:'Loitonna'}).addTo(map);
+kaikki.addTo(map);map.fitBounds(kaikki.getBounds(),{padding:innerWidth<500?[8,8]:[14,14]});
+</script></body></html>

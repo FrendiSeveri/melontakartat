@@ -201,7 +201,7 @@ K["hauho"]=dict(
   ("Hauhonselkä", "35/l357721001y"),
  ],
  intro="Järviä ja niiden välisiä pieniä jokia Tuuloksesta Hauhon kirkonkylään. Rauhallinen reitti, jonka kokenut meloja meloo päivässä. Varaa 2–3 päivää, jos haluat nauttia maisemista. <b>Isot järvenselät ovat hankalia tuulella.</b>",
- lahde="Reitti: Visit Häme, Hauhon melontareitti. Lähteissä ei mainita koskia eikä patoja.",
+ lahde="Reitti: Visit Häme, Hauhon melontareitti. Virallisen reittikuvauksen mukaan koskia ei ole, mutta muutama pieni virtapaikka on.",
  taso="opas",
  osat=[
   ("Suolijärvi–Pyhäjärvi", 0, 10),
@@ -209,11 +209,12 @@ K["hauho"]=dict(
   ("Iso-Roine–Hauho", 20, 32.9),
  ],
  rap=[
-  ("Kapea kohta sillan luona", 2.8, "hard", "Joki kapenee sillan luona, ja rannalla on vanhoja rakennuksia. Lähteissä ei mainita patoa eikä koskea. Paikka on katsottu satelliittikuvasta.", 2.6, 3.0, "Kapea kohta. Katso ennen siltaa"),
+  ("Kapea kohta sillan luona", 2.8, "hard", "Joki kapenee sillan luona, ja rannalla on vanhoja rakennuksia. Virallisen reittikuvauksen mukaan koskia ei ole. Paikka on katsottu satelliittikuvasta.", 2.6, 3.0, "Kapea kohta. Katso ennen siltaa"),
  ],
  ranta=[
-  ("Sairialan uimaranta, Tuulos", 0, "Lähtöpaikka."),
-  ("Hauhon venesatama", 32.9, "Reitin loppu."),
+  ("Sairialan uimaranta, Tuulos", 0, "Lähtöpaikka. Kirkkokuja 27, pysäköinti."),
+  ("Rouvinranta", 9.1, "Pysäköinti ja venevalkama. Reitin voi lopettaa tähän."),
+  ("Hauhon venesatama", 32.9, "Reitin loppu. Porrinahde, pysäköinti."),
  ],
  yo=[
  ],

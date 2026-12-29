@@ -3,7 +3,9 @@ import json,math,re,sys
 from pathlib import Path
 sys.dont_write_bytecode=True
 from suunnitelmat import S
+from tarkat import T as TARKAT
 T=Path(__file__).resolve().parent;J=T.parent.parent
+MAA=json.loads((T/'maa.json').read_text('utf-8'))
 def D(a,b):return 6371*math.hypot(math.radians(a[0]-b[0]),math.radians(a[1]-b[1])*math.cos(math.radians((a[0]+b[0])/2)))
 etu=(J/'index.html').read_text('utf-8');out=[]
 for k,nimi,vali in re.findall(r'<a class="k" href="([a-z-]+)\.html">([^<]+)</a><br>([^<]+)<br>',etu):
@@ -27,7 +29,7 @@ for k,nimi,vali in re.findall(r'<a class="k" href="([a-z-]+)\.html">([^<]+)</a><
     for r in A['rap']:
         for x in d:
             if r['l']=='carry' and r['a']+.05<x['b']<r['km']:print('HUOM loppu maihinnousun jälkeen',k,r['n'],r['a'],x['b'])
-    out.append(dict(k=k,n=nimi,v=vali,s=s['sopii'],y=s['ydin'],d=d,kulku=s['kulku'],av=s['avoin'],vesi=A['vesi'][0][1],hki=round(D((60.17,24.94),next(p for p in P if p[2]>=d[0]['a']))/10)*10,g=[[round(x,4),round(y,4),round(z,1)] for x,y,z in H],rap=[[r['km'],r['l'][0]] for r in A['rap'] if r['l']!='ok']))
+    out.append(dict(k=k,n=nimi,v=vali,s=s['sopii'],y=s['ydin'],d=d,kulku=s['kulku'],av=s['avoin'],maa=MAA[k],tk=TARKAT.get(k),vesi=A['vesi'][0][1],hki=round(D((60.17,24.94),next(p for p in P if p[2]>=d[0]['a']))/10)*10,g=[[round(x,4),round(y,4),round(z,1)] for x,y,z in H],rap=[[r['km'],r['l'][0]] for r in A['rap'] if r['l']!='ok']))
 assert len(out)==len(S)
 t=(T/'pohja.html').read_text('utf-8');data=json.dumps(out,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def tee(p,muistio):

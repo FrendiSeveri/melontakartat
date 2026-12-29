@@ -51,9 +51,9 @@ r('kymijoki-lansi','vaativa','Inkeroisista Hirvikosken yläpuolelle. Iso joki. A
 r('kymijoki-ita','vaativa','Inkeroisista Pernoon koskien yläpuolelle. Pernoon kosket jätetään kokeneille.',
  [(0,'Inkeroisten lauttaranta',16.0,'Kuovinkallio','Tulipaikka ennen Ahviota.'),(16.0,'Kuovinkallio',24.5,'Ennen Pernoon Myllykoskea','Nouse maihin ennen koskea.')],
  'Inkeroisissa on juna-asema. Jätä toinen auto Pernooseen.',['Nousupaikka ennen Pernoota','Virtaama ennen lähtöä'])
-r('hauho','hyva','Kolme rauhallista päivää järvillä ja pienillä joilla. Lähteissä ei mainita patoja eikä koskia.',
- [(0,'Sairialan uimaranta, Tuulos',5.8,'Laavu Pyhäjärven alueella','Laavu rannan lähellä. Lyhyt aloituspäivä.'),(5.8,'Laavu Pyhäjärven alueella',18.1,'Ilorannan alue','Metsälaavu on noin 650 m rannasta.'),(18.1,'Ilorannan alue',32.9,'Hauhon venesatama','Reitti päättyy kirkonkylään.')],
- 'Jätä toinen auto Hauhon satamaan.',['Tuuli isoilla selillä','Ilorannan rantautumispaikka ja lupa'])
+r('hauho','hyva','Kolme rauhallista päivää järvillä ja pienillä joilla. Virallisen reittikuvauksen mukaan koskia ei ole, mutta isoilla selillä tuuli ratkaisee.',
+ [(0,'Sairialan uimaranta, Tuulos',5.8,'Leheen laavu','Laavu rannassa. Lyhyt aloituspäivä, joten ehditte ajaa paikalle samana päivänä.'),(5.8,'Leheen laavu',18.1,'Iloranta','Maatilamatkailupaikka. Varaa yö etukäteen.'),(18.1,'Iloranta',32.9,'Hauhon venesatama','Reitti päättyy kirkonkylään.')],
+ 'Jätä auto Hauhon satamaan. Lähtöpaikalle pääsee toisella autolla tai bussilla Hämeenlinnan kautta.',['Saako Leheen laavulla yöpyä ja tehdä tulen?','Saako Ilorantaan teltan, ja mihin rantaan tullaan?','Tuuliennuste Pyhäjärvelle, Iso-Roineelle ja Hauhonselälle','Bussivuorot ja auton yöpysäköinti'])
 r('kymenkaanne','varoen','Kukkasjärveltä Vuolenkoskelle. Alkumatkan kapeat purot jätetään väliin.',
  [(5.8,'Kukkasjärventie',17.8,'Ruuhijärventie',OMA+' Pajulahden parilaavu on kilometrillä 9,4.'),(17.8,'Ruuhijärventie',30.1,'Arramajan alue','Leirikeskus. Kysy yöpymisestä etukäteen.'),(30.1,'Arramajan alue',43.5,'Ennen Vuolenkoskea','Savion rantautumispaikalla on tulipaikka.')],
  'Jätä toinen auto Vuolenkoskelle.',['Vesillelasku Kukkasjärventiellä','Ensimmäinen yöpaikka'])

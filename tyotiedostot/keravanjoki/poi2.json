@@ -1,0 +1,13799 @@
+{
+"version": 0.6,
+"generator": "Overpass API via overpass-rust v.0.5.0",
+"osm3s": {
+"timestamp_osm_base": "2026-12-29T13:53:13Z",
+"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+},
+"elements": [
+{
+"type": "node",
+"id": 98043956,
+"lat": 60.2432234,
+"lon": 24.9790032,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "55",
+"addr:postcode": "00720",
+"addr:street": "Pukinmäenkaari",
+"amenity": "fuel",
+"branch": "Helsinki Pukinmäki",
+"brand": "SEO",
+"check_date": "2025-04-05",
+"compressed_air": "no",
+"fuel:diesel": "yes",
+"fuel:octane_95": "yes",
+"fuel:octane_98": "yes",
+"internet_access": "no",
+"name": "SEO Pukinmäki",
+"opening_hours": "24/7",
+"operator": "Suomalainen Energiaosuuskunta",
+"payment:mastercard": "yes",
+"payment:visa": "yes",
+"self_service": "yes",
+"website": "https://seo.fi/asema/seo+helsinki+pukinm%c3%a4ki/22/",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 290062694,
+"lat": 60.2554716,
+"lon": 24.9707791,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "18",
+"addr:postcode": "00690",
+"addr:street": "Tuomarinkyläntie",
+"amenity": "restaurant",
+"name": "Ravintola Annan Kartano Oy",
+"opening_hours": "Tu-Th 11:00-15:00; Fr-Su 11:00-18:00",
+"outdoor_seating": "yes",
+"website": "https://www.annankartano.fi/"
+}
+},
+{
+"type": "node",
+"id": 352749664,
+"lat": 60.2164876,
+"lon": 24.9808549,
+"tags": {
+"waterway": "weir"
+}
+},
+{
+"type": "node",
+"id": 352749675,
+"lat": 60.2173518,
+"lon": 24.9813248,
+"tags": {
+"rapids": "3",
+"waterway": "rapids"
+}
+},
+{
+"type": "node",
+"id": 352749678,
+"lat": 60.2164816,
+"lon": 24.9837502,
+"tags": {
+"rapids": "4",
+"waterway": "rapids"
+}
+},
+{
+"type": "node",
+"id": 435773136,
+"lat": 60.2135902,
+"lon": 24.9851786,
+"tags": {
+"access": "yes",
+"tourism": "picnic_site"
+}
+},
+{
+"type": "node",
+"id": 455236009,
+"lat": 60.2140923,
+"lon": 24.9844036,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"leisure": "slipway"
+}
+},
+{
+"type": "node",
+"id": 456825580,
+"lat": 60.2161203,
+"lon": 24.9806796,
+"tags": {
+"fixme": "Onko tämä enää yleisölle avoin?",
+"name": "Voimalamuseo",
+"opening_hours": "We-Su 11:00-17:00",
+"tourism": "museum",
+"wheelchair": "no",
+"wikidata": "Q5549583",
+"wikimedia_commons": "Category:Museum of Technology, Helsinki",
+"wikipedia": "fi:Tekniikan museo"
+}
+},
+{
+"type": "node",
+"id": 456825589,
+"lat": 60.2161035,
+"lon": 24.9850075,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "9",
+"addr:postcode": "00560",
+"addr:street": "Katariina Saksilaisen katu",
+"amenity": "restaurant",
+"diet:halal": "no",
+"diet:kosher": "no",
+"name": "Koskenranta",
+"opening_hours": "\"tilausravintola\"",
+"terrace": "yes",
+"website": "https://koskenranta.net/fi/etusivu/"
+}
+},
+{
+"type": "node",
+"id": 456828048,
+"lat": 60.2146287,
+"lon": 24.9815267,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"surface": "wood",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 471224931,
+"lat": 60.2155657,
+"lon": 24.9808221,
+"tags": {
+"shelter": "no",
+"table": "yes",
+"tourism": "picnic_site"
+}
+},
+{
+"type": "node",
+"id": 482320732,
+"lat": 60.6498278,
+"lon": 24.9915438,
+"tags": {
+"leisure": "bird_hide",
+"man_made": "tower",
+"name": "Ridasjärven lintutorni",
+"name:en": "Bird watch tower of Ridasjärvi",
+"name:fi": "Ridasjärven lintutorni",
+"note": "istujalle tämä voisi olla bird_hide (ei yli lentäville linnuille)",
+"tourism": "viewpoint",
+"tower:construction": "wood",
+"tower:type": "observation"
+}
+},
+{
+"type": "node",
+"id": 652809247,
+"lat": 60.2213058,
+"lon": 24.9841243,
+"tags": {
+"communication:1g": "yes",
+"communication:2g": "yes",
+"communication:2g1800": "yes",
+"communication:2g900": "yes",
+"communication:3g": "yes",
+"communication:3g1800": "yes",
+"communication:3g2100": "yes",
+"communication:3g700": "yes",
+"communication:4g": "yes",
+"communication:4g+": "yes",
+"communication:4g1800": "yes",
+"communication:4g2100": "yes",
+"communication:4g2300": "yes",
+"communication:4g2500": "yes",
+"communication:4g700": "yes",
+"communication:5g": "yes",
+"communication:5g1800": "yes",
+"communication:5g2300": "yes",
+"communication:5g3500": "yes",
+"communication:5g700": "yes",
+"communication:5g_nr": "yes",
+"height": "50",
+"man_made": "tower",
+"tower:construction": "lattice",
+"tower:type": "communication"
+}
+},
+{
+"type": "node",
+"id": 745728864,
+"lat": 60.2189282,
+"lon": 24.9789846,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 822191575,
+"lat": 60.2573122,
+"lon": 24.9776565,
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"changing_table": "no",
+"seasonal": "summer",
+"toilets:disposal": "chemical",
+"unisex": "yes",
+"wheelchair": "no"
+}
+},
+{
+"type": "node",
+"id": 2995649912,
+"lat": 60.2163685,
+"lon": 24.9814277,
+"tags": {
+"historic": "lighthouse",
+"man_made": "tower"
+}
+},
+{
+"type": "node",
+"id": 3101808529,
+"lat": 60.2487011,
+"lon": 24.9715442,
+"tags": {
+"amenity": "drinking_water"
+}
+},
+{
+"type": "node",
+"id": 3107523633,
+"lat": 60.2484427,
+"lon": 24.9732244,
+"tags": {
+"amenity": "drinking_water",
+"man_made": "water_tap"
+}
+},
+{
+"type": "node",
+"id": 3107603643,
+"lat": 60.2476953,
+"lon": 24.9722195,
+"tags": {
+"amenity": "drinking_water"
+}
+},
+{
+"type": "node",
+"id": 3107721894,
+"lat": 60.2472411,
+"lon": 24.9721692,
+"tags": {
+"amenity": "drinking_water",
+"man_made": "water_tap"
+}
+},
+{
+"type": "node",
+"id": 3393948752,
+"lat": 60.642091,
+"lon": 25.0028582,
+"tags": {
+"access": "yes",
+"canoe": "designated",
+"fee": "no",
+"leisure": "slipway"
+}
+},
+{
+"type": "node",
+"id": 3468026174,
+"lat": 60.2281288,
+"lon": 24.9832504,
+"tags": {
+"shop": "kiosk"
+}
+},
+{
+"type": "node",
+"id": 4822620924,
+"lat": 60.2136106,
+"lon": 24.9763767,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "154",
+"addr:postcode": "00560",
+"addr:street": "Hämeentie",
+"name": "Annalan huvila",
+"name:en": "Villa Annala",
+"name:fi": "Annalan huvila",
+"name:sv": "Villa Anneberg",
+"tourism": "attraction",
+"wikidata": "Q5401968",
+"wikimedia_commons": "Category:Annala Manor",
+"wikipedia": "fi:Annalan huvila"
+}
+},
+{
+"type": "node",
+"id": 6014032808,
+"lat": 60.2418934,
+"lon": 24.9760088,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "7",
+"addr:postcode": "00720",
+"addr:street": "Isonpellontie",
+"amenity": "fast_food",
+"brand": "Burger King",
+"brand:wikidata": "Q177054",
+"brand:wikipedia": "en:Burger King",
+"check_date": "2026-01-25",
+"cuisine": "burger",
+"diet:halal": "no",
+"diet:kosher": "no",
+"diet:vegan": "no",
+"diet:vegetarian": "yes",
+"drive_through": "yes",
+"indoor_seating": "yes",
+"name": "Burger King",
+"opening_hours": "Mo-Su 10:00-22:00",
+"operator": "Burger King",
+"outdoor_seating": "no",
+"takeaway": "yes"
+}
+},
+{
+"type": "node",
+"id": 6123647886,
+"lat": 60.2139703,
+"lon": 24.9843533,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"surface": "wood",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 6206255671,
+"lat": 60.2238677,
+"lon": 24.9889586,
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "46",
+"addr:postcode": "00710",
+"addr:street": "Harjannetie",
+"branch": "Viikinmäki",
+"brand": "Alepa",
+"brand:wikidata": "Q4716167",
+"brand:wikipedia": "fi:Alepa",
+"check_date:opening_hours": "2026-10-22",
+"diet:halal": "no",
+"diet:kosher": "no",
+"name": "Alepa",
+"opening_hours": "Mo-Fr 06:30-22:00; Sa 08:00-22:00; Su 09:00-22:00",
+"operator": "HOK-Elanto",
+"operator:wikidata": "Q11861072",
+"payment:cash": "yes",
+"shop": "convenience",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 7746135132,
+"lat": 60.2650768,
+"lon": 24.9758848,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"surface": "ground",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 7777653272,
+"lat": 60.2156328,
+"lon": 24.9849274,
+"tags": {
+"rapids": "3",
+"waterway": "rapids"
+}
+},
+{
+"type": "node",
+"id": 7777653273,
+"lat": 60.2162354,
+"lon": 24.9811257,
+"tags": {
+"note": "Good view to the rapids",
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 7777653276,
+"lat": 60.2175857,
+"lon": 24.980855,
+"tags": {
+"access": "yes",
+"canoe": "put_in",
+"fee": "no",
+"surface": "wood",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 9796209927,
+"lat": 60.2281617,
+"lon": 24.9840378,
+"tags": {
+"description": "Vantaa river view",
+"tourism": "viewpoint"
+}
+},
+{
+"type": "node",
+"id": 9844436760,
+"lat": 60.2146355,
+"lon": 24.9789795,
+"tags": {
+"name": "Vanha Helsingin tori ja raatihuone",
+"name:fi": "Vanha Helsingin tori ja raatihuone",
+"tourism": "attraction"
+}
+},
+{
+"type": "node",
+"id": 10266023846,
+"lat": 60.6531557,
+"lon": 24.9885535,
+"tags": {
+"access": "yes",
+"alt_name_1": "Ridäsjärven lintutornin ja uimarannan parkkipaikka",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "gravel"
+}
+},
+{
+"type": "node",
+"id": 10266023884,
+"lat": 60.6422418,
+"lon": 25.0038898,
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"parking": "surface",
+"surface": "gravel"
+}
+},
+{
+"type": "node",
+"id": 11070794687,
+"lat": 60.2580864,
+"lon": 24.9785475,
+"tags": {
+"man_made": "tower",
+"tower:type": "communication"
+}
+},
+{
+"type": "node",
+"id": 11420866312,
+"lat": 60.2428945,
+"lon": 24.9780454,
+"tags": {
+"access": "customers",
+"amenity": "toilets",
+"fee": "no",
+"level": "1",
+"toilets:handwashing": "yes",
+"toilets:paper_supplied": "yes"
+}
+},
+{
+"type": "node",
+"id": 11593872930,
+"lat": 60.2287263,
+"lon": 24.991393,
+"tags": {
+"addr:city": "Helsinki",
+"addr:postcode": "00710",
+"addr:street": "Harjannetie",
+"geological": "giants_kettle",
+"name": "Hiidenkirnu",
+"tourism": "attraction"
+}
+},
+{
+"type": "node",
+"id": 12066023954,
+"lat": 60.246331,
+"lon": 24.9723309,
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"changing_table": "no",
+"check_date": "2024-07-21",
+"portable": "yes",
+"seasonal": "summer",
+"toilets:disposal": "chemical",
+"toilets:handwashing": "no",
+"unisex": "yes",
+"wheelchair": "no"
+}
+},
+{
+"type": "node",
+"id": 12630470391,
+"lat": 60.2492295,
+"lon": 24.9751058,
+"tags": {
+"leisure": "bathing_place",
+"name": "Pukinmäen uimapaikka",
+"old_name": "Pukinmäen uimaranta",
+"shower": "no",
+"toilets": "no"
+}
+},
+{
+"type": "node",
+"id": 13850748704,
+"lat": 60.2158073,
+"lon": 24.9818724,
+"tags": {
+"canoe": "put_in",
+"waterway": "access_point"
+}
+},
+{
+"type": "node",
+"id": 14058308570,
+"lat": 60.6506023,
+"lon": 24.9948484,
+"tags": {
+"amenity": "cafe",
+"cuisine": "coffee_shop",
+"name": "Kyläkahvila Kylis",
+"outdoor_seating": "yes"
+}
+},
+{
+"type": "way",
+"id": 4343677,
+"bounds": {
+"minlat": 60.2653223,
+"minlon": 24.9683911,
+"maxlat": 60.2660328,
+"maxlon": 24.9691324
+},
+"geometry": [
+{
+"lat": 60.2660328,
+"lon": 24.9691324
+},
+{
+"lat": 60.2653223,
+"lon": 24.9683911
+}
+],
+"tags": {
+"bridge": "yes",
+"functional_class": "primary",
+"highway": "motorway",
+"lanes": "2",
+"layer": "1",
+"light:method": "high_pressure_sodium",
+"lit": "yes",
+"maxspeed": "80",
+"name": "Tuusulanväylä",
+"name:fi": "Tuusulanväylä",
+"name:sv": "Tusbyleden",
+"oneway": "yes",
+"paved:date:lanes": "2011|",
+"ref": "45",
+"snowplowing": "yes",
+"snowplowing:category": "first",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4343796,
+"bounds": {
+"minlat": 60.2391186,
+"minlon": 24.9780485,
+"maxlat": 60.2395432,
+"maxlon": 24.9788666
+},
+"geometry": [
+{
+"lat": 60.2391186,
+"lon": 24.9780485
+},
+{
+"lat": 60.2395432,
+"lon": 24.9788666
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"highway": "secondary",
+"lanes": "2",
+"layer": "2",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Käskynhaltijantie",
+"name:fi": "Käskynhaltijantie",
+"name:sv": "Ståthållarvägen",
+"paved:date": "2025-07",
+"shoulder": "no",
+"smoothness": "excellent",
+"snowplowing": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4497338,
+"bounds": {
+"minlat": 60.2649381,
+"minlon": 24.9749506,
+"maxlat": 60.2651953,
+"maxlon": 24.9764668
+},
+"geometry": [
+{
+"lat": 60.2651953,
+"lon": 24.9749506
+},
+{
+"lat": 60.2649381,
+"lon": 24.9764668
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"highway": "primary",
+"lanes": "3",
+"lanes:backward": "1",
+"lanes:forward": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Tapaninkyläntie",
+"name:fi": "Tapaninkyläntie",
+"name:sv": "Staffansbyvägen",
+"parking:left": "no",
+"parking:left:restriction": "no_parking",
+"shoulder": "no",
+"smoothness": "good",
+"snowplowing": "yes",
+"start_date": "1990",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4872099,
+"bounds": {
+"minlat": 60.2179898,
+"minlon": 24.9871422,
+"maxlat": 60.2181631,
+"maxlon": 24.9874648
+},
+"geometry": [
+{
+"lat": 60.2181631,
+"lon": 24.987186
+},
+{
+"lat": 60.2181469,
+"lon": 24.9871422
+},
+{
+"lat": 60.2179898,
+"lon": 24.987402
+},
+{
+"lat": 60.2180259,
+"lon": 24.9874648
+},
+{
+"lat": 60.2180572,
+"lon": 24.9874106
+},
+{
+"lat": 60.2181631,
+"lon": 24.987186
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 5208435,
+"bounds": {
+"minlat": 60.2312523,
+"minlon": 24.9817271,
+"maxlat": 60.2314259,
+"maxlon": 24.9832602
+},
+"geometry": [
+{
+"lat": 60.2314132,
+"lon": 24.9817287
+},
+{
+"lat": 60.2314081,
+"lon": 24.982158
+},
+{
+"lat": 60.2314259,
+"lon": 24.9832602
+},
+{
+"lat": 60.2312602,
+"lon": 24.9832587
+},
+{
+"lat": 60.2312523,
+"lon": 24.981732
+},
+{
+"lat": 60.2313345,
+"lon": 24.9817271
+},
+{
+"lat": 60.2314132,
+"lon": 24.9817287
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"parking:condition:area": "private",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 5208461,
+"bounds": {
+"minlat": 60.2339353,
+"minlon": 24.9782644,
+"maxlat": 60.2351364,
+"maxlon": 24.9805981
+},
+"geometry": [
+{
+"lat": 60.2340227,
+"lon": 24.9782644
+},
+{
+"lat": 60.2351364,
+"lon": 24.9804015
+},
+{
+"lat": 60.2350863,
+"lon": 24.9805152
+},
+{
+"lat": 60.2350655,
+"lon": 24.9805626
+},
+{
+"lat": 60.2350111,
+"lon": 24.9805981
+},
+{
+"lat": 60.2339353,
+"lon": 24.9785642
+},
+{
+"lat": 60.233967,
+"lon": 24.9784946
+},
+{
+"lat": 60.2339817,
+"lon": 24.9784108
+},
+{
+"lat": 60.2339952,
+"lon": 24.9783344
+},
+{
+"lat": 60.2340227,
+"lon": 24.9782644
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 5208462,
+"bounds": {
+"minlat": 60.2336691,
+"minlon": 24.9812203,
+"maxlat": 60.2347673,
+"maxlon": 24.9825775
+},
+"geometry": [
+{
+"lat": 60.2336691,
+"lon": 24.9820993
+},
+{
+"lat": 60.2339795,
+"lon": 24.981768
+},
+{
+"lat": 60.2340166,
+"lon": 24.9817867
+},
+{
+"lat": 60.234323,
+"lon": 24.9814795
+},
+{
+"lat": 60.2343548,
+"lon": 24.9814982
+},
+{
+"lat": 60.2345087,
+"lon": 24.9813406
+},
+{
+"lat": 60.2345378,
+"lon": 24.9813459
+},
+{
+"lat": 60.2346745,
+"lon": 24.9812203
+},
+{
+"lat": 60.2347673,
+"lon": 24.9815623
+},
+{
+"lat": 60.2346973,
+"lon": 24.9816344
+},
+{
+"lat": 60.2345281,
+"lon": 24.9818087
+},
+{
+"lat": 60.2343664,
+"lon": 24.9819752
+},
+{
+"lat": 60.2341965,
+"lon": 24.9821503
+},
+{
+"lat": 60.2340337,
+"lon": 24.982318
+},
+{
+"lat": 60.2338673,
+"lon": 24.9824895
+},
+{
+"lat": 60.2337818,
+"lon": 24.9825775
+},
+{
+"lat": 60.2336691,
+"lon": 24.9820993
+}
+],
+"tags": {
+"access": "private",
+"addr:city": "Helsinki",
+"addr:country": "FI",
+"addr:housenumber": "1",
+"addr:postcode": "00650",
+"addr:street": "Myllypellonpolku",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 5208465,
+"bounds": {
+"minlat": 60.2334927,
+"minlon": 24.983011,
+"maxlat": 60.2338449,
+"maxlon": 24.9838028
+},
+"geometry": [
+{
+"lat": 60.2337487,
+"lon": 24.983011
+},
+{
+"lat": 60.233833,
+"lon": 24.9834075
+},
+{
+"lat": 60.2338404,
+"lon": 24.9834411
+},
+{
+"lat": 60.2338212,
+"lon": 24.9834637
+},
+{
+"lat": 60.2338449,
+"lon": 24.9836022
+},
+{
+"lat": 60.2336448,
+"lon": 24.9838028
+},
+{
+"lat": 60.2336031,
+"lon": 24.9836892
+},
+{
+"lat": 60.2335968,
+"lon": 24.9836647
+},
+{
+"lat": 60.2334927,
+"lon": 24.9832811
+},
+{
+"lat": 60.2337487,
+"lon": 24.983011
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 5209695,
+"bounds": {
+"minlat": 60.2276951,
+"minlon": 24.9823528,
+"maxlat": 60.2284163,
+"maxlon": 24.9839552
+},
+"geometry": [
+{
+"lat": 60.2276951,
+"lon": 24.9826046
+},
+{
+"lat": 60.2277536,
+"lon": 24.9825262
+},
+{
+"lat": 60.2277531,
+"lon": 24.9824947
+},
+{
+"lat": 60.2277779,
+"lon": 24.9824674
+},
+{
+"lat": 60.2278275,
+"lon": 24.982413
+},
+{
+"lat": 60.2278854,
+"lon": 24.982397
+},
+{
+"lat": 60.2279428,
+"lon": 24.9823679
+},
+{
+"lat": 60.2280031,
+"lon": 24.9823528
+},
+{
+"lat": 60.2280605,
+"lon": 24.9823641
+},
+{
+"lat": 60.2281175,
+"lon": 24.9823933
+},
+{
+"lat": 60.2281969,
+"lon": 24.9824563
+},
+{
+"lat": 60.2282599,
+"lon": 24.9825146
+},
+{
+"lat": 60.2283047,
+"lon": 24.9825823
+},
+{
+"lat": 60.2283411,
+"lon": 24.9826594
+},
+{
+"lat": 60.2283763,
+"lon": 24.9827329
+},
+{
+"lat": 60.2283871,
+"lon": 24.9827638
+},
+{
+"lat": 60.2283971,
+"lon": 24.9827922
+},
+{
+"lat": 60.2284163,
+"lon": 24.9828616
+},
+{
+"lat": 60.2282603,
+"lon": 24.9831822
+},
+{
+"lat": 60.2280958,
+"lon": 24.9834338
+},
+{
+"lat": 60.2280907,
+"lon": 24.9835084
+},
+{
+"lat": 60.2279703,
+"lon": 24.9837489
+},
+{
+"lat": 60.22797,
+"lon": 24.9838572
+},
+{
+"lat": 60.227832,
+"lon": 24.9839552
+},
+{
+"lat": 60.2278581,
+"lon": 24.9837788
+},
+{
+"lat": 60.2278665,
+"lon": 24.9836665
+},
+{
+"lat": 60.2278679,
+"lon": 24.9835721
+},
+{
+"lat": 60.2278678,
+"lon": 24.9835039
+},
+{
+"lat": 60.2278625,
+"lon": 24.9834161
+},
+{
+"lat": 60.2278441,
+"lon": 24.9832875
+},
+{
+"lat": 60.2278269,
+"lon": 24.9831691
+},
+{
+"lat": 60.2277979,
+"lon": 24.9830321
+},
+{
+"lat": 60.2277635,
+"lon": 24.9828889
+},
+{
+"lat": 60.2277317,
+"lon": 24.9827876
+},
+{
+"lat": 60.2277024,
+"lon": 24.9827135
+},
+{
+"lat": 60.2276951,
+"lon": 24.9826046
+}
+],
+"tags": {
+"leisure": "bathing_place",
+"lifeguard": "yes",
+"name": "Pikkukosken uimaranta",
+"name:fi": "Pikkukosken uimaranta",
+"name:sv": "Lillforsens badstrand",
+"natural": "beach",
+"note": "Rantapelastajat valvovat uimarantaa uimarantakaudella.",
+"sport": "swimming",
+"supervised": "yes",
+"surface": "sand",
+"wikidata": "Q94530866",
+"wikipedia": "fi:Pikkukosken uimaranta"
+}
+},
+{
+"type": "way",
+"id": 13780197,
+"bounds": {
+"minlat": 60.2157241,
+"minlon": 24.9830604,
+"maxlat": 60.2162412,
+"maxlon": 24.9840967
+},
+"geometry": [
+{
+"lat": 60.2162205,
+"lon": 24.9833649
+},
+{
+"lat": 60.2162412,
+"lon": 24.9835201
+},
+{
+"lat": 60.2162379,
+"lon": 24.9836765
+},
+{
+"lat": 60.2162134,
+"lon": 24.9838177
+},
+{
+"lat": 60.2161652,
+"lon": 24.9839487
+},
+{
+"lat": 60.2161078,
+"lon": 24.9840321
+},
+{
+"lat": 60.2161005,
+"lon": 24.9840379
+},
+{
+"lat": 60.2160412,
+"lon": 24.9840854
+},
+{
+"lat": 60.2159612,
+"lon": 24.9840967
+},
+{
+"lat": 60.215871,
+"lon": 24.9840471
+},
+{
+"lat": 60.2158137,
+"lon": 24.9839715
+},
+{
+"lat": 60.2157685,
+"lon": 24.9838691
+},
+{
+"lat": 60.2157575,
+"lon": 24.9838237
+},
+{
+"lat": 60.2157495,
+"lon": 24.9837908
+},
+{
+"lat": 60.2157438,
+"lon": 24.9837674
+},
+{
+"lat": 60.2157366,
+"lon": 24.9837375
+},
+{
+"lat": 60.2157241,
+"lon": 24.9835954
+},
+{
+"lat": 60.2157317,
+"lon": 24.9834498
+},
+{
+"lat": 60.2157568,
+"lon": 24.9833218
+},
+{
+"lat": 60.215796,
+"lon": 24.9832152
+},
+{
+"lat": 60.2158578,
+"lon": 24.9831193
+},
+{
+"lat": 60.2159248,
+"lon": 24.9830733
+},
+{
+"lat": 60.2159435,
+"lon": 24.9830604
+},
+{
+"lat": 60.2159614,
+"lon": 24.9830619
+},
+{
+"lat": 60.2160437,
+"lon": 24.9830685
+},
+{
+"lat": 60.2161189,
+"lon": 24.9831311
+},
+{
+"lat": 60.216177,
+"lon": 24.983229
+},
+{
+"lat": 60.2162205,
+"lon": 24.9833649
+}
+],
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "1",
+"addr:postcode": "00560",
+"addr:street": "Viikintie",
+"building": "yes",
+"building:levels": "2",
+"fee": "yes",
+"name": "Pyöreä halli",
+"ref": "D",
+"tourism": "museum"
+}
+},
+{
+"type": "way",
+"id": 13780226,
+"bounds": {
+"minlat": 60.2159632,
+"minlon": 24.9822141,
+"maxlat": 60.2166141,
+"maxlon": 24.983289
+},
+"geometry": [
+{
+"lat": 60.2160983,
+"lon": 24.9822141
+},
+{
+"lat": 60.2166141,
+"lon": 24.9825291
+},
+{
+"lat": 60.2166069,
+"lon": 24.9825772
+},
+{
+"lat": 60.2165996,
+"lon": 24.9826253
+},
+{
+"lat": 60.2165453,
+"lon": 24.9829854
+},
+{
+"lat": 60.2164996,
+"lon": 24.983289
+},
+{
+"lat": 60.2159838,
+"lon": 24.982974
+},
+{
+"lat": 60.2160297,
+"lon": 24.9826697
+},
+{
+"lat": 60.2159632,
+"lon": 24.9826291
+},
+{
+"lat": 60.2159766,
+"lon": 24.9825403
+},
+{
+"lat": 60.21599,
+"lon": 24.9824514
+},
+{
+"lat": 60.2160564,
+"lon": 24.982492
+},
+{
+"lat": 60.2160715,
+"lon": 24.982392
+},
+{
+"lat": 60.2160983,
+"lon": 24.9822141
+}
+],
+"tags": {
+"building": "yes",
+"name": "Punatiilihalli",
+"ref": "B;C",
+"start_date": "after 1890",
+"tourism": "museum"
+}
+},
+{
+"type": "way",
+"id": 13780254,
+"bounds": {
+"minlat": 60.2160562,
+"minlon": 24.981726,
+"maxlat": 60.2166717,
+"maxlon": 24.9824294
+},
+"geometry": [
+{
+"lat": 60.2166173,
+"lon": 24.9824294
+},
+{
+"lat": 60.2161123,
+"lon": 24.982121
+},
+{
+"lat": 60.2160562,
+"lon": 24.9820867
+},
+{
+"lat": 60.2160727,
+"lon": 24.9819707
+},
+{
+"lat": 60.2161106,
+"lon": 24.981726
+},
+{
+"lat": 60.2161563,
+"lon": 24.9817539
+},
+{
+"lat": 60.216441,
+"lon": 24.9819277
+},
+{
+"lat": 60.2166717,
+"lon": 24.9820686
+},
+{
+"lat": 60.2166524,
+"lon": 24.9821962
+},
+{
+"lat": 60.2166173,
+"lon": 24.9824294
+}
+],
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "1",
+"addr:postcode": "00560",
+"addr:street": "Viikintie",
+"building": "yes",
+"name": "Suodatinhalli",
+"ref": "A",
+"tourism": "museum"
+}
+},
+{
+"type": "way",
+"id": 16158461,
+"bounds": {
+"minlat": 60.217208,
+"minlon": 24.9813073,
+"maxlat": 60.2173223,
+"maxlon": 24.9818853
+},
+"geometry": [
+{
+"lat": 60.2173223,
+"lon": 24.9818853
+},
+{
+"lat": 60.217208,
+"lon": 24.9813073
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"check_date:smoothness": "2026-10-22",
+"guideposted_leads_to_ref:backward": "140;170",
+"highway": "secondary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Viikintie",
+"name:fi": "Viikintie",
+"name:sv": "Viksvägen",
+"overtaking": "both",
+"parking:both": "lane",
+"parking:both:informal": "yes",
+"parking:both:orientation": "parallel",
+"paved:date:lanes:backward": "2011-09-16",
+"paved:date:lanes:forward": "2015",
+"paved:date:lanes:forward:previous": "2011-09-14",
+"priority_road": "designated",
+"priority_road:forward": "yes_unposted",
+"smoothness": "good",
+"snowplowing": "yes",
+"source:maxspeed": "FI:urban",
+"start_date": "before 1943",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 16817444,
+"bounds": {
+"minlat": 60.2432525,
+"minlon": 24.9717224,
+"maxlat": 60.2436484,
+"maxlon": 24.973381
+},
+"geometry": [
+{
+"lat": 60.2432525,
+"lon": 24.973381
+},
+{
+"lat": 60.2434151,
+"lon": 24.972738
+},
+{
+"lat": 60.2436484,
+"lon": 24.9717224
+}
+],
+"tags": {
+"bicycle": "no",
+"bridge": "yes",
+"foot": "no",
+"functional_class": "primary",
+"guideposted_leads_to_ref": "3",
+"highway": "trunk",
+"lanes": "3",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "80",
+"maxweight:signed": "no",
+"name": "Kehä I",
+"name:fi": "Kehä I",
+"name:sv": "Ring I",
+"oneway": "yes",
+"paved:date:lanes": "2015-08|2013|2011",
+"placement": "right_of:1",
+"priority_road": "yes_unposted",
+"ref": "101",
+"shoulder": "yes",
+"surface": "asphalt",
+"turn:lanes": "||merge_to_left"
+}
+},
+{
+"type": "way",
+"id": 16817448,
+"bounds": {
+"minlat": 60.2431473,
+"minlon": 24.971617,
+"maxlat": 60.2435397,
+"maxlon": 24.9732764
+},
+"geometry": [
+{
+"lat": 60.2435397,
+"lon": 24.971617
+},
+{
+"lat": 60.2433061,
+"lon": 24.9726347
+},
+{
+"lat": 60.2431473,
+"lon": 24.9732764
+}
+],
+"tags": {
+"bicycle": "no",
+"bridge": "yes",
+"foot": "no",
+"functional_class": "primary",
+"guideposted_leads_to_ref": "4;7",
+"highway": "trunk",
+"lanes": "3",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "80",
+"maxweight:signed": "no",
+"name": "Kehä I",
+"name:fi": "Kehä I",
+"name:sv": "Ring I",
+"oneway": "yes",
+"paved:date:lanes": "2022|2015-08|2015-08",
+"paved:date:previous:lanes": "||2010",
+"placement": "right_of:1",
+"priority_road": "designated",
+"ref": "101",
+"shoulder": "yes",
+"snowplowing": "yes",
+"snowplowing:category": "first",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 16820733,
+"bounds": {
+"minlat": 60.2167588,
+"minlon": 24.9737345,
+"maxlat": 60.2168442,
+"maxlon": 24.9756687
+},
+"geometry": [
+{
+"lat": 60.2168442,
+"lon": 24.9756687
+},
+{
+"lat": 60.2167588,
+"lon": 24.9737345
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"fi:hkr:kunnossapitoluokka": "I",
+"guideposted_leads_to_ref": "1;3",
+"halting": "no",
+"highway": "primary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Koskelantie",
+"name:fi": "Koskelantie",
+"name:sv": "Forsbyvägen",
+"oneway": "yes",
+"parking:both": "no",
+"parking:both:restriction": "no_stopping",
+"priority_road": "designated",
+"smoothness": "good",
+"snowplowing": "yes",
+"start_date": "1974",
+"surface": "asphalt",
+"turn:lanes": "through|through;right",
+"zone:traffic": "FI:urban"
+}
+},
+{
+"type": "way",
+"id": 16820737,
+"bounds": {
+"minlat": 60.2166439,
+"minlon": 24.9736085,
+"maxlat": 60.216722,
+"maxlon": 24.9755446
+},
+"geometry": [
+{
+"lat": 60.2166439,
+"lon": 24.9736085
+},
+{
+"lat": 60.2167132,
+"lon": 24.9753296
+},
+{
+"lat": 60.216722,
+"lon": 24.9755446
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"fi:hkr:kunnossapitoluokka": "I",
+"guideposted_leads_to_ref": "4;6;7;140;170",
+"highway": "primary",
+"lanes": "3",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Koskelantie",
+"name:fi": "Koskelantie",
+"name:sv": "Forsbyvägen",
+"oneway": "yes",
+"parking:both": "no",
+"parking:both:restriction": "no_stopping",
+"parking:condition:reason": "turning_lane",
+"paved:date": "2013",
+"placement": "right_of:2",
+"smoothness": "good",
+"snowplowing": "yes",
+"start_date": "1974",
+"surface": "asphalt",
+"turn:lanes": "left|left|through",
+"zone:traffic": "FI:urban"
+}
+},
+{
+"type": "way",
+"id": 17219354,
+"bounds": {
+"minlat": 60.2373076,
+"minlon": 24.9840948,
+"maxlat": 60.2378437,
+"maxlon": 24.9851277
+},
+"geometry": [
+{
+"lat": 60.2373076,
+"lon": 24.9840948
+},
+{
+"lat": 60.2378437,
+"lon": 24.9851277
+}
+],
+"tags": {
+"bridge": "yes",
+"electrified": "contact_line",
+"frequency": "50",
+"gauge": "1524",
+"layer": "1",
+"maxspeed": "120",
+"name": "Keravan kaupunkirata",
+"name:fi": "Keravan kaupunkirata",
+"name:sv": "Kervo stadsbana",
+"operator": "Väylävirasto",
+"passenger_lines": "4",
+"railway": "rail",
+"railway:jkv": "yes",
+"railway:preferred_direction": "forward",
+"railway:radio": "virve",
+"railway:rail": "continuous",
+"railway:track_class": "D",
+"railway:track_ref": "583",
+"railway:traffic_mode": "passenger",
+"railway:train_protection": "FI:ATP-VR/RHK",
+"ref": "003",
+"start_date": "1956..1979",
+"usage": "main",
+"voltage": "25000",
+"wikidata": "Q5397162",
+"wikipedia": "fi:Keravan kaupunkirata"
+}
+},
+{
+"type": "way",
+"id": 17249738,
+"bounds": {
+"minlat": 60.2412958,
+"minlon": 24.9810743,
+"maxlat": 60.241966,
+"maxlon": 24.9812717
+},
+"geometry": [
+{
+"lat": 60.241966,
+"lon": 24.9810743
+},
+{
+"lat": 60.2417776,
+"lon": 24.9811834
+},
+{
+"lat": 60.2416411,
+"lon": 24.9812348
+},
+{
+"lat": 60.2414784,
+"lon": 24.9812717
+},
+{
+"lat": 60.2412958,
+"lon": 24.9812688
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"foot": "yes",
+"highway": "primary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Pukinmäenkaari",
+"name:fi": "Pukinmäenkaari",
+"name:sv": "Bocksbackabågen",
+"oneway": "yes",
+"paved:date": "2025-07",
+"shoulder": "no",
+"sidewalk": "no",
+"smoothness": "excellent",
+"snowplowing": "yes",
+"start_date": "1990..1996",
+"surface": "asphalt",
+"turn:lanes": "left|through",
+"zone:traffic": "FI:urban"
+}
+},
+{
+"type": "way",
+"id": 17268661,
+"bounds": {
+"minlat": 60.23735,
+"minlon": 24.9840088,
+"maxlat": 60.2378865,
+"maxlon": 24.9850412
+},
+"geometry": [
+{
+"lat": 60.23735,
+"lon": 24.9840088
+},
+{
+"lat": 60.2378865,
+"lon": 24.9850412
+}
+],
+"tags": {
+"bridge": "yes",
+"description": "Helsinki–Riihimäki",
+"electrified": "contact_line",
+"frequency": "50",
+"gauge": "1524",
+"layer": "1",
+"maxspeed": "160",
+"name": "Päärata",
+"name:fi": "Päärata",
+"name:sv": "Stambanan",
+"operator": "Väylävirasto",
+"passenger_lines": "4",
+"railway": "rail",
+"railway:jkv": "yes",
+"railway:preferred_direction": "forward",
+"railway:radio": "virve",
+"railway:rail": "continuous",
+"railway:track_class": "D",
+"railway:track_ref": "582",
+"railway:traffic_mode": "passenger",
+"railway:train_protection": "FI:ATP-VR/RHK",
+"ref": "003",
+"start_date": "before 1952",
+"usage": "main",
+"voltage": "25000",
+"wikidata": "Q4357601",
+"wikipedia": "fi:Suomen päärata"
+}
+},
+{
+"type": "way",
+"id": 17441012,
+"bounds": {
+"minlat": 60.2651599,
+"minlon": 24.9688345,
+"maxlat": 60.2658841,
+"maxlon": 24.969574
+},
+"geometry": [
+{
+"lat": 60.2651599,
+"lon": 24.9688345
+},
+{
+"lat": 60.2658841,
+"lon": 24.969574
+}
+],
+"tags": {
+"bridge": "yes",
+"functional_class": "primary",
+"highway": "motorway",
+"lanes": "2",
+"layer": "1",
+"light:method": "high_pressure_sodium",
+"lit": "yes",
+"maxspeed": "80",
+"name": "Tuusulanväylä",
+"name:fi": "Tuusulanväylä",
+"name:sv": "Tusbyleden",
+"oneway": "yes",
+"priority_road": "designated",
+"ref": "45",
+"snowplowing": "yes",
+"snowplowing:category": "first",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 17967517,
+"bounds": {
+"minlat": 60.2194507,
+"minlon": 24.9786928,
+"maxlat": 60.2196721,
+"maxlon": 24.9791393
+},
+"geometry": [
+{
+"lat": 60.2194507,
+"lon": 24.9786928
+},
+{
+"lat": 60.2196721,
+"lon": 24.9791393
+}
+],
+"tags": {
+"bridge": "yes",
+"highway": "motorway",
+"int_ref": "E 75",
+"lanes": "2",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "80",
+"name": "Lahdenväylä",
+"name:fi": "Lahdenväylä",
+"name:sv": "Lahtisleden",
+"oneway": "yes",
+"paved:date": "2014-09",
+"paved:date:previous:lanes": "2012-07-24|2012-07-25",
+"placement": "transition",
+"ref": "4",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 17967521,
+"bounds": {
+"minlat": 60.2197018,
+"minlon": 24.9787484,
+"maxlat": 60.2202994,
+"maxlon": 24.9798679
+},
+"geometry": [
+{
+"lat": 60.2202994,
+"lon": 24.9798679
+},
+{
+"lat": 60.2197018,
+"lon": 24.9787484
+}
+],
+"tags": {
+"bridge": "yes",
+"highway": "motorway",
+"int_ref": "E 75",
+"lanes": "3",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "80",
+"name": "Lahdenväylä",
+"name:fi": "Lahdenväylä",
+"name:sv": "Lahtisleden",
+"oneway": "yes",
+"paved:date:lanes": "2016-07-20|2014-09",
+"paved:date:lanes:previous": "2014-09|",
+"placement": "middle_of:1",
+"ref": "4",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 17972313,
+"bounds": {
+"minlat": 60.2307179,
+"minlon": 24.9942474,
+"maxlat": 60.2310156,
+"maxlon": 24.9953849
+},
+"geometry": [
+{
+"lat": 60.2307179,
+"lon": 24.9952997
+},
+{
+"lat": 60.2307493,
+"lon": 24.9950875
+},
+{
+"lat": 60.2308202,
+"lon": 24.9946084
+},
+{
+"lat": 60.2308737,
+"lon": 24.9942474
+},
+{
+"lat": 60.230971,
+"lon": 24.9943058
+},
+{
+"lat": 60.2310156,
+"lon": 24.9943326
+},
+{
+"lat": 60.2308599,
+"lon": 24.9953849
+},
+{
+"lat": 60.2308179,
+"lon": 24.9953597
+},
+{
+"lat": 60.2307889,
+"lon": 24.9953423
+},
+{
+"lat": 60.2307179,
+"lon": 24.9952997
+}
+],
+"tags": {
+"access": "private",
+"addr:city": "Helsinki",
+"addr:housenumber": "7",
+"addr:postcode": "00710",
+"addr:street": "Harjannetie",
+"amenity": "parking",
+"building": "yes",
+"parking": "multi-storey",
+"start_date": "2001..2005"
+}
+},
+{
+"type": "way",
+"id": 24407358,
+"bounds": {
+"minlat": 60.2360914,
+"minlon": 24.9737731,
+"maxlat": 60.2371967,
+"maxlon": 24.9758674
+},
+"geometry": [
+{
+"lat": 60.2371967,
+"lon": 24.975514
+},
+{
+"lat": 60.2370385,
+"lon": 24.9758674
+},
+{
+"lat": 60.2369947,
+"lon": 24.9757836
+},
+{
+"lat": 60.2369455,
+"lon": 24.9756897
+},
+{
+"lat": 60.2369011,
+"lon": 24.9757805
+},
+{
+"lat": 60.2364664,
+"lon": 24.9749565
+},
+{
+"lat": 60.2365351,
+"lon": 24.974854
+},
+{
+"lat": 60.236482,
+"lon": 24.9747526
+},
+{
+"lat": 60.2364152,
+"lon": 24.9746249
+},
+{
+"lat": 60.2363603,
+"lon": 24.9747415
+},
+{
+"lat": 60.2362628,
+"lon": 24.9745551
+},
+{
+"lat": 60.2362529,
+"lon": 24.9745362
+},
+{
+"lat": 60.2360914,
+"lon": 24.9742274
+},
+{
+"lat": 60.2361446,
+"lon": 24.9741147
+},
+{
+"lat": 60.236242,
+"lon": 24.9739078
+},
+{
+"lat": 60.2363055,
+"lon": 24.9737731
+},
+{
+"lat": 60.2371967,
+"lon": 24.975514
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"lit": "yes",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 24407365,
+"bounds": {
+"minlat": 60.2368527,
+"minlon": 24.97353,
+"maxlat": 60.2375134,
+"maxlon": 24.9749313
+},
+"geometry": [
+{
+"lat": 60.2369587,
+"lon": 24.97353
+},
+{
+"lat": 60.2369076,
+"lon": 24.9736355
+},
+{
+"lat": 60.2368775,
+"lon": 24.9736961
+},
+{
+"lat": 60.2368527,
+"lon": 24.9737462
+},
+{
+"lat": 60.2372964,
+"lon": 24.9746389
+},
+{
+"lat": 60.2374571,
+"lon": 24.9749313
+},
+{
+"lat": 60.2374788,
+"lon": 24.9748784
+},
+{
+"lat": 60.237502,
+"lon": 24.9748147
+},
+{
+"lat": 60.2375134,
+"lon": 24.9747615
+},
+{
+"lat": 60.2374367,
+"lon": 24.9746159
+},
+{
+"lat": 60.2373795,
+"lon": 24.9745072
+},
+{
+"lat": 60.2373777,
+"lon": 24.9745011
+},
+{
+"lat": 60.2373772,
+"lon": 24.9744924
+},
+{
+"lat": 60.2373787,
+"lon": 24.974479
+},
+{
+"lat": 60.2374053,
+"lon": 24.9744283
+},
+{
+"lat": 60.2371573,
+"lon": 24.9739315
+},
+{
+"lat": 60.2371283,
+"lon": 24.9739891
+},
+{
+"lat": 60.2371202,
+"lon": 24.9739901
+},
+{
+"lat": 60.2371153,
+"lon": 24.9739814
+},
+{
+"lat": 60.2370689,
+"lon": 24.9738921
+},
+{
+"lat": 60.2370644,
+"lon": 24.9738835
+},
+{
+"lat": 60.2370613,
+"lon": 24.9738758
+},
+{
+"lat": 60.2370606,
+"lon": 24.9738654
+},
+{
+"lat": 60.2370622,
+"lon": 24.9738566
+},
+{
+"lat": 60.2370896,
+"lon": 24.9738022
+},
+{
+"lat": 60.2370551,
+"lon": 24.9737306
+},
+{
+"lat": 60.2369587,
+"lon": 24.97353
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 24429561,
+"bounds": {
+"minlat": 60.2196721,
+"minlon": 24.9791393,
+"maxlat": 60.2200436,
+"maxlon": 24.9798087
+},
+"geometry": [
+{
+"lat": 60.2196721,
+"lon": 24.9791393
+},
+{
+"lat": 60.2198426,
+"lon": 24.9794402
+},
+{
+"lat": 60.2200436,
+"lon": 24.9798087
+}
+],
+"tags": {
+"bridge": "yes",
+"highway": "motorway",
+"int_ref": "E 75",
+"lanes": "4",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "80",
+"name": "Lahdenväylä",
+"name:fi": "Lahdenväylä",
+"name:sv": "Lahtisleden",
+"oneway": "yes",
+"paved:date": "2014-09",
+"paved:date:lane:right": "2014-06",
+"paved:date:previous:lanes": "2012-07-24|2012-07-25|",
+"placement": "right_of:2",
+"ref": "4",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 24440909,
+"bounds": {
+"minlat": 60.2427926,
+"minlon": 24.9777671,
+"maxlat": 60.2429879,
+"maxlon": 24.9783555
+},
+"geometry": [
+{
+"lat": 60.2429879,
+"lon": 24.9778474
+},
+{
+"lat": 60.2429555,
+"lon": 24.9780376
+},
+{
+"lat": 60.2429671,
+"lon": 24.978048
+},
+{
+"lat": 60.24293,
+"lon": 24.9782625
+},
+{
+"lat": 60.2429183,
+"lon": 24.9782548
+},
+{
+"lat": 60.2429132,
+"lon": 24.9782854
+},
+{
+"lat": 60.2429095,
+"lon": 24.9783052
+},
+{
+"lat": 60.2428951,
+"lon": 24.9782947
+},
+{
+"lat": 60.2428909,
+"lon": 24.9783182
+},
+{
+"lat": 60.2428647,
+"lon": 24.9782998
+},
+{
+"lat": 60.2428589,
+"lon": 24.9783354
+},
+{
+"lat": 60.2428542,
+"lon": 24.9783485
+},
+{
+"lat": 60.2428465,
+"lon": 24.9783555
+},
+{
+"lat": 60.2428364,
+"lon": 24.9783537
+},
+{
+"lat": 60.2428312,
+"lon": 24.9783458
+},
+{
+"lat": 60.2428277,
+"lon": 24.9783365
+},
+{
+"lat": 60.2428261,
+"lon": 24.9783237
+},
+{
+"lat": 60.2428267,
+"lon": 24.9783115
+},
+{
+"lat": 60.2428327,
+"lon": 24.9782782
+},
+{
+"lat": 60.2428068,
+"lon": 24.9782596
+},
+{
+"lat": 60.2428109,
+"lon": 24.9782357
+},
+{
+"lat": 60.242796,
+"lon": 24.9782261
+},
+{
+"lat": 60.2428044,
+"lon": 24.9781764
+},
+{
+"lat": 60.2428008,
+"lon": 24.9781742
+},
+{
+"lat": 60.2427926,
+"lon": 24.9781682
+},
+{
+"lat": 60.2428303,
+"lon": 24.9779521
+},
+{
+"lat": 60.2428417,
+"lon": 24.9779592
+},
+{
+"lat": 60.2428743,
+"lon": 24.9777671
+},
+{
+"lat": 60.2429879,
+"lon": 24.9778474
+}
+],
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "55",
+"addr:postcode": "00720",
+"addr:street": "Pukinmäenkaari",
+"air_conditioning": "yes",
+"amenity": "fast_food",
+"branch": "Pukinmäki",
+"brand": "McDonald's",
+"brand:website": "https://www.mcdonalds.com",
+"brand:wikidata": "Q38076",
+"brand:wikipedia": "en:McDonald's",
+"building": "retail",
+"building:levels": "2",
+"cuisine": "burger",
+"delivery": "yes",
+"diet:halal": "no",
+"diet:kosher": "no",
+"diet:vegan": "yes",
+"diet:vegetarian": "yes",
+"drive_through": "yes",
+"highchair": "yes",
+"indoor_seating": "yes",
+"internet_access": "wlan",
+"internet_access:fee": "customers",
+"name": "McDonald's",
+"opening_hours": "24/7",
+"operator": "Carnis Oy",
+"outdoor_seating": "yes",
+"payment:cash": "yes",
+"payment:credit_cards": "yes",
+"payment:debit_cards": "yes",
+"payment:mastercard": "yes",
+"payment:visa": "yes",
+"roof:shape": "flat",
+"takeaway": "yes",
+"website": "https://www.mcdonalds.fi/",
+"wheelchair": "yes"
+}
+},
+{
+"type": "way",
+"id": 24440924,
+"bounds": {
+"minlat": 60.2427165,
+"minlon": 24.9785644,
+"maxlat": 60.2429933,
+"maxlon": 24.9793336
+},
+"geometry": [
+{
+"lat": 60.2427899,
+"lon": 24.9793336
+},
+{
+"lat": 60.2427165,
+"lon": 24.9792779
+},
+{
+"lat": 60.2428191,
+"lon": 24.9786805
+},
+{
+"lat": 60.2428953,
+"lon": 24.9787348
+},
+{
+"lat": 60.2429254,
+"lon": 24.9785644
+},
+{
+"lat": 60.2429933,
+"lon": 24.9786105
+},
+{
+"lat": 60.2428759,
+"lon": 24.9792862
+},
+{
+"lat": 60.2428068,
+"lon": 24.9792375
+},
+{
+"lat": 60.2427899,
+"lon": 24.9793336
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"lit": "yes",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 24484637,
+"bounds": {
+"minlat": 60.2262051,
+"minlon": 24.9822421,
+"maxlat": 60.2278679,
+"maxlon": 24.9851105
+},
+"geometry": [
+{
+"lat": 60.2277197,
+"lon": 24.984948
+},
+{
+"lat": 60.2275584,
+"lon": 24.9850269
+},
+{
+"lat": 60.2273958,
+"lon": 24.9851025
+},
+{
+"lat": 60.2273946,
+"lon": 24.9850535
+},
+{
+"lat": 60.2273632,
+"lon": 24.9850252
+},
+{
+"lat": 60.2273492,
+"lon": 24.9850452
+},
+{
+"lat": 60.2273319,
+"lon": 24.9851105
+},
+{
+"lat": 60.2271603,
+"lon": 24.9851067
+},
+{
+"lat": 60.2269204,
+"lon": 24.9847471
+},
+{
+"lat": 60.2266353,
+"lon": 24.9842724
+},
+{
+"lat": 60.2265586,
+"lon": 24.9839548
+},
+{
+"lat": 60.2262051,
+"lon": 24.9839022
+},
+{
+"lat": 60.226236,
+"lon": 24.9833911
+},
+{
+"lat": 60.2262737,
+"lon": 24.982624
+},
+{
+"lat": 60.2263447,
+"lon": 24.9825962
+},
+{
+"lat": 60.2264426,
+"lon": 24.9826185
+},
+{
+"lat": 60.2266379,
+"lon": 24.9825433
+},
+{
+"lat": 60.2266902,
+"lon": 24.982547
+},
+{
+"lat": 60.2267667,
+"lon": 24.9825085
+},
+{
+"lat": 60.226814,
+"lon": 24.9824416
+},
+{
+"lat": 60.2268522,
+"lon": 24.982371
+},
+{
+"lat": 60.2269055,
+"lon": 24.9823261
+},
+{
+"lat": 60.227151,
+"lon": 24.9822707
+},
+{
+"lat": 60.2272319,
+"lon": 24.9822421
+},
+{
+"lat": 60.2272927,
+"lon": 24.9822594
+},
+{
+"lat": 60.2274188,
+"lon": 24.9823805
+},
+{
+"lat": 60.2275139,
+"lon": 24.9824656
+},
+{
+"lat": 60.2275861,
+"lon": 24.9825243
+},
+{
+"lat": 60.2276554,
+"lon": 24.9825848
+},
+{
+"lat": 60.2276951,
+"lon": 24.9826046
+},
+{
+"lat": 60.2277024,
+"lon": 24.9827135
+},
+{
+"lat": 60.2277317,
+"lon": 24.9827876
+},
+{
+"lat": 60.2277635,
+"lon": 24.9828889
+},
+{
+"lat": 60.2277979,
+"lon": 24.9830321
+},
+{
+"lat": 60.2278269,
+"lon": 24.9831691
+},
+{
+"lat": 60.2278441,
+"lon": 24.9832875
+},
+{
+"lat": 60.2278625,
+"lon": 24.9834161
+},
+{
+"lat": 60.2278678,
+"lon": 24.9835039
+},
+{
+"lat": 60.2278679,
+"lon": 24.9835721
+},
+{
+"lat": 60.2278665,
+"lon": 24.9836665
+},
+{
+"lat": 60.2278581,
+"lon": 24.9837788
+},
+{
+"lat": 60.227832,
+"lon": 24.9839552
+},
+{
+"lat": 60.227816,
+"lon": 24.9839872
+},
+{
+"lat": 60.2278076,
+"lon": 24.9840026
+},
+{
+"lat": 60.2277973,
+"lon": 24.9840439
+},
+{
+"lat": 60.2277891,
+"lon": 24.984074
+},
+{
+"lat": 60.2277711,
+"lon": 24.984091
+},
+{
+"lat": 60.2277562,
+"lon": 24.9840939
+},
+{
+"lat": 60.2277473,
+"lon": 24.984099
+},
+{
+"lat": 60.2277395,
+"lon": 24.9841151
+},
+{
+"lat": 60.2277184,
+"lon": 24.9841216
+},
+{
+"lat": 60.2277013,
+"lon": 24.9841207
+},
+{
+"lat": 60.2276958,
+"lon": 24.9841345
+},
+{
+"lat": 60.2276843,
+"lon": 24.9841298
+},
+{
+"lat": 60.2276742,
+"lon": 24.9841368
+},
+{
+"lat": 60.2276535,
+"lon": 24.9841446
+},
+{
+"lat": 60.2276459,
+"lon": 24.9841507
+},
+{
+"lat": 60.2276411,
+"lon": 24.9841637
+},
+{
+"lat": 60.2276332,
+"lon": 24.984172
+},
+{
+"lat": 60.2276177,
+"lon": 24.984185
+},
+{
+"lat": 60.2276069,
+"lon": 24.9842176
+},
+{
+"lat": 60.2276048,
+"lon": 24.9842353
+},
+{
+"lat": 60.2275952,
+"lon": 24.9842705
+},
+{
+"lat": 60.2276029,
+"lon": 24.9842977
+},
+{
+"lat": 60.2276035,
+"lon": 24.9843204
+},
+{
+"lat": 60.2275949,
+"lon": 24.984333
+},
+{
+"lat": 60.2275975,
+"lon": 24.9843836
+},
+{
+"lat": 60.2276018,
+"lon": 24.9844068
+},
+{
+"lat": 60.2276041,
+"lon": 24.9844368
+},
+{
+"lat": 60.227614,
+"lon": 24.984488
+},
+{
+"lat": 60.2276236,
+"lon": 24.9845099
+},
+{
+"lat": 60.2276252,
+"lon": 24.9845372
+},
+{
+"lat": 60.2276299,
+"lon": 24.9845624
+},
+{
+"lat": 60.2276342,
+"lon": 24.984591
+},
+{
+"lat": 60.227652,
+"lon": 24.9846589
+},
+{
+"lat": 60.2276556,
+"lon": 24.9847047
+},
+{
+"lat": 60.2276635,
+"lon": 24.9847114
+},
+{
+"lat": 60.2276721,
+"lon": 24.9847633
+},
+{
+"lat": 60.2276725,
+"lon": 24.9847792
+},
+{
+"lat": 60.2276807,
+"lon": 24.9848151
+},
+{
+"lat": 60.2277197,
+"lon": 24.984948
+}
+],
+"tags": {
+"name": "Pikkukoski",
+"name:sv": "Lillforsen",
+"natural": "water",
+"water": "river"
+}
+},
+{
+"type": "way",
+"id": 26126020,
+"bounds": {
+"minlat": 60.2400106,
+"minlon": 24.9666025,
+"maxlat": 60.2402432,
+"maxlon": 24.9671186
+},
+"geometry": [
+{
+"lat": 60.2401634,
+"lon": 24.9666025
+},
+{
+"lat": 60.240087,
+"lon": 24.966666
+},
+{
+"lat": 60.2400106,
+"lon": 24.9667297
+},
+{
+"lat": 60.2400904,
+"lon": 24.9671186
+},
+{
+"lat": 60.2401619,
+"lon": 24.967059
+},
+{
+"lat": 60.2402432,
+"lon": 24.9669914
+},
+{
+"lat": 60.2401634,
+"lon": 24.9666025
+}
+],
+"tags": {
+"amenity": "parking"
+}
+},
+{
+"type": "way",
+"id": 26127581,
+"bounds": {
+"minlat": 60.2465177,
+"minlon": 24.9663618,
+"maxlat": 60.2466874,
+"maxlon": 24.9669997
+},
+"geometry": [
+{
+"lat": 60.2466243,
+"lon": 24.9663768
+},
+{
+"lat": 60.2465467,
+"lon": 24.9663618
+},
+{
+"lat": 60.2465177,
+"lon": 24.9669725
+},
+{
+"lat": 60.2465925,
+"lon": 24.966987
+},
+{
+"lat": 60.2466584,
+"lon": 24.9669997
+},
+{
+"lat": 60.2466874,
+"lon": 24.9663889
+},
+{
+"lat": 60.2466243,
+"lon": 24.9663768
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 26127790,
+"bounds": {
+"minlat": 60.2400662,
+"minlon": 24.9794571,
+"maxlat": 60.2404439,
+"maxlon": 24.9799418
+},
+"geometry": [
+{
+"lat": 60.240427,
+"lon": 24.9797759
+},
+{
+"lat": 60.2404439,
+"lon": 24.979672
+},
+{
+"lat": 60.2403534,
+"lon": 24.9794571
+},
+{
+"lat": 60.24024,
+"lon": 24.979634
+},
+{
+"lat": 60.2401921,
+"lon": 24.9796831
+},
+{
+"lat": 60.2401497,
+"lon": 24.979696
+},
+{
+"lat": 60.2400662,
+"lon": 24.9797825
+},
+{
+"lat": 60.2401288,
+"lon": 24.9799341
+},
+{
+"lat": 60.2402547,
+"lon": 24.9799048
+},
+{
+"lat": 60.2402826,
+"lon": 24.9799418
+},
+{
+"lat": 60.2403022,
+"lon": 24.9799418
+},
+{
+"lat": 60.2403326,
+"lon": 24.9799188
+},
+{
+"lat": 60.2403794,
+"lon": 24.9798551
+},
+{
+"lat": 60.240427,
+"lon": 24.9797759
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "no",
+"fee": "no",
+"park_ride": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 26243821,
+"bounds": {
+"minlat": 60.2570739,
+"minlon": 24.9760356,
+"maxlat": 60.2573138,
+"maxlon": 24.9771026
+},
+"geometry": [
+{
+"lat": 60.2570739,
+"lon": 24.9760356
+},
+{
+"lat": 60.2573138,
+"lon": 24.9771026
+}
+],
+"tags": {
+"bicycle": "designated",
+"bridge": "yes",
+"foot": "designated",
+"highway": "cycleway",
+"layer": "1",
+"lit": "yes",
+"name": "Tuomarinkylän jalankulku- ja pyöräilysilta",
+"segregated": "no",
+"snowplowing": "yes",
+"surface": "wood",
+"wikidata": "Q25454508",
+"wikipedia": "fi:Tuomarinkylän jalankulku- ja pyöräilysilta"
+}
+},
+{
+"type": "way",
+"id": 26245649,
+"bounds": {
+"minlat": 60.2169778,
+"minlon": 24.9800538,
+"maxlat": 60.2170721,
+"maxlon": 24.9805458
+},
+"geometry": [
+{
+"lat": 60.2170721,
+"lon": 24.9805458
+},
+{
+"lat": 60.2169778,
+"lon": 24.9800538
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"guideposted_leads_to_ref:backward": "140;170",
+"guideposted_leads_to_ref:forward": "4;7;E75",
+"highway": "secondary",
+"lanes": "3",
+"lanes:backward": "1",
+"lanes:forward": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Viikintie",
+"name:fi": "Viikintie",
+"name:sv": "Viksvägen",
+"overtaking": "no",
+"parking:both": "no",
+"parking:both:restriction": "no_stopping",
+"parking:condition:reason": "turning_lane;solid_line",
+"paved:date:lanes:backward": "2015",
+"placement:forward": "middle_of:1",
+"priority_road": "designated",
+"priority_road:forward": "yes_unposted",
+"smoothness": "good",
+"snowplowing": "yes",
+"source:maxspeed": "FI:urban",
+"start_date": "before 1943",
+"surface": "asphalt",
+"turn:lanes:forward": "left|through"
+}
+},
+{
+"type": "way",
+"id": 28398709,
+"bounds": {
+"minlat": 60.2425998,
+"minlon": 24.9784504,
+"maxlat": 60.2427543,
+"maxlon": 24.9792068
+},
+"geometry": [
+{
+"lat": 60.2427106,
+"lon": 24.9784504
+},
+{
+"lat": 60.2427543,
+"lon": 24.9786342
+},
+{
+"lat": 60.2426513,
+"lon": 24.9792068
+},
+{
+"lat": 60.2425998,
+"lon": 24.9790502
+},
+{
+"lat": 60.2427106,
+"lon": 24.9784504
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 29508367,
+"bounds": {
+"minlat": 60.2412898,
+"minlon": 24.9812609,
+"maxlat": 60.2419572,
+"maxlon": 24.9814349
+},
+"geometry": [
+{
+"lat": 60.2412898,
+"lon": 24.9814339
+},
+{
+"lat": 60.2414751,
+"lon": 24.9814349
+},
+{
+"lat": 60.2416446,
+"lon": 24.9814019
+},
+{
+"lat": 60.2417846,
+"lon": 24.9813511
+},
+{
+"lat": 60.2419572,
+"lon": 24.9812609
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"highway": "primary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Pukinmäenkaari",
+"name:fi": "Pukinmäenkaari",
+"name:sv": "Bocksbackabågen",
+"oneway": "yes",
+"paved:date": "2025-07",
+"shoulder": "no",
+"smoothness": "excellent",
+"snowplowing": "yes",
+"start_date": "1990..1996",
+"surface": "asphalt",
+"turn:lanes": "left|through",
+"zone:traffic": "FI:urban"
+}
+},
+{
+"type": "way",
+"id": 30280823,
+"bounds": {
+"minlat": 60.2330765,
+"minlon": 24.9827533,
+"maxlat": 60.2332946,
+"maxlon": 24.9832125
+},
+"geometry": [
+{
+"lat": 60.2332118,
+"lon": 24.9827533
+},
+{
+"lat": 60.2332946,
+"lon": 24.9830683
+},
+{
+"lat": 60.2332267,
+"lon": 24.9831407
+},
+{
+"lat": 60.2331961,
+"lon": 24.9831733
+},
+{
+"lat": 60.2331593,
+"lon": 24.9832125
+},
+{
+"lat": 60.2330765,
+"lon": 24.9828975
+},
+{
+"lat": 60.2332118,
+"lon": 24.9827533
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 30545072,
+"bounds": {
+"minlat": 60.2355293,
+"minlon": 24.9754034,
+"maxlat": 60.2363355,
+"maxlon": 24.9769556
+},
+"geometry": [
+{
+"lat": 60.2355937,
+"lon": 24.9754034
+},
+{
+"lat": 60.2355293,
+"lon": 24.9755404
+},
+{
+"lat": 60.2362711,
+"lon": 24.9769556
+},
+{
+"lat": 60.2363355,
+"lon": 24.9768187
+},
+{
+"lat": 60.2355937,
+"lon": 24.9754034
+}
+],
+"tags": {
+"access": "private",
+"amenity": "shelter",
+"building": "roof"
+}
+},
+{
+"type": "way",
+"id": 30707470,
+"bounds": {
+"minlat": 60.2372623,
+"minlon": 24.9841771,
+"maxlat": 60.2378009,
+"maxlon": 24.9852142
+},
+"geometry": [
+{
+"lat": 60.2372623,
+"lon": 24.9841771
+},
+{
+"lat": 60.2378009,
+"lon": 24.9852142
+}
+],
+"tags": {
+"bridge": "yes",
+"electrified": "contact_line",
+"frequency": "50",
+"gauge": "1524",
+"layer": "1",
+"maxspeed": "120",
+"name": "Keravan kaupunkirata",
+"name:fi": "Keravan kaupunkirata",
+"name:sv": "Kervo stadsbana",
+"operator": "Väylävirasto",
+"passenger_lines": "4",
+"railway": "rail",
+"railway:jkv": "yes",
+"railway:preferred_direction": "backward",
+"railway:radio": "virve",
+"railway:rail": "continuous",
+"railway:track_class": "D",
+"railway:track_ref": "584",
+"railway:traffic_mode": "passenger",
+"railway:train_protection": "FI:ATP-VR/RHK",
+"ref": "003",
+"start_date": "after 1991",
+"usage": "main",
+"voltage": "25000",
+"wikidata": "Q5397162",
+"wikipedia": "fi:Keravan kaupunkirata"
+}
+},
+{
+"type": "way",
+"id": 30707477,
+"bounds": {
+"minlat": 60.2373948,
+"minlon": 24.9839228,
+"maxlat": 60.2379292,
+"maxlon": 24.9849547
+},
+"geometry": [
+{
+"lat": 60.2373948,
+"lon": 24.9839228
+},
+{
+"lat": 60.2379292,
+"lon": 24.9849547
+}
+],
+"tags": {
+"bridge": "yes",
+"description": "Helsinki–Riihimäki",
+"electrified": "contact_line",
+"frequency": "50",
+"gauge": "1524",
+"layer": "1",
+"maxspeed": "160",
+"name": "Päärata",
+"name:fi": "Päärata",
+"name:sv": "Stambanan",
+"operator": "Väylävirasto",
+"passenger_lines": "4",
+"railway": "rail",
+"railway:jkv": "yes",
+"railway:preferred_direction": "backward",
+"railway:radio": "virve",
+"railway:rail": "continuous",
+"railway:track_class": "D",
+"railway:track_ref": "581",
+"railway:traffic_mode": "passenger",
+"railway:train_protection": "FI:ATP-VR/RHK",
+"ref": "003",
+"start_date": "before 1952",
+"usage": "main",
+"voltage": "25000",
+"wikidata": "Q4357601",
+"wikipedia": "fi:Suomen päärata"
+}
+},
+{
+"type": "way",
+"id": 31519824,
+"bounds": {
+"minlat": 60.216419,
+"minlon": 24.9806739,
+"maxlat": 60.2165234,
+"maxlon": 24.9810701
+},
+"geometry": [
+{
+"lat": 60.2165234,
+"lon": 24.9810701
+},
+{
+"lat": 60.2165139,
+"lon": 24.9809979
+},
+{
+"lat": 60.2165024,
+"lon": 24.9809165
+},
+{
+"lat": 60.2164876,
+"lon": 24.9808549
+},
+{
+"lat": 60.2164725,
+"lon": 24.9808029
+},
+{
+"lat": 60.2164484,
+"lon": 24.9807332
+},
+{
+"lat": 60.216419,
+"lon": 24.9806739
+}
+],
+"tags": {
+"start_date": "before 1943",
+"waterway": "weir"
+}
+},
+{
+"type": "way",
+"id": 32460602,
+"bounds": {
+"minlat": 60.2136173,
+"minlon": 24.9808162,
+"maxlat": 60.2147896,
+"maxlon": 24.9816434
+},
+"geometry": [
+{
+"lat": 60.2137317,
+"lon": 24.9808233
+},
+{
+"lat": 60.2139778,
+"lon": 24.980889
+},
+{
+"lat": 60.2139582,
+"lon": 24.9811459
+},
+{
+"lat": 60.2141506,
+"lon": 24.9811987
+},
+{
+"lat": 60.2141665,
+"lon": 24.9809918
+},
+{
+"lat": 60.2144721,
+"lon": 24.9810778
+},
+{
+"lat": 60.2144741,
+"lon": 24.9810474
+},
+{
+"lat": 60.2147896,
+"lon": 24.9811307
+},
+{
+"lat": 60.2147867,
+"lon": 24.9811684
+},
+{
+"lat": 60.2147843,
+"lon": 24.9812217
+},
+{
+"lat": 60.2147622,
+"lon": 24.9812165
+},
+{
+"lat": 60.2146029,
+"lon": 24.9811787
+},
+{
+"lat": 60.2145335,
+"lon": 24.9811622
+},
+{
+"lat": 60.214536,
+"lon": 24.9812202
+},
+{
+"lat": 60.2143852,
+"lon": 24.9812621
+},
+{
+"lat": 60.2143488,
+"lon": 24.9812743
+},
+{
+"lat": 60.2143379,
+"lon": 24.9812829
+},
+{
+"lat": 60.2141578,
+"lon": 24.9814249
+},
+{
+"lat": 60.2140164,
+"lon": 24.9816317
+},
+{
+"lat": 60.214005,
+"lon": 24.9816003
+},
+{
+"lat": 60.2139924,
+"lon": 24.9815691
+},
+{
+"lat": 60.2139541,
+"lon": 24.9816434
+},
+{
+"lat": 60.2136173,
+"lon": 24.980947
+},
+{
+"lat": 60.2136185,
+"lon": 24.9808162
+},
+{
+"lat": 60.213676,
+"lon": 24.9808228
+},
+{
+"lat": 60.2137317,
+"lon": 24.9808233
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"foot": "yes",
+"lit": "yes",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 37039791,
+"bounds": {
+"minlat": 60.2245836,
+"minlon": 24.9829521,
+"maxlat": 60.2247169,
+"maxlon": 24.9839299
+},
+"geometry": [
+{
+"lat": 60.2247169,
+"lon": 24.9829521
+},
+{
+"lat": 60.2245867,
+"lon": 24.9839071
+},
+{
+"lat": 60.2245836,
+"lon": 24.9839299
+}
+],
+"tags": {
+"bicycle": "designated",
+"bridge": "yes",
+"foot": "designated",
+"highway": "cycleway",
+"layer": "1",
+"lit": "yes",
+"name": "Viikinmäen kevyen liikenteen silta",
+"segregated": "no",
+"start_date": "2009-10-02",
+"surface": "wood",
+"wikidata": "Q97196449",
+"wikipedia": "fi:Viikinmäen kevyen liikenteen silta"
+}
+},
+{
+"type": "way",
+"id": 37353774,
+"bounds": {
+"minlat": 60.2164201,
+"minlon": 24.9844111,
+"maxlat": 60.2170188,
+"maxlon": 24.9853859
+},
+"geometry": [
+{
+"lat": 60.2165686,
+"lon": 24.9850964
+},
+{
+"lat": 60.2165488,
+"lon": 24.9851546
+},
+{
+"lat": 60.2164881,
+"lon": 24.9853859
+},
+{
+"lat": 60.2164201,
+"lon": 24.9853225
+},
+{
+"lat": 60.2164826,
+"lon": 24.9850883
+},
+{
+"lat": 60.2164973,
+"lon": 24.9850397
+},
+{
+"lat": 60.2165185,
+"lon": 24.9849904
+},
+{
+"lat": 60.2165368,
+"lon": 24.9849484
+},
+{
+"lat": 60.2165569,
+"lon": 24.9849086
+},
+{
+"lat": 60.216581,
+"lon": 24.9848755
+},
+{
+"lat": 60.2166067,
+"lon": 24.9848453
+},
+{
+"lat": 60.2166249,
+"lon": 24.9848244
+},
+{
+"lat": 60.2168201,
+"lon": 24.9846008
+},
+{
+"lat": 60.2169858,
+"lon": 24.9844111
+},
+{
+"lat": 60.2170065,
+"lon": 24.9844894
+},
+{
+"lat": 60.2170188,
+"lon": 24.9845389
+},
+{
+"lat": 60.2168017,
+"lon": 24.9847893
+},
+{
+"lat": 60.216652,
+"lon": 24.9849602
+},
+{
+"lat": 60.2166147,
+"lon": 24.9850022
+},
+{
+"lat": 60.2165906,
+"lon": 24.9850427
+},
+{
+"lat": 60.2165686,
+"lon": 24.9850964
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"operator": "Ravintola Helsinge",
+"parking": "street_side",
+"parking:condition": "destination",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 38917104,
+"bounds": {
+"minlat": 60.2135965,
+"minlon": 24.9785449,
+"maxlat": 60.2138159,
+"maxlon": 24.9792829
+},
+"geometry": [
+{
+"lat": 60.2137183,
+"lon": 24.9785449
+},
+{
+"lat": 60.2137756,
+"lon": 24.9785947
+},
+{
+"lat": 60.2137918,
+"lon": 24.9786087
+},
+{
+"lat": 60.2137571,
+"lon": 24.9787842
+},
+{
+"lat": 60.2137402,
+"lon": 24.9788698
+},
+{
+"lat": 60.2138159,
+"lon": 24.9789333
+},
+{
+"lat": 60.2137443,
+"lon": 24.9792829
+},
+{
+"lat": 60.2136696,
+"lon": 24.9792249
+},
+{
+"lat": 60.2135965,
+"lon": 24.979168
+},
+{
+"lat": 60.2137183,
+"lon": 24.9785449
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"parking:enforcement:operator": "ParkkiPate"
+}
+},
+{
+"type": "way",
+"id": 39163042,
+"bounds": {
+"minlat": 60.2229289,
+"minlon": 24.9886006,
+"maxlat": 60.2230493,
+"maxlon": 24.9891554
+},
+"geometry": [
+{
+"lat": 60.2229289,
+"lon": 24.9886006
+},
+{
+"lat": 60.2230493,
+"lon": 24.9891554
+}
+],
+"tags": {
+"bridge": "yes",
+"highway": "motorway",
+"int_ref": "E 75",
+"lanes": "3",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "100",
+"name": "Lahdenväylä",
+"name:fi": "Lahdenväylä",
+"name:sv": "Lahtisleden",
+"note": "Sillan peruskorjaus ohi ainakin 2009-10-28.",
+"oneway": "yes",
+"paved:date": "2019-06",
+"ref": "4",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 39163047,
+"bounds": {
+"minlat": 60.2230526,
+"minlon": 24.9884223,
+"maxlat": 60.2231794,
+"maxlon": 24.9889679
+},
+"geometry": [
+{
+"lat": 60.2231794,
+"lon": 24.9889679
+},
+{
+"lat": 60.2230526,
+"lon": 24.9884223
+}
+],
+"tags": {
+"bridge": "yes",
+"highway": "motorway",
+"int_ref": "E 75",
+"lanes": "3",
+"layer": "1",
+"light:method": "led",
+"lit": "yes",
+"maxspeed": "100",
+"name": "Lahdenväylä",
+"name:fi": "Lahdenväylä",
+"name:sv": "Lahtisleden",
+"note": "Sillan peruskorjaus ohi 2009-10-28",
+"oneway": "yes",
+"paved:date:lanes": "2016-07-20|2013-07-17|2014-09",
+"ref": "4",
+"start_date": "1967",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 45438611,
+"bounds": {
+"minlat": 60.2162979,
+"minlon": 24.9776287,
+"maxlat": 60.2164558,
+"maxlon": 24.9778542
+},
+"geometry": [
+{
+"lat": 60.2164393,
+"lon": 24.9776287
+},
+{
+"lat": 60.2164558,
+"lon": 24.977777
+},
+{
+"lat": 60.2163152,
+"lon": 24.9778542
+},
+{
+"lat": 60.2162979,
+"lon": 24.9777195
+},
+{
+"lat": 60.2164393,
+"lon": 24.9776287
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"foot": "yes",
+"operator": "Helsingin Vesi",
+"operator:wikidata": "Q5475441",
+"parking": "surface",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 45825258,
+"bounds": {
+"minlat": 60.2294331,
+"minlon": 24.9939735,
+"maxlat": 60.2295316,
+"maxlon": 24.9947106
+},
+"geometry": [
+{
+"lat": 60.2295316,
+"lon": 24.9947106
+},
+{
+"lat": 60.229481,
+"lon": 24.9943636
+},
+{
+"lat": 60.2294331,
+"lon": 24.9939735
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"fi:hkr:kunnossapitoluokka": "II",
+"highway": "tertiary",
+"lane_markings": "no",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "40",
+"name": "Harjannetie",
+"name:fi": "Harjannetie",
+"name:sv": "Krönvägen",
+"parking:condition:both:reason": "area",
+"parking:lane:both": "no_parking",
+"start_date": "2009-12",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 45842773,
+"bounds": {
+"minlat": 60.2276514,
+"minlon": 24.9810816,
+"maxlat": 60.2281555,
+"maxlon": 24.9813293
+},
+"geometry": [
+{
+"lat": 60.2276514,
+"lon": 24.9813293
+},
+{
+"lat": 60.227656,
+"lon": 24.981232
+},
+{
+"lat": 60.2276614,
+"lon": 24.9811568
+},
+{
+"lat": 60.2278297,
+"lon": 24.9811465
+},
+{
+"lat": 60.2278511,
+"lon": 24.9811
+},
+{
+"lat": 60.2281524,
+"lon": 24.9810816
+},
+{
+"lat": 60.228154,
+"lon": 24.9811904
+},
+{
+"lat": 60.2281544,
+"lon": 24.9812202
+},
+{
+"lat": 60.2281555,
+"lon": 24.9812928
+},
+{
+"lat": 60.2276514,
+"lon": 24.9813293
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"name": "Pikkukoski",
+"parking": "surface",
+"parking:condition": "free",
+"piste:amenity": "parking",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 46606605,
+"bounds": {
+"minlat": 60.2254476,
+"minlon": 24.9882214,
+"maxlat": 60.2258055,
+"maxlon": 24.988324
+},
+"geometry": [
+{
+"lat": 60.2258055,
+"lon": 24.9882214
+},
+{
+"lat": 60.2256389,
+"lon": 24.9882564
+},
+{
+"lat": 60.2254476,
+"lon": 24.988324
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"fi:hkr:kunnossapitoluokka": "II",
+"highway": "tertiary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "40",
+"name": "Harjannetie",
+"name:fi": "Harjannetie",
+"name:sv": "Krönvägen",
+"parking:condition:both:reason": "area",
+"parking:lane:both": "no_parking",
+"start_date": "2009-12",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 52148794,
+"bounds": {
+"minlat": 60.2138949,
+"minlon": 24.9780363,
+"maxlat": 60.214107,
+"maxlon": 24.9786526
+},
+"geometry": [
+{
+"lat": 60.2140743,
+"lon": 24.978082
+},
+{
+"lat": 60.214107,
+"lon": 24.9781075
+},
+{
+"lat": 60.2139802,
+"lon": 24.9786526
+},
+{
+"lat": 60.213966,
+"lon": 24.978641
+},
+{
+"lat": 60.2139418,
+"lon": 24.9786203
+},
+{
+"lat": 60.2139209,
+"lon": 24.9786025
+},
+{
+"lat": 60.2138949,
+"lon": 24.9785802
+},
+{
+"lat": 60.2140092,
+"lon": 24.9780363
+},
+{
+"lat": 60.2140365,
+"lon": 24.9780543
+},
+{
+"lat": 60.2140743,
+"lon": 24.978082
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"check_date:maxstay": "2025-05-26",
+"fee": "no",
+"maxstay": "4 hours",
+"parking": "surface",
+"parking:condition:area": "disc",
+"parking:condition:area:maxstay": "4 h",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 56638088,
+"bounds": {
+"minlat": 60.2160156,
+"minlon": 24.9858228,
+"maxlat": 60.2163319,
+"maxlon": 24.9869465
+},
+"geometry": [
+{
+"lat": 60.2160156,
+"lon": 24.9869057
+},
+{
+"lat": 60.2162925,
+"lon": 24.9858228
+},
+{
+"lat": 60.2163319,
+"lon": 24.9858636
+},
+{
+"lat": 60.2162229,
+"lon": 24.98629
+},
+{
+"lat": 60.216055,
+"lon": 24.9869465
+},
+{
+"lat": 60.2160156,
+"lon": 24.9869057
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "25",
+"capacity:private": "25",
+"lit": "yes",
+"parking": "street_side",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 56639258,
+"bounds": {
+"minlat": 60.2165453,
+"minlon": 24.9826253,
+"maxlat": 60.2166677,
+"maxlon": 24.983027
+},
+"geometry": [
+{
+"lat": 60.2166134,
+"lon": 24.983027
+},
+{
+"lat": 60.2165453,
+"lon": 24.9829854
+},
+{
+"lat": 60.2165996,
+"lon": 24.9826253
+},
+{
+"lat": 60.2166677,
+"lon": 24.9826668
+},
+{
+"lat": 60.2166134,
+"lon": 24.983027
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"capacity": "9",
+"lit": "yes",
+"operator": "Tekniikan museo",
+"parking": "surface",
+"parking:condition": "destination",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 56640316,
+"bounds": {
+"minlat": 60.2168844,
+"minlon": 24.9812939,
+"maxlat": 60.2169981,
+"maxlon": 24.9815029
+},
+"geometry": [
+{
+"lat": 60.2169981,
+"lon": 24.9813641
+},
+{
+"lat": 60.2169125,
+"lon": 24.9815029
+},
+{
+"lat": 60.2168844,
+"lon": 24.9814327
+},
+{
+"lat": 60.2169701,
+"lon": 24.9812939
+},
+{
+"lat": 60.2169981,
+"lon": 24.9813641
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"capacity": "5",
+"lit": "yes",
+"operator": "Helsinge",
+"parking": "surface",
+"parking:condition": "destination",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 57401227,
+"bounds": {
+"minlat": 60.2289807,
+"minlon": 24.9947962,
+"maxlat": 60.2293642,
+"maxlon": 24.9952484
+},
+"geometry": [
+{
+"lat": 60.2293295,
+"lon": 24.9947962
+},
+{
+"lat": 60.2289807,
+"lon": 24.9949532
+},
+{
+"lat": 60.2290071,
+"lon": 24.9951905
+},
+{
+"lat": 60.2290447,
+"lon": 24.9951736
+},
+{
+"lat": 60.229053,
+"lon": 24.9952484
+},
+{
+"lat": 60.2293642,
+"lon": 24.9951084
+},
+{
+"lat": 60.2293473,
+"lon": 24.9949568
+},
+{
+"lat": 60.2293295,
+"lon": 24.9947962
+}
+],
+"tags": {
+"access": "private",
+"addr:city": "Helsinki",
+"addr:country": "FI",
+"addr:housenumber": "12",
+"addr:postcode": "00710",
+"addr:street": "Harjannetie",
+"amenity": "parking",
+"building": "yes",
+"building:maintenance:operator": "Lassila&Tikanoja",
+"parking": "multi-storey",
+"start_date": "2004"
+}
+},
+{
+"type": "way",
+"id": 57401228,
+"bounds": {
+"minlat": 60.2320699,
+"minlon": 24.9962173,
+"maxlat": 60.2325024,
+"maxlon": 24.9970893
+},
+"geometry": [
+{
+"lat": 60.2323188,
+"lon": 24.9962173
+},
+{
+"lat": 60.2325024,
+"lon": 24.9967217
+},
+{
+"lat": 60.2322535,
+"lon": 24.9970893
+},
+{
+"lat": 60.2320699,
+"lon": 24.9965848
+},
+{
+"lat": 60.2323188,
+"lon": 24.9962173
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 57401241,
+"bounds": {
+"minlat": 60.2330163,
+"minlon": 24.996752,
+"maxlat": 60.2338885,
+"maxlon": 24.9981224
+},
+"geometry": [
+{
+"lat": 60.2335714,
+"lon": 24.9981224
+},
+{
+"lat": 60.2338885,
+"lon": 24.9976407
+},
+{
+"lat": 60.2338386,
+"lon": 24.9975147
+},
+{
+"lat": 60.2337344,
+"lon": 24.9972372
+},
+{
+"lat": 60.2336831,
+"lon": 24.9971006
+},
+{
+"lat": 60.2338437,
+"lon": 24.9968561
+},
+{
+"lat": 60.2338046,
+"lon": 24.996752
+},
+{
+"lat": 60.2337256,
+"lon": 24.996869
+},
+{
+"lat": 60.2336852,
+"lon": 24.9967583
+},
+{
+"lat": 60.233606,
+"lon": 24.9968753
+},
+{
+"lat": 60.2334833,
+"lon": 24.9970708
+},
+{
+"lat": 60.2334496,
+"lon": 24.9971222
+},
+{
+"lat": 60.2330163,
+"lon": 24.9977816
+},
+{
+"lat": 60.2330574,
+"lon": 24.9978912
+},
+{
+"lat": 60.2331055,
+"lon": 24.9980195
+},
+{
+"lat": 60.2333476,
+"lon": 24.9976511
+},
+{
+"lat": 60.2333197,
+"lon": 24.9975767
+},
+{
+"lat": 60.233351,
+"lon": 24.9975324
+},
+{
+"lat": 60.2334449,
+"lon": 24.9977837
+},
+{
+"lat": 60.2335714,
+"lon": 24.9981224
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 57401246,
+"bounds": {
+"minlat": 60.23313,
+"minlon": 24.9966624,
+"maxlat": 60.2333166,
+"maxlon": 24.9970365
+},
+"geometry": [
+{
+"lat": 60.23313,
+"lon": 24.9968327
+},
+{
+"lat": 60.2331748,
+"lon": 24.9967605
+},
+{
+"lat": 60.2332358,
+"lon": 24.9966624
+},
+{
+"lat": 60.2333166,
+"lon": 24.9968662
+},
+{
+"lat": 60.2332591,
+"lon": 24.9969588
+},
+{
+"lat": 60.2332108,
+"lon": 24.9970365
+},
+{
+"lat": 60.23313,
+"lon": 24.9968327
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 59846910,
+"bounds": {
+"minlat": 60.2164461,
+"minlon": 24.9792424,
+"maxlat": 60.2166819,
+"maxlon": 24.9795702
+},
+"geometry": [
+{
+"lat": 60.2166819,
+"lon": 24.979458
+},
+{
+"lat": 60.2164803,
+"lon": 24.9795702
+},
+{
+"lat": 60.2164461,
+"lon": 24.9793546
+},
+{
+"lat": 60.2166477,
+"lon": 24.9792424
+},
+{
+"lat": 60.2166819,
+"lon": 24.979458
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 71284399,
+"bounds": {
+"minlat": 60.2251551,
+"minlon": 24.9867112,
+"maxlat": 60.2256984,
+"maxlon": 24.9868364
+},
+"geometry": [
+{
+"lat": 60.2256984,
+"lon": 24.9867112
+},
+{
+"lat": 60.2251551,
+"lon": 24.9868364
+}
+],
+"tags": {
+"bicycle": "designated",
+"bridge": "yes",
+"covered": "yes",
+"foot": "designated",
+"highway": "cycleway",
+"layer": "1",
+"lit": "yes",
+"name": "Ristiretkeläistenkatu",
+"name:fi": "Ristiretkeläistenkatu",
+"name:sv": "Korsfarargatan",
+"segregated": "no",
+"surface": "wood"
+}
+},
+{
+"type": "way",
+"id": 71284402,
+"bounds": {
+"minlat": 60.2291809,
+"minlon": 24.9915193,
+"maxlat": 60.2293176,
+"maxlon": 24.9929225
+},
+"geometry": [
+{
+"lat": 60.2293176,
+"lon": 24.9929225
+},
+{
+"lat": 60.2291809,
+"lon": 24.9915193
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"fi:hkr:kunnossapitoluokka": "II",
+"highway": "tertiary",
+"lanes": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "40",
+"name": "Harjannetie",
+"name:fi": "Harjannetie",
+"name:sv": "Krönvägen",
+"parking:condition:both:reason": "area",
+"parking:lane:both": "no_parking",
+"smoothness": "good",
+"start_date": "2009-12",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 74375459,
+"bounds": {
+"minlat": 60.21648,
+"minlon": 24.9856691,
+"maxlat": 60.2168155,
+"maxlon": 24.9863196
+},
+"geometry": [
+{
+"lat": 60.2168155,
+"lon": 24.9861721
+},
+{
+"lat": 60.2166882,
+"lon": 24.9863196
+},
+{
+"lat": 60.2166272,
+"lon": 24.9860718
+},
+{
+"lat": 60.2166635,
+"lon": 24.9860373
+},
+{
+"lat": 60.21648,
+"lon": 24.9858557
+},
+{
+"lat": 60.2164943,
+"lon": 24.9857929
+},
+{
+"lat": 60.2165244,
+"lon": 24.9856691
+},
+{
+"lat": 60.2167399,
+"lon": 24.9858782
+},
+{
+"lat": 60.2167219,
+"lon": 24.9859579
+},
+{
+"lat": 60.2167657,
+"lon": 24.9861255
+},
+{
+"lat": 60.2167979,
+"lon": 24.9860932
+},
+{
+"lat": 60.2168155,
+"lon": 24.9861721
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"bicycle": "yes",
+"foot": "yes",
+"lit": "yes",
+"parking": "surface",
+"parking:condition": "private",
+"parking:enforcement:operator": "ParkkiPate",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 75734654,
+"bounds": {
+"minlat": 60.2170106,
+"minlon": 24.97724,
+"maxlat": 60.2171372,
+"maxlon": 24.978197
+},
+"geometry": [
+{
+"lat": 60.2170483,
+"lon": 24.978197
+},
+{
+"lat": 60.2170106,
+"lon": 24.9772545
+},
+{
+"lat": 60.2170994,
+"lon": 24.97724
+},
+{
+"lat": 60.2171372,
+"lon": 24.9781825
+},
+{
+"lat": 60.2170483,
+"lon": 24.978197
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "free",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 79577990,
+"bounds": {
+"minlat": 60.250856,
+"minlon": 24.98211,
+"maxlat": 60.2510323,
+"maxlon": 24.9827047
+},
+"geometry": [
+{
+"lat": 60.2510323,
+"lon": 24.9826442
+},
+{
+"lat": 60.2510319,
+"lon": 24.9826297
+},
+{
+"lat": 60.2510277,
+"lon": 24.9825653
+},
+{
+"lat": 60.2510143,
+"lon": 24.9822392
+},
+{
+"lat": 60.2509322,
+"lon": 24.982156
+},
+{
+"lat": 60.2508972,
+"lon": 24.98211
+},
+{
+"lat": 60.2508949,
+"lon": 24.9822096
+},
+{
+"lat": 60.250856,
+"lon": 24.9822059
+},
+{
+"lat": 60.2508631,
+"lon": 24.9827047
+},
+{
+"lat": 60.250938,
+"lon": 24.9826984
+},
+{
+"lat": 60.2509749,
+"lon": 24.9826495
+},
+{
+"lat": 60.2510323,
+"lon": 24.9826442
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "20",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 79741110,
+"bounds": {
+"minlat": 60.2530865,
+"minlon": 24.9833445,
+"maxlat": 60.2531421,
+"maxlon": 24.98349
+},
+"geometry": [
+{
+"lat": 60.2531375,
+"lon": 24.9833445
+},
+{
+"lat": 60.2530865,
+"lon": 24.9833514
+},
+{
+"lat": 60.2530911,
+"lon": 24.98349
+},
+{
+"lat": 60.2531421,
+"lon": 24.983483
+},
+{
+"lat": 60.2531406,
+"lon": 24.9834371
+},
+{
+"lat": 60.2531383,
+"lon": 24.9833701
+},
+{
+"lat": 60.2531375,
+"lon": 24.9833445
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"man_made": "canopy"
+}
+},
+{
+"type": "way",
+"id": 80517614,
+"bounds": {
+"minlat": 60.2228325,
+"minlon": 24.989954,
+"maxlat": 60.2234351,
+"maxlon": 24.9919348
+},
+"geometry": [
+{
+"lat": 60.2231614,
+"lon": 24.9905287
+},
+{
+"lat": 60.2230947,
+"lon": 24.9902556
+},
+{
+"lat": 60.223021,
+"lon": 24.989954
+},
+{
+"lat": 60.2228325,
+"lon": 24.9902847
+},
+{
+"lat": 60.222897,
+"lon": 24.9905487
+},
+{
+"lat": 60.2229666,
+"lon": 24.9908341
+},
+{
+"lat": 60.2230326,
+"lon": 24.9911044
+},
+{
+"lat": 60.2230992,
+"lon": 24.9913769
+},
+{
+"lat": 60.2231645,
+"lon": 24.9916442
+},
+{
+"lat": 60.2232356,
+"lon": 24.9919348
+},
+{
+"lat": 60.2233809,
+"lon": 24.9917262
+},
+{
+"lat": 60.2234351,
+"lon": 24.99165
+},
+{
+"lat": 60.2233651,
+"lon": 24.9913632
+},
+{
+"lat": 60.2233035,
+"lon": 24.9911109
+},
+{
+"lat": 60.223227,
+"lon": 24.9907976
+},
+{
+"lat": 60.2231614,
+"lon": 24.9905287
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"operator": "Metro-Auto Viikki",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 80762890,
+"bounds": {
+"minlat": 60.2232003,
+"minlon": 24.9865142,
+"maxlat": 60.2236818,
+"maxlon": 24.9876426
+},
+"geometry": [
+{
+"lat": 60.2236818,
+"lon": 24.9875991
+},
+{
+"lat": 60.2235789,
+"lon": 24.9876426
+},
+{
+"lat": 60.2235733,
+"lon": 24.987589
+},
+{
+"lat": 60.2235666,
+"lon": 24.9875247
+},
+{
+"lat": 60.2235237,
+"lon": 24.9875428
+},
+{
+"lat": 60.2234982,
+"lon": 24.9872983
+},
+{
+"lat": 60.2233901,
+"lon": 24.9873439
+},
+{
+"lat": 60.2233751,
+"lon": 24.9872
+},
+{
+"lat": 60.2233691,
+"lon": 24.9871423
+},
+{
+"lat": 60.2233243,
+"lon": 24.9871613
+},
+{
+"lat": 60.2232965,
+"lon": 24.9868944
+},
+{
+"lat": 60.2232864,
+"lon": 24.9867975
+},
+{
+"lat": 60.2232768,
+"lon": 24.9867052
+},
+{
+"lat": 60.2232071,
+"lon": 24.9867346
+},
+{
+"lat": 60.2232003,
+"lon": 24.9866699
+},
+{
+"lat": 60.2232655,
+"lon": 24.9866424
+},
+{
+"lat": 60.2234536,
+"lon": 24.9865629
+},
+{
+"lat": 60.2235687,
+"lon": 24.9865142
+},
+{
+"lat": 60.2236818,
+"lon": 24.9875991
+}
+],
+"tags": {
+"access": "private",
+"addr:city": "Helsinki",
+"addr:country": "FI",
+"addr:housenumber": "3",
+"addr:postcode": "00710",
+"addr:street": "Pähkinäsaarenkatu",
+"amenity": "parking",
+"building": "garage",
+"building:levels": "3",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 112791128,
+"bounds": {
+"minlat": 60.2403739,
+"minlon": 24.9837257,
+"maxlat": 60.2407913,
+"maxlon": 24.9848808
+},
+"geometry": [
+{
+"lat": 60.2403739,
+"lon": 24.9838785
+},
+{
+"lat": 60.2405033,
+"lon": 24.9837257
+},
+{
+"lat": 60.2406419,
+"lon": 24.9842018
+},
+{
+"lat": 60.2406637,
+"lon": 24.9841823
+},
+{
+"lat": 60.2407913,
+"lon": 24.9847555
+},
+{
+"lat": 60.2406524,
+"lon": 24.9848808
+},
+{
+"lat": 60.2405386,
+"lon": 24.9843685
+},
+{
+"lat": 60.2405312,
+"lon": 24.9843326
+},
+{
+"lat": 60.2405126,
+"lon": 24.9843547
+},
+{
+"lat": 60.2403739,
+"lon": 24.9838785
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 131741403,
+"bounds": {
+"minlat": 60.2432806,
+"minlon": 24.9772881,
+"maxlat": 60.2436546,
+"maxlon": 24.978522
+},
+"geometry": [
+{
+"lat": 60.2434097,
+"lon": 24.9772881
+},
+{
+"lat": 60.2432806,
+"lon": 24.977382
+},
+{
+"lat": 60.2434989,
+"lon": 24.978522
+},
+{
+"lat": 60.2436546,
+"lon": 24.9783879
+},
+{
+"lat": 60.2435746,
+"lon": 24.9780064
+},
+{
+"lat": 60.2435095,
+"lon": 24.9776958
+},
+{
+"lat": 60.2434976,
+"lon": 24.9777066
+},
+{
+"lat": 60.2434097,
+"lon": 24.9772881
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 132795019,
+"bounds": {
+"minlat": 60.2429077,
+"minlon": 24.9786193,
+"maxlat": 60.2431514,
+"maxlon": 24.9792201
+},
+"geometry": [
+{
+"lat": 60.2431514,
+"lon": 24.9787219
+},
+{
+"lat": 60.2430917,
+"lon": 24.979063
+},
+{
+"lat": 60.2430159,
+"lon": 24.9790084
+},
+{
+"lat": 60.2429789,
+"lon": 24.9792201
+},
+{
+"lat": 60.2429077,
+"lon": 24.9791698
+},
+{
+"lat": 60.2430047,
+"lon": 24.9786193
+},
+{
+"lat": 60.2430754,
+"lon": 24.9786684
+},
+{
+"lat": 60.2431061,
+"lon": 24.9786896
+},
+{
+"lat": 60.2431514,
+"lon": 24.9787219
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area:maxstay": "2 h",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 133131840,
+"bounds": {
+"minlat": 60.2262364,
+"minlon": 24.9877791,
+"maxlat": 60.2265767,
+"maxlon": 24.9881318
+},
+"geometry": [
+{
+"lat": 60.2262364,
+"lon": 24.9880991
+},
+{
+"lat": 60.226245,
+"lon": 24.987938
+},
+{
+"lat": 60.2262512,
+"lon": 24.9877791
+},
+{
+"lat": 60.2265767,
+"lon": 24.9878213
+},
+{
+"lat": 60.2265479,
+"lon": 24.9879782
+},
+{
+"lat": 60.2265353,
+"lon": 24.9880392
+},
+{
+"lat": 60.2265173,
+"lon": 24.9881318
+},
+{
+"lat": 60.2262364,
+"lon": 24.9880991
+}
+],
+"tags": {
+"access": "private",
+"addr:city": "Helsinki",
+"addr:country": "FI",
+"addr:housenumber": "1",
+"addr:postcode": "00710",
+"addr:street": "Eerik Pyhän kuja",
+"amenity": "parking",
+"building": "garage",
+"building:levels": "2",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 137364905,
+"bounds": {
+"minlat": 60.2641685,
+"minlon": 24.9717717,
+"maxlat": 60.2649305,
+"maxlon": 24.9725386
+},
+"geometry": [
+{
+"lat": 60.2641685,
+"lon": 24.9717717
+},
+{
+"lat": 60.264299,
+"lon": 24.9719722
+},
+{
+"lat": 60.2644091,
+"lon": 24.9721145
+},
+{
+"lat": 60.2645112,
+"lon": 24.9722276
+},
+{
+"lat": 60.2646443,
+"lon": 24.9723461
+},
+{
+"lat": 60.2647546,
+"lon": 24.9724271
+},
+{
+"lat": 60.2649305,
+"lon": 24.9725386
+}
+],
+"tags": {
+"bicycle": "use_sidepath",
+"bridge": "yes",
+"highway": "primary",
+"lanes": "3",
+"lanes:backward": "1",
+"lanes:forward": "2",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight:signed": "no",
+"name": "Vanha Tuusulantie",
+"name:fi": "Vanha Tuusulantie",
+"name:sv": "Gamla Tusbyvägen",
+"overtaking": "no",
+"parking:both": "no",
+"parking:both:restriction": "no_stopping",
+"shoulder": "no",
+"smoothness": "good",
+"snowplowing": "yes",
+"start_date": "before 1972",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 137364944,
+"bounds": {
+"minlat": 60.2568815,
+"minlon": 24.9769538,
+"maxlat": 60.2572873,
+"maxlon": 24.9776413
+},
+"geometry": [
+{
+"lat": 60.257137,
+"lon": 24.9776413
+},
+{
+"lat": 60.2570842,
+"lon": 24.9775245
+},
+{
+"lat": 60.2570237,
+"lon": 24.9776286
+},
+{
+"lat": 60.2569944,
+"lon": 24.9775829
+},
+{
+"lat": 60.2569724,
+"lon": 24.9774486
+},
+{
+"lat": 60.2569243,
+"lon": 24.9775093
+},
+{
+"lat": 60.2569136,
+"lon": 24.9774031
+},
+{
+"lat": 60.2568815,
+"lon": 24.9771569
+},
+{
+"lat": 60.2569272,
+"lon": 24.9770728
+},
+{
+"lat": 60.2570667,
+"lon": 24.9770189
+},
+{
+"lat": 60.2571074,
+"lon": 24.9769628
+},
+{
+"lat": 60.2572456,
+"lon": 24.9769538
+},
+{
+"lat": 60.2572873,
+"lon": 24.9771314
+},
+{
+"lat": 60.2571743,
+"lon": 24.9772198
+},
+{
+"lat": 60.257157,
+"lon": 24.9772541
+},
+{
+"lat": 60.2571667,
+"lon": 24.9773476
+},
+{
+"lat": 60.2571759,
+"lon": 24.977393
+},
+{
+"lat": 60.2572067,
+"lon": 24.9775448
+},
+{
+"lat": 60.257137,
+"lon": 24.9776413
+}
+],
+"tags": {
+"access": "yes",
+"addr:city": "Helsinki",
+"addr:housenumber": "6",
+"addr:postcode": "00780",
+"addr:street": "Jokipolku",
+"drinking_water": "no",
+"leisure": "bathing_place",
+"name": "Tapaninvainion uimaranta",
+"name:fi": "Tapaninvainion uimaranta",
+"name:sv": "Staffansslättens badstrand",
+"natural": "beach",
+"picnic_table": "yes",
+"shower": "yes",
+"sport": "swimming",
+"surface": "sand",
+"toilets": "yes"
+}
+},
+{
+"type": "way",
+"id": 137364949,
+"bounds": {
+"minlat": 60.2557361,
+"minlon": 24.9698721,
+"maxlat": 60.25585,
+"maxlon": 24.9702429
+},
+"geometry": [
+{
+"lat": 60.2557361,
+"lon": 24.9699092
+},
+{
+"lat": 60.2557793,
+"lon": 24.9698721
+},
+{
+"lat": 60.25585,
+"lon": 24.9702058
+},
+{
+"lat": 60.2558069,
+"lon": 24.9702429
+},
+{
+"lat": 60.2557361,
+"lon": 24.9699092
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 137365955,
+"bounds": {
+"minlat": 60.245978,
+"minlon": 24.9723207,
+"maxlat": 60.2462028,
+"maxlon": 24.9727076
+},
+"geometry": [
+{
+"lat": 60.2461711,
+"lon": 24.9727076
+},
+{
+"lat": 60.2461491,
+"lon": 24.9727019
+},
+{
+"lat": 60.2461153,
+"lon": 24.9726763
+},
+{
+"lat": 60.2460704,
+"lon": 24.9726571
+},
+{
+"lat": 60.2460304,
+"lon": 24.9726395
+},
+{
+"lat": 60.245978,
+"lon": 24.9726049
+},
+{
+"lat": 60.2459978,
+"lon": 24.9724731
+},
+{
+"lat": 60.2459988,
+"lon": 24.9723342
+},
+{
+"lat": 60.246144,
+"lon": 24.9723207
+},
+{
+"lat": 60.2461552,
+"lon": 24.9723235
+},
+{
+"lat": 60.2462028,
+"lon": 24.9723353
+},
+{
+"lat": 60.2461823,
+"lon": 24.9725771
+},
+{
+"lat": 60.2461711,
+"lon": 24.9727076
+}
+],
+"tags": {
+"leisure": "bathing_place",
+"name": "Pakilan uimaranta",
+"natural": "beach",
+"source": "Bing",
+"sport": "swimming"
+}
+},
+{
+"type": "way",
+"id": 137365956,
+"bounds": {
+"minlat": 60.2465588,
+"minlon": 24.9642987,
+"maxlat": 60.2468115,
+"maxlon": 24.9662348
+},
+"geometry": [
+{
+"lat": 60.2467075,
+"lon": 24.9662348
+},
+{
+"lat": 60.2466328,
+"lon": 24.9662168
+},
+{
+"lat": 60.2465588,
+"lon": 24.9661989
+},
+{
+"lat": 60.2465647,
+"lon": 24.9660984
+},
+{
+"lat": 60.2465877,
+"lon": 24.9657124
+},
+{
+"lat": 60.2466384,
+"lon": 24.9657247
+},
+{
+"lat": 60.2466517,
+"lon": 24.9655002
+},
+{
+"lat": 60.2466,
+"lon": 24.9654877
+},
+{
+"lat": 60.2466337,
+"lon": 24.9649222
+},
+{
+"lat": 60.246684,
+"lon": 24.9649343
+},
+{
+"lat": 60.2467028,
+"lon": 24.9646192
+},
+{
+"lat": 60.2466508,
+"lon": 24.9646067
+},
+{
+"lat": 60.2466691,
+"lon": 24.9642987
+},
+{
+"lat": 60.2467463,
+"lon": 24.9643173
+},
+{
+"lat": 60.2468115,
+"lon": 24.964333
+},
+{
+"lat": 60.2467925,
+"lon": 24.9646511
+},
+{
+"lat": 60.246748,
+"lon": 24.9646404
+},
+{
+"lat": 60.2467295,
+"lon": 24.9649514
+},
+{
+"lat": 60.2467808,
+"lon": 24.9649638
+},
+{
+"lat": 60.2467465,
+"lon": 24.9655416
+},
+{
+"lat": 60.2466922,
+"lon": 24.9655285
+},
+{
+"lat": 60.2466811,
+"lon": 24.9657158
+},
+{
+"lat": 60.2467375,
+"lon": 24.9657294
+},
+{
+"lat": 60.2467075,
+"lon": 24.9662348
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 137365957,
+"bounds": {
+"minlat": 60.2462838,
+"minlon": 24.9702179,
+"maxlat": 60.2464867,
+"maxlon": 24.9711369
+},
+"geometry": [
+{
+"lat": 60.24646,
+"lon": 24.9707765
+},
+{
+"lat": 60.2464563,
+"lon": 24.970851
+},
+{
+"lat": 60.2464422,
+"lon": 24.9711369
+},
+{
+"lat": 60.2462838,
+"lon": 24.971063
+},
+{
+"lat": 60.2463368,
+"lon": 24.9702179
+},
+{
+"lat": 60.2464867,
+"lon": 24.9702833
+},
+{
+"lat": 60.2464632,
+"lon": 24.970717
+},
+{
+"lat": 60.24646,
+"lon": 24.9707765
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 137365959,
+"bounds": {
+"minlat": 60.2467908,
+"minlon": 24.9670045,
+"maxlat": 60.2470409,
+"maxlon": 24.9676414
+},
+"geometry": [
+{
+"lat": 60.2468158,
+"lon": 24.9671407
+},
+{
+"lat": 60.2468161,
+"lon": 24.9671347
+},
+{
+"lat": 60.246822,
+"lon": 24.9670045
+},
+{
+"lat": 60.2470409,
+"lon": 24.9670479
+},
+{
+"lat": 60.2470176,
+"lon": 24.9676414
+},
+{
+"lat": 60.2467908,
+"lon": 24.9675895
+},
+{
+"lat": 60.2468118,
+"lon": 24.9672051
+},
+{
+"lat": 60.2468158,
+"lon": 24.9671407
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 138709723,
+"bounds": {
+"minlat": 60.2309599,
+"minlon": 24.9955811,
+"maxlat": 60.2312483,
+"maxlon": 24.9961715
+},
+"geometry": [
+{
+"lat": 60.2310851,
+"lon": 24.9955811
+},
+{
+"lat": 60.2311251,
+"lon": 24.9956907
+},
+{
+"lat": 60.2310624,
+"lon": 24.9957832
+},
+{
+"lat": 60.2310903,
+"lon": 24.9958599
+},
+{
+"lat": 60.2311531,
+"lon": 24.9957672
+},
+{
+"lat": 60.2311918,
+"lon": 24.9958735
+},
+{
+"lat": 60.231129,
+"lon": 24.9959662
+},
+{
+"lat": 60.2311411,
+"lon": 24.9959992
+},
+{
+"lat": 60.2312039,
+"lon": 24.9959064
+},
+{
+"lat": 60.2312483,
+"lon": 24.9960283
+},
+{
+"lat": 60.2311855,
+"lon": 24.9961212
+},
+{
+"lat": 60.2311701,
+"lon": 24.9960791
+},
+{
+"lat": 60.2311075,
+"lon": 24.9961715
+},
+{
+"lat": 60.2309599,
+"lon": 24.9957661
+},
+{
+"lat": 60.2310225,
+"lon": 24.9956736
+},
+{
+"lat": 60.2310851,
+"lon": 24.9955811
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "private",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 138709726,
+"bounds": {
+"minlat": 60.2310624,
+"minlon": 24.9956907,
+"maxlat": 60.2311531,
+"maxlon": 24.9958599
+},
+"geometry": [
+{
+"lat": 60.2311531,
+"lon": 24.9957672
+},
+{
+"lat": 60.2310903,
+"lon": 24.9958599
+},
+{
+"lat": 60.2310624,
+"lon": 24.9957832
+},
+{
+"lat": 60.2311251,
+"lon": 24.9956907
+},
+{
+"lat": 60.2311531,
+"lon": 24.9957672
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "destination",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 138709728,
+"bounds": {
+"minlat": 60.231129,
+"minlon": 24.9958735,
+"maxlat": 60.2312039,
+"maxlon": 24.9959992
+},
+"geometry": [
+{
+"lat": 60.2312039,
+"lon": 24.9959064
+},
+{
+"lat": 60.2311411,
+"lon": 24.9959992
+},
+{
+"lat": 60.231129,
+"lon": 24.9959662
+},
+{
+"lat": 60.2311918,
+"lon": 24.9958735
+},
+{
+"lat": 60.2312039,
+"lon": 24.9959064
+}
+],
+"tags": {
+"access": "destination",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "destination",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 138709733,
+"bounds": {
+"minlat": 60.2312897,
+"minlon": 24.995652,
+"maxlat": 60.2315259,
+"maxlon": 24.9960024
+},
+"geometry": [
+{
+"lat": 60.2315259,
+"lon": 24.995881
+},
+{
+"lat": 60.2314512,
+"lon": 24.9959956
+},
+{
+"lat": 60.2314108,
+"lon": 24.9958892
+},
+{
+"lat": 60.2313373,
+"lon": 24.9960024
+},
+{
+"lat": 60.2312897,
+"lon": 24.9958712
+},
+{
+"lat": 60.2314386,
+"lon": 24.995652
+},
+{
+"lat": 60.2314853,
+"lon": 24.9957745
+},
+{
+"lat": 60.2315259,
+"lon": 24.995881
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "private",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 141560779,
+"bounds": {
+"minlat": 60.2332311,
+"minlon": 24.9824863,
+"maxlat": 60.2334687,
+"maxlon": 24.9830305
+},
+"geometry": [
+{
+"lat": 60.2333677,
+"lon": 24.9824863
+},
+{
+"lat": 60.2334687,
+"lon": 24.9828928
+},
+{
+"lat": 60.2334019,
+"lon": 24.9829601
+},
+{
+"lat": 60.2333322,
+"lon": 24.9830305
+},
+{
+"lat": 60.2332311,
+"lon": 24.9826241
+},
+{
+"lat": 60.2333677,
+"lon": 24.9824863
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 141560780,
+"bounds": {
+"minlat": 60.233389,
+"minlon": 24.9822465,
+"maxlat": 60.233645,
+"maxlon": 24.982853
+},
+"geometry": [
+{
+"lat": 60.2335042,
+"lon": 24.982853
+},
+{
+"lat": 60.2334037,
+"lon": 24.9824472
+},
+{
+"lat": 60.233389,
+"lon": 24.9823879
+},
+{
+"lat": 60.2335298,
+"lon": 24.9822465
+},
+{
+"lat": 60.233645,
+"lon": 24.9827115
+},
+{
+"lat": 60.2335784,
+"lon": 24.9827784
+},
+{
+"lat": 60.2335042,
+"lon": 24.982853
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 152247490,
+"bounds": {
+"minlat": 60.2366992,
+"minlon": 24.9761026,
+"maxlat": 60.2371344,
+"maxlon": 24.9768692
+},
+"geometry": [
+{
+"lat": 60.2371344,
+"lon": 24.9761555
+},
+{
+"lat": 60.2371051,
+"lon": 24.9761026
+},
+{
+"lat": 60.2370302,
+"lon": 24.9761048
+},
+{
+"lat": 60.2366992,
+"lon": 24.9768099
+},
+{
+"lat": 60.236764,
+"lon": 24.9768099
+},
+{
+"lat": 60.2367942,
+"lon": 24.9768692
+},
+{
+"lat": 60.237055,
+"lon": 24.9763221
+},
+{
+"lat": 60.2371344,
+"lon": 24.9761555
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "disc",
+"parking:condition:area:default": "free",
+"parking:condition:area:maxstay": "2 h",
+"parking:condition:area:time_interval": "Mo-Fr 08:00-17:00; Sa 09:00-15:00",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 155510613,
+"bounds": {
+"minlat": 60.2437168,
+"minlon": 24.9646038,
+"maxlat": 60.2439713,
+"maxlon": 24.9650776
+},
+"geometry": [
+{
+"lat": 60.2438492,
+"lon": 24.9646173
+},
+{
+"lat": 60.2439215,
+"lon": 24.9646038
+},
+{
+"lat": 60.2439713,
+"lon": 24.9647181
+},
+{
+"lat": 60.2439621,
+"lon": 24.9649112
+},
+{
+"lat": 60.2439026,
+"lon": 24.965032
+},
+{
+"lat": 60.2437725,
+"lon": 24.9650776
+},
+{
+"lat": 60.2437168,
+"lon": 24.9649191
+},
+{
+"lat": 60.243815,
+"lon": 24.9647501
+},
+{
+"lat": 60.2438327,
+"lon": 24.9647315
+},
+{
+"lat": 60.2438492,
+"lon": 24.9646173
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 156653321,
+"bounds": {
+"minlat": 60.2175225,
+"minlon": 24.9876831,
+"maxlat": 60.2176629,
+"maxlon": 24.9879191
+},
+"geometry": [
+{
+"lat": 60.2176629,
+"lon": 24.987771
+},
+{
+"lat": 60.2175512,
+"lon": 24.9879191
+},
+{
+"lat": 60.2175225,
+"lon": 24.9878311
+},
+{
+"lat": 60.2176342,
+"lon": 24.9876831
+},
+{
+"lat": 60.2176629,
+"lon": 24.987771
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "private",
+"parking:enforcement:operator": "ParkkiPate",
+"snowplowing": "yes",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 156653323,
+"bounds": {
+"minlat": 60.2177279,
+"minlon": 24.9871874,
+"maxlat": 60.2178464,
+"maxlon": 24.9875114
+},
+"geometry": [
+{
+"lat": 60.2178464,
+"lon": 24.9874676
+},
+{
+"lat": 60.2178091,
+"lon": 24.9875114
+},
+{
+"lat": 60.2177279,
+"lon": 24.9872313
+},
+{
+"lat": 60.2177651,
+"lon": 24.9871874
+},
+{
+"lat": 60.2178464,
+"lon": 24.9874676
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "private",
+"parking:enforcement:operator": "ParkkiPate",
+"snowplowing": "yes",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 166525447,
+"bounds": {
+"minlat": 60.2491048,
+"minlon": 24.9749254,
+"maxlat": 60.2493323,
+"maxlon": 24.97546
+},
+"geometry": [
+{
+"lat": 60.2491637,
+"lon": 24.9749254
+},
+{
+"lat": 60.2491593,
+"lon": 24.9749447
+},
+{
+"lat": 60.2491454,
+"lon": 24.9750253
+},
+{
+"lat": 60.2491336,
+"lon": 24.9750941
+},
+{
+"lat": 60.2491104,
+"lon": 24.9752099
+},
+{
+"lat": 60.2491048,
+"lon": 24.9752628
+},
+{
+"lat": 60.249123,
+"lon": 24.975397
+},
+{
+"lat": 60.2491351,
+"lon": 24.9754559
+},
+{
+"lat": 60.2491507,
+"lon": 24.9754579
+},
+{
+"lat": 60.2491679,
+"lon": 24.97546
+},
+{
+"lat": 60.2492239,
+"lon": 24.9753766
+},
+{
+"lat": 60.2492784,
+"lon": 24.9752787
+},
+{
+"lat": 60.2493227,
+"lon": 24.9751175
+},
+{
+"lat": 60.2493262,
+"lon": 24.9750949
+},
+{
+"lat": 60.2493323,
+"lon": 24.975082
+},
+{
+"lat": 60.249312,
+"lon": 24.9749717
+},
+{
+"lat": 60.2492444,
+"lon": 24.9749729
+},
+{
+"lat": 60.2491637,
+"lon": 24.9749254
+}
+],
+"tags": {
+"natural": "beach",
+"sport": "swimming",
+"surface": "sand"
+}
+},
+{
+"type": "way",
+"id": 183388353,
+"bounds": {
+"minlat": 60.2578038,
+"minlon": 24.9788011,
+"maxlat": 60.257963,
+"maxlon": 24.9790179
+},
+"geometry": [
+{
+"lat": 60.2578038,
+"lon": 24.9789349
+},
+{
+"lat": 60.2579434,
+"lon": 24.9788011
+},
+{
+"lat": 60.257963,
+"lon": 24.9788841
+},
+{
+"lat": 60.2578234,
+"lon": 24.9790179
+},
+{
+"lat": 60.2578038,
+"lon": 24.9789349
+}
+],
+"tags": {
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"parking:condition:area": "free",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 204056257,
+"bounds": {
+"minlat": 60.2136081,
+"minlon": 24.9831791,
+"maxlat": 60.2136627,
+"maxlon": 24.9845385
+},
+"geometry": [
+{
+"lat": 60.2136627,
+"lon": 24.9845385
+},
+{
+"lat": 60.2136081,
+"lon": 24.9831791
+}
+],
+"tags": {
+"bridge": "yes",
+"foot": "yes",
+"highway": "cycleway",
+"layer": "2",
+"lit": "yes",
+"name": "Matinkaari",
+"piste:difficulty": "easy",
+"piste:grooming": "classic",
+"piste:lanes": "1",
+"piste:type": "nordic",
+"segregated": "no",
+"snowplowing": "yes",
+"start_date": "1998",
+"surface": "wood"
+}
+},
+{
+"type": "way",
+"id": 221836959,
+"bounds": {
+"minlat": 60.2512767,
+"minlon": 24.9793785,
+"maxlat": 60.2513585,
+"maxlon": 24.9805643
+},
+"geometry": [
+{
+"lat": 60.2513381,
+"lon": 24.9793785
+},
+{
+"lat": 60.2513585,
+"lon": 24.98056
+},
+{
+"lat": 60.2512971,
+"lon": 24.9805643
+},
+{
+"lat": 60.2512767,
+"lon": 24.9793828
+},
+{
+"lat": 60.2513381,
+"lon": 24.9793785
+}
+],
+"tags": {
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 235588072,
+"bounds": {
+"minlat": 60.2333903,
+"minlon": 24.9969104,
+"maxlat": 60.2334833,
+"maxlon": 24.9971222
+},
+"geometry": [
+{
+"lat": 60.2334271,
+"lon": 24.9969104
+},
+{
+"lat": 60.2334833,
+"lon": 24.9970708
+},
+{
+"lat": 60.2334496,
+"lon": 24.9971222
+},
+{
+"lat": 60.2333903,
+"lon": 24.9969639
+},
+{
+"lat": 60.2334271,
+"lon": 24.9969104
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 284792129,
+"bounds": {
+"minlat": 60.2305782,
+"minlon": 24.9888456,
+"maxlat": 60.2306617,
+"maxlon": 24.9890744
+},
+"geometry": [
+{
+"lat": 60.2305952,
+"lon": 24.9890281
+},
+{
+"lat": 60.2305873,
+"lon": 24.9890176
+},
+{
+"lat": 60.2305782,
+"lon": 24.9890452
+},
+{
+"lat": 60.2306001,
+"lon": 24.9890744
+},
+{
+"lat": 60.230609,
+"lon": 24.9890476
+},
+{
+"lat": 60.2306015,
+"lon": 24.9890376
+},
+{
+"lat": 60.2306617,
+"lon": 24.9888544
+},
+{
+"lat": 60.2306583,
+"lon": 24.9888498
+},
+{
+"lat": 60.2306552,
+"lon": 24.9888456
+},
+{
+"lat": 60.2305952,
+"lon": 24.9890281
+}
+],
+"tags": {
+"area": "yes",
+"canoe": "put_in",
+"man_made": "pier"
+}
+},
+{
+"type": "way",
+"id": 378438147,
+"bounds": {
+"minlat": 60.2180843,
+"minlon": 24.9824085,
+"maxlat": 60.2181724,
+"maxlon": 24.9825092
+},
+"geometry": [
+{
+"lat": 60.2180883,
+"lon": 24.9825092
+},
+{
+"lat": 60.2180843,
+"lon": 24.9824248
+},
+{
+"lat": 60.2181684,
+"lon": 24.9824085
+},
+{
+"lat": 60.2181724,
+"lon": 24.982493
+},
+{
+"lat": 60.2180883,
+"lon": 24.9825092
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"parking:condition:area": "private",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 487211838,
+"bounds": {
+"minlat": 60.2583025,
+"minlon": 24.9829359,
+"maxlat": 60.2583698,
+"maxlon": 24.9830958
+},
+"geometry": [
+{
+"lat": 60.2583698,
+"lon": 24.9830583
+},
+{
+"lat": 60.258337,
+"lon": 24.9830958
+},
+{
+"lat": 60.2583025,
+"lon": 24.9829733
+},
+{
+"lat": 60.2583355,
+"lon": 24.9829359
+},
+{
+"lat": 60.2583698,
+"lon": 24.9830583
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "roof",
+"layer": "1",
+"source": "MML2017"
+}
+},
+{
+"type": "way",
+"id": 578865244,
+"bounds": {
+"minlat": 60.2379855,
+"minlon": 24.9865291,
+"maxlat": 60.2384673,
+"maxlon": 24.9874102
+},
+"geometry": [
+{
+"lat": 60.2381203,
+"lon": 24.9865325
+},
+{
+"lat": 60.2379855,
+"lon": 24.9868134
+},
+{
+"lat": 60.2383045,
+"lon": 24.9874102
+},
+{
+"lat": 60.2383496,
+"lon": 24.9873207
+},
+{
+"lat": 60.2383811,
+"lon": 24.9873814
+},
+{
+"lat": 60.2384673,
+"lon": 24.9871977
+},
+{
+"lat": 60.2384332,
+"lon": 24.987135
+},
+{
+"lat": 60.2384626,
+"lon": 24.9870693
+},
+{
+"lat": 60.2381834,
+"lon": 24.9865291
+},
+{
+"lat": 60.2381537,
+"lon": 24.9865925
+},
+{
+"lat": 60.2381203,
+"lon": 24.9865325
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 596190322,
+"bounds": {
+"minlat": 60.2266232,
+"minlon": 24.9886123,
+"maxlat": 60.2268148,
+"maxlon": 24.9890197
+},
+"geometry": [
+{
+"lat": 60.2266701,
+"lon": 24.9886123
+},
+{
+"lat": 60.2266232,
+"lon": 24.9889455
+},
+{
+"lat": 60.2267654,
+"lon": 24.9890197
+},
+{
+"lat": 60.2267796,
+"lon": 24.9889342
+},
+{
+"lat": 60.2268148,
+"lon": 24.9886936
+},
+{
+"lat": 60.2266701,
+"lon": 24.9886123
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity:disabled": "1",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 603788490,
+"bounds": {
+"minlat": 60.2378977,
+"minlon": 24.9904468,
+"maxlat": 60.2380056,
+"maxlon": 24.9907271
+},
+"geometry": [
+{
+"lat": 60.2378977,
+"lon": 24.99066
+},
+{
+"lat": 60.2379373,
+"lon": 24.9906922
+},
+{
+"lat": 60.2379803,
+"lon": 24.9907271
+},
+{
+"lat": 60.2380056,
+"lon": 24.9905863
+},
+{
+"lat": 60.2379377,
+"lon": 24.9904468
+},
+{
+"lat": 60.2378977,
+"lon": 24.99066
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 638844045,
+"bounds": {
+"minlat": 60.2244342,
+"minlon": 24.9880251,
+"maxlat": 60.2248818,
+"maxlon": 24.9884436
+},
+"geometry": [
+{
+"lat": 60.2244342,
+"lon": 24.9883363
+},
+{
+"lat": 60.2244755,
+"lon": 24.9880251
+},
+{
+"lat": 60.2248818,
+"lon": 24.9881834
+},
+{
+"lat": 60.2248605,
+"lon": 24.9884033
+},
+{
+"lat": 60.2247286,
+"lon": 24.9883577
+},
+{
+"lat": 60.2247206,
+"lon": 24.9884436
+},
+{
+"lat": 60.2244342,
+"lon": 24.9883363
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"building": "garage",
+"building:levels": "2",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 641927816,
+"bounds": {
+"minlat": 60.2304798,
+"minlon": 24.9886033,
+"maxlat": 60.230886,
+"maxlon": 24.9903202
+},
+"geometry": [
+{
+"lat": 60.230886,
+"lon": 24.9886033
+},
+{
+"lat": 60.2306971,
+"lon": 24.9889324
+},
+{
+"lat": 60.2306389,
+"lon": 24.9890627
+},
+{
+"lat": 60.230591,
+"lon": 24.989193
+},
+{
+"lat": 60.2305578,
+"lon": 24.9893207
+},
+{
+"lat": 60.2305289,
+"lon": 24.9894649
+},
+{
+"lat": 60.230506,
+"lon": 24.9896116
+},
+{
+"lat": 60.2304875,
+"lon": 24.9897853
+},
+{
+"lat": 60.2304798,
+"lon": 24.9899457
+},
+{
+"lat": 60.2304806,
+"lon": 24.9901189
+},
+{
+"lat": 60.230488,
+"lon": 24.9903202
+}
+],
+"tags": {
+"bicycle": "designated",
+"bridge": "yes",
+"foot": "designated",
+"highway": "cycleway",
+"layer": "1",
+"name": "Tulvaniitynsilta",
+"name:fi": "Tulvaniitynsilta",
+"segregated": "no",
+"start_date": "2020-10-08",
+"surface": "asphalt",
+"wikidata": "Q108114827",
+"wikipedia": "fi:Tulvaniitynsilta"
+}
+},
+{
+"type": "way",
+"id": 648200512,
+"bounds": {
+"minlat": 60.2577271,
+"minlon": 24.9766974,
+"maxlat": 60.2577291,
+"maxlon": 24.9768102
+},
+"geometry": [
+{
+"lat": 60.2577291,
+"lon": 24.9768102
+},
+{
+"lat": 60.2577271,
+"lon": 24.9766974
+}
+],
+"tags": {
+"canoe": "put_in",
+"floating": "yes",
+"highway": "footway",
+"man_made": "pier",
+"surface": "wood"
+}
+},
+{
+"type": "way",
+"id": 653109763,
+"bounds": {
+"minlat": 60.217641,
+"minlon": 24.9829165,
+"maxlat": 60.2177154,
+"maxlon": 24.983066
+},
+"geometry": [
+{
+"lat": 60.217698,
+"lon": 24.9829165
+},
+{
+"lat": 60.2177154,
+"lon": 24.9829962
+},
+{
+"lat": 60.2176591,
+"lon": 24.983066
+},
+{
+"lat": 60.217641,
+"lon": 24.9829743
+},
+{
+"lat": 60.217698,
+"lon": 24.9829165
+}
+],
+"tags": {
+"amenity": "parking",
+"maxstay": "4 hours",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 653109764,
+"bounds": {
+"minlat": 60.217661,
+"minlon": 24.9825506,
+"maxlat": 60.2177599,
+"maxlon": 24.982732
+},
+"geometry": [
+{
+"lat": 60.2177599,
+"lon": 24.9825845
+},
+{
+"lat": 60.2177461,
+"lon": 24.9825506
+},
+{
+"lat": 60.2177026,
+"lon": 24.9826247
+},
+{
+"lat": 60.217661,
+"lon": 24.9826978
+},
+{
+"lat": 60.2176762,
+"lon": 24.982732
+},
+{
+"lat": 60.2177163,
+"lon": 24.9826576
+},
+{
+"lat": 60.2177599,
+"lon": 24.9825845
+}
+],
+"tags": {
+"amenity": "parking",
+"maxstay": "4 hours",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 653109765,
+"bounds": {
+"minlat": 60.2178237,
+"minlon": 24.982306,
+"maxlat": 60.2179756,
+"maxlon": 24.9824781
+},
+"geometry": [
+{
+"lat": 60.2179756,
+"lon": 24.9823539
+},
+{
+"lat": 60.2179693,
+"lon": 24.982306
+},
+{
+"lat": 60.2179198,
+"lon": 24.9823446
+},
+{
+"lat": 60.2178726,
+"lon": 24.9823884
+},
+{
+"lat": 60.2178237,
+"lon": 24.9824403
+},
+{
+"lat": 60.2178356,
+"lon": 24.9824781
+},
+{
+"lat": 60.2178808,
+"lon": 24.982429
+},
+{
+"lat": 60.217929,
+"lon": 24.9823858
+},
+{
+"lat": 60.2179756,
+"lon": 24.9823539
+}
+],
+"tags": {
+"amenity": "parking",
+"maxstay": "4 hours",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 653109766,
+"bounds": {
+"minlat": 60.2178782,
+"minlon": 24.9824157,
+"maxlat": 60.2179934,
+"maxlon": 24.9825439
+},
+"geometry": [
+{
+"lat": 60.2179934,
+"lon": 24.9824582
+},
+{
+"lat": 60.2179868,
+"lon": 24.9824157
+},
+{
+"lat": 60.2179294,
+"lon": 24.9824562
+},
+{
+"lat": 60.2178782,
+"lon": 24.9825054
+},
+{
+"lat": 60.2178881,
+"lon": 24.9825439
+},
+{
+"lat": 60.217936,
+"lon": 24.9825007
+},
+{
+"lat": 60.2179934,
+"lon": 24.9824582
+}
+],
+"tags": {
+"amenity": "parking",
+"maxstay": "4 hours",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 684860064,
+"bounds": {
+"minlat": 60.216626,
+"minlon": 24.9848929,
+"maxlat": 60.2170315,
+"maxlon": 24.9854621
+},
+"geometry": [
+{
+"lat": 60.2167538,
+"lon": 24.9854621
+},
+{
+"lat": 60.216626,
+"lon": 24.9853307
+},
+{
+"lat": 60.2166546,
+"lon": 24.9852133
+},
+{
+"lat": 60.2168576,
+"lon": 24.9849997
+},
+{
+"lat": 60.216959,
+"lon": 24.9848929
+},
+{
+"lat": 60.2170315,
+"lon": 24.9851418
+},
+{
+"lat": 60.2167538,
+"lon": 24.9854621
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"layer": "1",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 691661886,
+"bounds": {
+"minlat": 60.2311228,
+"minlon": 24.9886279,
+"maxlat": 60.2311732,
+"maxlon": 24.9909746
+},
+"geometry": [
+{
+"lat": 60.2311228,
+"lon": 24.9886279
+},
+{
+"lat": 60.2311732,
+"lon": 24.9909746
+}
+],
+"tags": {
+"bridge": "yes",
+"electrified": "contact_line",
+"frequency": "0",
+"gauge": "1000",
+"layer": "1",
+"maxspeed": "70",
+"name": "Maaherrantie",
+"name:fi": "Maaherrantie",
+"name:sv": "Landshövdinsvägen",
+"oneway": "yes",
+"opening_date": "2023-10-21",
+"railway": "light_rail",
+"start_date:bridge": "2023-10-21",
+"voltage": "750",
+"wikidata": "Q31085928",
+"wikipedia": "fi:Raide-Jokeri"
+}
+},
+{
+"type": "way",
+"id": 691661900,
+"bounds": {
+"minlat": 60.2311493,
+"minlon": 24.9886257,
+"maxlat": 60.2311994,
+"maxlon": 24.9909725
+},
+"geometry": [
+{
+"lat": 60.2311994,
+"lon": 24.9909725
+},
+{
+"lat": 60.2311493,
+"lon": 24.9886257
+}
+],
+"tags": {
+"bridge": "yes",
+"check_date": "2023-07-26",
+"electrified": "contact_line",
+"frequency": "0",
+"gauge": "1000",
+"layer": "1",
+"maxspeed": "70",
+"name": "Maaherrantie",
+"name:fi": "Maaherrantie",
+"name:sv": "Landshövdinsvägen",
+"note": "Rakennustyöt ja koeajot valmiina. Avautuu liikentelle viimeistään tammikuussa 2024.",
+"oneway": "yes",
+"opening_date": "2023-10-21",
+"railway": "light_rail",
+"start_date:bridge": "2023-10-21",
+"voltage": "750",
+"wikidata": "Q31085928",
+"wikipedia": "fi:Raide-Jokeri"
+}
+},
+{
+"type": "way",
+"id": 732690776,
+"bounds": {
+"minlat": 60.2412996,
+"minlon": 24.9756277,
+"maxlat": 60.2418112,
+"maxlon": 24.9774158
+},
+"geometry": [
+{
+"lat": 60.2413798,
+"lon": 24.9771769
+},
+{
+"lat": 60.2413033,
+"lon": 24.9771062
+},
+{
+"lat": 60.2416911,
+"lon": 24.9756277
+},
+{
+"lat": 60.2417499,
+"lon": 24.9756906
+},
+{
+"lat": 60.2417583,
+"lon": 24.9756537
+},
+{
+"lat": 60.2418112,
+"lon": 24.9757009
+},
+{
+"lat": 60.2414077,
+"lon": 24.9774158
+},
+{
+"lat": 60.2412996,
+"lon": 24.9773185
+},
+{
+"lat": 60.2413329,
+"lon": 24.9771883
+},
+{
+"lat": 60.2413688,
+"lon": 24.9772212
+},
+{
+"lat": 60.2413798,
+"lon": 24.9771769
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 876159795,
+"bounds": {
+"minlat": 60.2510685,
+"minlon": 24.982535,
+"maxlat": 60.2513425,
+"maxlon": 24.9828806
+},
+"geometry": [
+{
+"lat": 60.2513425,
+"lon": 24.9828462
+},
+{
+"lat": 60.2513357,
+"lon": 24.9826863
+},
+{
+"lat": 60.2513293,
+"lon": 24.982535
+},
+{
+"lat": 60.2510685,
+"lon": 24.9825617
+},
+{
+"lat": 60.2510685,
+"lon": 24.9826219
+},
+{
+"lat": 60.2510691,
+"lon": 24.9826563
+},
+{
+"lat": 60.2511053,
+"lon": 24.982652
+},
+{
+"lat": 60.2511068,
+"lon": 24.9827253
+},
+{
+"lat": 60.25111,
+"lon": 24.9828806
+},
+{
+"lat": 60.2513425,
+"lon": 24.9828462
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "20",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 876159796,
+"bounds": {
+"minlat": 60.2511386,
+"minlon": 24.9832621,
+"maxlat": 60.2513621,
+"maxlon": 24.9835867
+},
+"geometry": [
+{
+"lat": 60.2511386,
+"lon": 24.9832917
+},
+{
+"lat": 60.2511418,
+"lon": 24.983385
+},
+{
+"lat": 60.2511439,
+"lon": 24.9834455
+},
+{
+"lat": 60.2511457,
+"lon": 24.9834994
+},
+{
+"lat": 60.2511487,
+"lon": 24.9835867
+},
+{
+"lat": 60.2513621,
+"lon": 24.9835571
+},
+{
+"lat": 60.2513573,
+"lon": 24.9834158
+},
+{
+"lat": 60.2513521,
+"lon": 24.9832621
+},
+{
+"lat": 60.2511386,
+"lon": 24.9832917
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "20",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 876159797,
+"bounds": {
+"minlat": 60.2511287,
+"minlon": 24.9829006,
+"maxlat": 60.251351,
+"maxlon": 24.9832349
+},
+"geometry": [
+{
+"lat": 60.251351,
+"lon": 24.9832045
+},
+{
+"lat": 60.251346,
+"lon": 24.9830618
+},
+{
+"lat": 60.2513402,
+"lon": 24.9829006
+},
+{
+"lat": 60.2511287,
+"lon": 24.982931
+},
+{
+"lat": 60.2511323,
+"lon": 24.9830313
+},
+{
+"lat": 60.2511344,
+"lon": 24.9830922
+},
+{
+"lat": 60.2511361,
+"lon": 24.98314
+},
+{
+"lat": 60.2511395,
+"lon": 24.9832349
+},
+{
+"lat": 60.251351,
+"lon": 24.9832045
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "20",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 876159798,
+"bounds": {
+"minlat": 60.2511523,
+"minlon": 24.9836164,
+"maxlat": 60.2513764,
+"maxlon": 24.9839601
+},
+"geometry": [
+{
+"lat": 60.2511523,
+"lon": 24.9836422
+},
+{
+"lat": 60.2511557,
+"lon": 24.9837381
+},
+{
+"lat": 60.2511577,
+"lon": 24.983796
+},
+{
+"lat": 60.2511596,
+"lon": 24.9838499
+},
+{
+"lat": 60.2511623,
+"lon": 24.9839456
+},
+{
+"lat": 60.251267,
+"lon": 24.9839253
+},
+{
+"lat": 60.2512647,
+"lon": 24.9838386
+},
+{
+"lat": 60.2512736,
+"lon": 24.9838397
+},
+{
+"lat": 60.2512813,
+"lon": 24.9838471
+},
+{
+"lat": 60.2512875,
+"lon": 24.9838604
+},
+{
+"lat": 60.25129,
+"lon": 24.9839573
+},
+{
+"lat": 60.2513294,
+"lon": 24.9839583
+},
+{
+"lat": 60.2513764,
+"lon": 24.9839601
+},
+{
+"lat": 60.2513656,
+"lon": 24.9836164
+},
+{
+"lat": 60.2511523,
+"lon": 24.9836422
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"capacity": "15",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 947799797,
+"bounds": {
+"minlat": 60.4874089,
+"minlon": 25.1512907,
+"maxlat": 60.4876175,
+"maxlon": 25.1518679
+},
+"geometry": [
+{
+"lat": 60.4876175,
+"lon": 25.1512907
+},
+{
+"lat": 60.4874089,
+"lon": 25.1518679
+}
+],
+"tags": {
+"bridge": "yes",
+"goods": "no",
+"hgv": "no",
+"highway": "residential",
+"layer": "1",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Vaahteratie",
+"name:fi": "Vaahteratie",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 976407690,
+"bounds": {
+"minlat": 60.2144887,
+"minlon": 24.9862012,
+"maxlat": 60.2145647,
+"maxlon": 24.9863562
+},
+"geometry": [
+{
+"lat": 60.2145336,
+"lon": 24.9862012
+},
+{
+"lat": 60.2144887,
+"lon": 24.9862976
+},
+{
+"lat": 60.2145198,
+"lon": 24.9863562
+},
+{
+"lat": 60.2145647,
+"lon": 24.9862598
+},
+{
+"lat": 60.2145428,
+"lon": 24.9862185
+},
+{
+"lat": 60.2145336,
+"lon": 24.9862012
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"building": "yes",
+"fee": "no",
+"gender_segregated": "yes",
+"name": "Helsinki-huussi",
+"opening_hours": "24/7",
+"start_date": "2021-09-31",
+"toilets:disposal": "pitlatrine",
+"toilets:handwashing": "no",
+"toilets:position": "seated;urinal",
+"unisex": "yes",
+"wheelchair": "yes"
+}
+},
+{
+"type": "way",
+"id": 1024225714,
+"bounds": {
+"minlat": 60.2305259,
+"minlon": 24.9966619,
+"maxlat": 60.2309062,
+"maxlon": 24.9975846
+},
+"geometry": [
+{
+"lat": 60.2306952,
+"lon": 24.9975802
+},
+{
+"lat": 60.2306227,
+"lon": 24.9974889
+},
+{
+"lat": 60.2306002,
+"lon": 24.9975584
+},
+{
+"lat": 60.2305894,
+"lon": 24.9975846
+},
+{
+"lat": 60.2305259,
+"lon": 24.9974962
+},
+{
+"lat": 60.2306079,
+"lon": 24.9972643
+},
+{
+"lat": 60.2307744,
+"lon": 24.9966619
+},
+{
+"lat": 60.2308314,
+"lon": 24.9967212
+},
+{
+"lat": 60.2309062,
+"lon": 24.996815
+},
+{
+"lat": 60.2308788,
+"lon": 24.9969467
+},
+{
+"lat": 60.2307541,
+"lon": 24.997393
+},
+{
+"lat": 60.2306952,
+"lon": 24.9975802
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1042331193,
+"bounds": {
+"minlat": 60.2122847,
+"minlon": 24.9847396,
+"maxlat": 60.2162855,
+"maxlon": 24.9927951
+},
+"geometry": [
+{
+"lat": 60.2122847,
+"lon": 24.9878031
+},
+{
+"lat": 60.212392,
+"lon": 24.9874661
+},
+{
+"lat": 60.2123576,
+"lon": 24.9871501
+},
+{
+"lat": 60.2126371,
+"lon": 24.9860037
+},
+{
+"lat": 60.2133035,
+"lon": 24.9852072
+},
+{
+"lat": 60.2134701,
+"lon": 24.9847396
+},
+{
+"lat": 60.2136764,
+"lon": 24.9847896
+},
+{
+"lat": 60.2138768,
+"lon": 24.9848119
+},
+{
+"lat": 60.2139748,
+"lon": 24.9852096
+},
+{
+"lat": 60.2134533,
+"lon": 24.9862931
+},
+{
+"lat": 60.2135291,
+"lon": 24.9864363
+},
+{
+"lat": 60.2136785,
+"lon": 24.9867351
+},
+{
+"lat": 60.2137683,
+"lon": 24.9869194
+},
+{
+"lat": 60.2139506,
+"lon": 24.9872447
+},
+{
+"lat": 60.21383,
+"lon": 24.9875654
+},
+{
+"lat": 60.2142985,
+"lon": 24.9884297
+},
+{
+"lat": 60.2140926,
+"lon": 24.9889855
+},
+{
+"lat": 60.2146405,
+"lon": 24.9899646
+},
+{
+"lat": 60.2147017,
+"lon": 24.9900597
+},
+{
+"lat": 60.2147523,
+"lon": 24.9901572
+},
+{
+"lat": 60.215019,
+"lon": 24.9905617
+},
+{
+"lat": 60.2151281,
+"lon": 24.9905135
+},
+{
+"lat": 60.2156279,
+"lon": 24.9897364
+},
+{
+"lat": 60.2157128,
+"lon": 24.9894816
+},
+{
+"lat": 60.2157697,
+"lon": 24.9893865
+},
+{
+"lat": 60.2158762,
+"lon": 24.9893816
+},
+{
+"lat": 60.2159283,
+"lon": 24.9895203
+},
+{
+"lat": 60.2159459,
+"lon": 24.9896654
+},
+{
+"lat": 60.2159379,
+"lon": 24.9899605
+},
+{
+"lat": 60.2162847,
+"lon": 24.9911794
+},
+{
+"lat": 60.2162855,
+"lon": 24.9915051
+},
+{
+"lat": 60.2161758,
+"lon": 24.9919695
+},
+{
+"lat": 60.2161425,
+"lon": 24.9922053
+},
+{
+"lat": 60.2160778,
+"lon": 24.992303
+},
+{
+"lat": 60.2159012,
+"lon": 24.9924999
+},
+{
+"lat": 60.2158356,
+"lon": 24.9926233
+},
+{
+"lat": 60.215767,
+"lon": 24.9926996
+},
+{
+"lat": 60.2156552,
+"lon": 24.9927951
+},
+{
+"lat": 60.2140275,
+"lon": 24.9920617
+},
+{
+"lat": 60.2123163,
+"lon": 24.9878802
+},
+{
+"lat": 60.2122847,
+"lon": 24.9878031
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Pornaistenniemen tervaleppälehto",
+"name:fi": "Pornaistenniemen tervaleppälehto",
+"protect_class": "4",
+"protection_title": "Yksityiset suojelualueet",
+"ref": "53",
+"start_date": "16.05.2016"
+}
+},
+{
+"type": "way",
+"id": 1043578738,
+"bounds": {
+"minlat": 60.2544227,
+"minlon": 24.9705071,
+"maxlat": 60.2544566,
+"maxlon": 24.970588
+},
+"geometry": [
+{
+"lat": 60.2544227,
+"lon": 24.970543
+},
+{
+"lat": 60.2544297,
+"lon": 24.9705847
+},
+{
+"lat": 60.2544454,
+"lon": 24.970588
+},
+{
+"lat": 60.2544566,
+"lon": 24.9705572
+},
+{
+"lat": 60.254455,
+"lon": 24.9705255
+},
+{
+"lat": 60.2544417,
+"lon": 24.9705071
+},
+{
+"lat": 60.2544256,
+"lon": 24.9705146
+},
+{
+"lat": 60.2544227,
+"lon": 24.970543
+}
+],
+"tags": {
+"amenity": "shelter",
+"bench": "yes",
+"building": "yes",
+"height": "2.5",
+"shelter_type": "gazebo"
+}
+},
+{
+"type": "way",
+"id": 1052342193,
+"bounds": {
+"minlat": 60.2394215,
+"minlon": 24.9906841,
+"maxlat": 60.2396082,
+"maxlon": 24.9909756
+},
+"geometry": [
+{
+"lat": 60.2396082,
+"lon": 24.9907394
+},
+{
+"lat": 60.2395134,
+"lon": 24.9906841
+},
+{
+"lat": 60.2394215,
+"lon": 24.9908244
+},
+{
+"lat": 60.2394917,
+"lon": 24.9909756
+},
+{
+"lat": 60.2395045,
+"lon": 24.990951
+},
+{
+"lat": 60.2395524,
+"lon": 24.990859
+},
+{
+"lat": 60.2396082,
+"lon": 24.9907394
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"capacity:disabled": "no",
+"fee": "no",
+"lit": "no",
+"maxstay:conditional": "1 hour @ (08:00-17:00)",
+"operator": "Helsingin kaupunki",
+"operator:type": "government",
+"operator:website": "https://hel.fi",
+"operator:wikidata": "Q1757",
+"operator:wikipedia": "fi:Helsinki",
+"orientation": "perpendicular",
+"park_ride": "no",
+"parking": "street_side",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1151175089,
+"bounds": {
+"minlat": 60.223736,
+"minlon": 24.9892056,
+"maxlat": 60.2240537,
+"maxlon": 24.9897912
+},
+"geometry": [
+{
+"lat": 60.2240447,
+"lon": 24.9892931
+},
+{
+"lat": 60.2239333,
+"lon": 24.9893083
+},
+{
+"lat": 60.2239316,
+"lon": 24.9892585
+},
+{
+"lat": 60.2239298,
+"lon": 24.9892056
+},
+{
+"lat": 60.2237925,
+"lon": 24.9892248
+},
+{
+"lat": 60.2237993,
+"lon": 24.9893713
+},
+{
+"lat": 60.223736,
+"lon": 24.9893819
+},
+{
+"lat": 60.2237414,
+"lon": 24.9894957
+},
+{
+"lat": 60.2237591,
+"lon": 24.9897912
+},
+{
+"lat": 60.2239033,
+"lon": 24.989768
+},
+{
+"lat": 60.2240537,
+"lon": 24.9894799
+},
+{
+"lat": 60.2240491,
+"lon": 24.9893845
+},
+{
+"lat": 60.2240447,
+"lon": 24.9892931
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1156723027,
+"bounds": {
+"minlat": 60.2285734,
+"minlon": 24.9896354,
+"maxlat": 60.2288384,
+"maxlon": 24.9899233
+},
+"geometry": [
+{
+"lat": 60.2285734,
+"lon": 24.9897168
+},
+{
+"lat": 60.2285901,
+"lon": 24.9896354
+},
+{
+"lat": 60.2288384,
+"lon": 24.9898419
+},
+{
+"lat": 60.2288217,
+"lon": 24.9899233
+},
+{
+"lat": 60.2285734,
+"lon": 24.9897168
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1156723028,
+"bounds": {
+"minlat": 60.2283557,
+"minlon": 24.9893706,
+"maxlat": 60.2286163,
+"maxlon": 24.990123
+},
+"geometry": [
+{
+"lat": 60.2286163,
+"lon": 24.9894772
+},
+{
+"lat": 60.2284838,
+"lon": 24.990123
+},
+{
+"lat": 60.2284539,
+"lon": 24.9900981
+},
+{
+"lat": 60.2283937,
+"lon": 24.9900479
+},
+{
+"lat": 60.2283557,
+"lon": 24.9900163
+},
+{
+"lat": 60.2284882,
+"lon": 24.9893706
+},
+{
+"lat": 60.2286163,
+"lon": 24.9894772
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1158159541,
+"bounds": {
+"minlat": 60.236689,
+"minlon": 24.9818262,
+"maxlat": 60.2369306,
+"maxlon": 24.9822956
+},
+"geometry": [
+{
+"lat": 60.2367366,
+"lon": 24.9818262
+},
+{
+"lat": 60.2369306,
+"lon": 24.9821937
+},
+{
+"lat": 60.236883,
+"lon": 24.9822956
+},
+{
+"lat": 60.236689,
+"lon": 24.9819282
+},
+{
+"lat": 60.2367366,
+"lon": 24.9818262
+}
+],
+"tags": {
+"amenity": "shelter",
+"was:building": "roof"
+}
+},
+{
+"type": "way",
+"id": 1158512399,
+"bounds": {
+"minlat": 60.2285298,
+"minlon": 24.9888158,
+"maxlat": 60.2286709,
+"maxlon": 24.9890077
+},
+"geometry": [
+{
+"lat": 60.2285499,
+"lon": 24.9888158
+},
+{
+"lat": 60.2286709,
+"lon": 24.9889257
+},
+{
+"lat": 60.228648,
+"lon": 24.9890077
+},
+{
+"lat": 60.2285298,
+"lon": 24.9889055
+},
+{
+"lat": 60.2285499,
+"lon": 24.9888158
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1158512400,
+"bounds": {
+"minlat": 60.2285808,
+"minlon": 24.9889299,
+"maxlat": 60.2287286,
+"maxlon": 24.9892833
+},
+"geometry": [
+{
+"lat": 60.2285808,
+"lon": 24.9892262
+},
+{
+"lat": 60.2286188,
+"lon": 24.9892833
+},
+{
+"lat": 60.2287286,
+"lon": 24.9889869
+},
+{
+"lat": 60.2286906,
+"lon": 24.9889299
+},
+{
+"lat": 60.2285808,
+"lon": 24.9892262
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1158512414,
+"bounds": {
+"minlat": 60.2240143,
+"minlon": 24.988651,
+"maxlat": 60.2240937,
+"maxlon": 24.9893845
+},
+"geometry": [
+{
+"lat": 60.2240937,
+"lon": 24.9893757
+},
+{
+"lat": 60.2240574,
+"lon": 24.988651
+},
+{
+"lat": 60.2240143,
+"lon": 24.9886581
+},
+{
+"lat": 60.2240447,
+"lon": 24.9892931
+},
+{
+"lat": 60.2240491,
+"lon": 24.9893845
+},
+{
+"lat": 60.2240937,
+"lon": 24.9893757
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1158512415,
+"bounds": {
+"minlat": 60.2241368,
+"minlon": 24.988997,
+"maxlat": 60.2241957,
+"maxlon": 24.9893234
+},
+"geometry": [
+{
+"lat": 60.2241814,
+"lon": 24.988997
+},
+{
+"lat": 60.2241957,
+"lon": 24.9893152
+},
+{
+"lat": 60.2241512,
+"lon": 24.9893234
+},
+{
+"lat": 60.2241368,
+"lon": 24.9890052
+},
+{
+"lat": 60.2241814,
+"lon": 24.988997
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1158512416,
+"bounds": {
+"minlat": 60.2241237,
+"minlon": 24.9886993,
+"maxlat": 60.2241791,
+"maxlon": 24.9889403
+},
+"geometry": [
+{
+"lat": 60.2241237,
+"lon": 24.988707
+},
+{
+"lat": 60.2241694,
+"lon": 24.9886993
+},
+{
+"lat": 60.2241791,
+"lon": 24.9889326
+},
+{
+"lat": 60.2241335,
+"lon": 24.9889403
+},
+{
+"lat": 60.2241237,
+"lon": 24.988707
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1159336712,
+"bounds": {
+"minlat": 60.2406619,
+"minlon": 24.9787682,
+"maxlat": 60.2408036,
+"maxlon": 24.9791871
+},
+"geometry": [
+{
+"lat": 60.2408036,
+"lon": 24.9788203
+},
+{
+"lat": 60.2407498,
+"lon": 24.9787682
+},
+{
+"lat": 60.2406619,
+"lon": 24.979141
+},
+{
+"lat": 60.2407137,
+"lon": 24.9791871
+},
+{
+"lat": 60.2408036,
+"lon": 24.9788203
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336713,
+"bounds": {
+"minlat": 60.2407581,
+"minlon": 24.978343,
+"maxlat": 60.2409086,
+"maxlon": 24.9787935
+},
+"geometry": [
+{
+"lat": 60.2409086,
+"lon": 24.978392
+},
+{
+"lat": 60.2408543,
+"lon": 24.978343
+},
+{
+"lat": 60.2407581,
+"lon": 24.9787407
+},
+{
+"lat": 60.2408102,
+"lon": 24.9787935
+},
+{
+"lat": 60.2409086,
+"lon": 24.978392
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336714,
+"bounds": {
+"minlat": 60.2408782,
+"minlon": 24.9778515,
+"maxlat": 60.2410283,
+"maxlon": 24.9783019
+},
+"geometry": [
+{
+"lat": 60.2410283,
+"lon": 24.9779041
+},
+{
+"lat": 60.2409734,
+"lon": 24.9778515
+},
+{
+"lat": 60.2408782,
+"lon": 24.9782498
+},
+{
+"lat": 60.2409306,
+"lon": 24.9783019
+},
+{
+"lat": 60.2409479,
+"lon": 24.9782314
+},
+{
+"lat": 60.2410283,
+"lon": 24.9779041
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336715,
+"bounds": {
+"minlat": 60.2409821,
+"minlon": 24.9774599,
+"maxlat": 60.2411251,
+"maxlon": 24.977875
+},
+"geometry": [
+{
+"lat": 60.24107,
+"lon": 24.9774599
+},
+{
+"lat": 60.2411251,
+"lon": 24.9775097
+},
+{
+"lat": 60.2410354,
+"lon": 24.977875
+},
+{
+"lat": 60.2409821,
+"lon": 24.977816
+},
+{
+"lat": 60.24107,
+"lon": 24.9774599
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336716,
+"bounds": {
+"minlat": 60.2410866,
+"minlon": 24.9770422,
+"maxlat": 60.2412271,
+"maxlon": 24.9774466
+},
+"geometry": [
+{
+"lat": 60.2411735,
+"lon": 24.9770422
+},
+{
+"lat": 60.2412271,
+"lon": 24.9770955
+},
+{
+"lat": 60.2411406,
+"lon": 24.9774466
+},
+{
+"lat": 60.2410866,
+"lon": 24.9773935
+},
+{
+"lat": 60.2411735,
+"lon": 24.9770422
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336717,
+"bounds": {
+"minlat": 60.2411998,
+"minlon": 24.9765144,
+"maxlat": 60.2413595,
+"maxlon": 24.9769712
+},
+"geometry": [
+{
+"lat": 60.2413595,
+"lon": 24.9765759
+},
+{
+"lat": 60.2413039,
+"lon": 24.9765144
+},
+{
+"lat": 60.2411998,
+"lon": 24.9769107
+},
+{
+"lat": 60.2412578,
+"lon": 24.9769712
+},
+{
+"lat": 60.2413198,
+"lon": 24.9767202
+},
+{
+"lat": 60.2413595,
+"lon": 24.9765759
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336718,
+"bounds": {
+"minlat": 60.2413126,
+"minlon": 24.976096,
+"maxlat": 60.2414743,
+"maxlon": 24.9765504
+},
+"geometry": [
+{
+"lat": 60.2414743,
+"lon": 24.9761594
+},
+{
+"lat": 60.2414201,
+"lon": 24.976096
+},
+{
+"lat": 60.2413126,
+"lon": 24.9764896
+},
+{
+"lat": 60.2413666,
+"lon": 24.9765504
+},
+{
+"lat": 60.2414743,
+"lon": 24.9761594
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336719,
+"bounds": {
+"minlat": 60.2414267,
+"minlon": 24.9756776,
+"maxlat": 60.2415903,
+"maxlon": 24.9761313
+},
+"geometry": [
+{
+"lat": 60.2415903,
+"lon": 24.9757386
+},
+{
+"lat": 60.2415352,
+"lon": 24.9756776
+},
+{
+"lat": 60.2414267,
+"lon": 24.9760719
+},
+{
+"lat": 60.2414821,
+"lon": 24.9761313
+},
+{
+"lat": 60.2415903,
+"lon": 24.9757386
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1159336720,
+"bounds": {
+"minlat": 60.2415629,
+"minlon": 24.9751743,
+"maxlat": 60.2417287,
+"maxlon": 24.9756403
+},
+"geometry": [
+{
+"lat": 60.2416752,
+"lon": 24.9751743
+},
+{
+"lat": 60.2415629,
+"lon": 24.9755777
+},
+{
+"lat": 60.2416174,
+"lon": 24.9756403
+},
+{
+"lat": 60.2417287,
+"lon": 24.9752364
+},
+{
+"lat": 60.2416752,
+"lon": 24.9751743
+}
+],
+"tags": {
+"amenity": "parking",
+"orientation": "perpendicular",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1160126207,
+"bounds": {
+"minlat": 60.2371713,
+"minlon": 24.9876885,
+"maxlat": 60.23763,
+"maxlon": 24.9890343
+},
+"geometry": [
+{
+"lat": 60.237387,
+"lon": 24.9876885
+},
+{
+"lat": 60.2371713,
+"lon": 24.9888727
+},
+{
+"lat": 60.2374173,
+"lon": 24.9890343
+},
+{
+"lat": 60.2374442,
+"lon": 24.9888895
+},
+{
+"lat": 60.2374995,
+"lon": 24.9889317
+},
+{
+"lat": 60.23763,
+"lon": 24.9882203
+},
+{
+"lat": 60.2374685,
+"lon": 24.9879178
+},
+{
+"lat": 60.2374606,
+"lon": 24.987885
+},
+{
+"lat": 60.2374622,
+"lon": 24.9878447
+},
+{
+"lat": 60.237387,
+"lon": 24.9876885
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1160126218,
+"bounds": {
+"minlat": 60.2376816,
+"minlon": 24.9889062,
+"maxlat": 60.2379432,
+"maxlon": 24.9892972
+},
+"geometry": [
+{
+"lat": 60.2379432,
+"lon": 24.9890511
+},
+{
+"lat": 60.2379292,
+"lon": 24.9890947
+},
+{
+"lat": 60.2378403,
+"lon": 24.9892697
+},
+{
+"lat": 60.2378274,
+"lon": 24.9892972
+},
+{
+"lat": 60.2376816,
+"lon": 24.9891845
+},
+{
+"lat": 60.2377362,
+"lon": 24.9889062
+},
+{
+"lat": 60.2379432,
+"lon": 24.9890511
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1160126277,
+"bounds": {
+"minlat": 60.2395725,
+"minlon": 24.9908186,
+"maxlat": 60.2398514,
+"maxlon": 24.9913698
+},
+"geometry": [
+{
+"lat": 60.2396371,
+"lon": 24.9908186
+},
+{
+"lat": 60.2398514,
+"lon": 24.991227
+},
+{
+"lat": 60.239721,
+"lon": 24.9913698
+},
+{
+"lat": 60.2395742,
+"lon": 24.9910855
+},
+{
+"lat": 60.2396048,
+"lon": 24.9910205
+},
+{
+"lat": 60.2395725,
+"lon": 24.9909521
+},
+{
+"lat": 60.2396371,
+"lon": 24.9908186
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"barrier": "fence",
+"capacity:disabled": "0",
+"lit": "no",
+"parking": "surface",
+"smoothness": "good",
+"surface": "fine_gravel"
+}
+},
+{
+"type": "way",
+"id": 1160126284,
+"bounds": {
+"minlat": 60.2384208,
+"minlon": 24.9886761,
+"maxlat": 60.2388115,
+"maxlon": 24.9895225
+},
+"geometry": [
+{
+"lat": 60.2385548,
+"lon": 24.9886761
+},
+{
+"lat": 60.2385659,
+"lon": 24.9886968
+},
+{
+"lat": 60.2387299,
+"lon": 24.9890041
+},
+{
+"lat": 60.2387917,
+"lon": 24.9891198
+},
+{
+"lat": 60.2387532,
+"lon": 24.9891969
+},
+{
+"lat": 60.2388115,
+"lon": 24.9893059
+},
+{
+"lat": 60.2387036,
+"lon": 24.9895225
+},
+{
+"lat": 60.2384208,
+"lon": 24.9889669
+},
+{
+"lat": 60.2384603,
+"lon": 24.988888
+},
+{
+"lat": 60.2386742,
+"lon": 24.9893009
+},
+{
+"lat": 60.2386816,
+"lon": 24.9892858
+},
+{
+"lat": 60.238681,
+"lon": 24.989274
+},
+{
+"lat": 60.2384622,
+"lon": 24.9888655
+},
+{
+"lat": 60.2385548,
+"lon": 24.9886761
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1160126302,
+"bounds": {
+"minlat": 60.2378024,
+"minlon": 24.9856663,
+"maxlat": 60.2381827,
+"maxlon": 24.9863652
+},
+"geometry": [
+{
+"lat": 60.2381409,
+"lon": 24.986328
+},
+{
+"lat": 60.2381827,
+"lon": 24.986241
+},
+{
+"lat": 60.2378886,
+"lon": 24.9856663
+},
+{
+"lat": 60.2378024,
+"lon": 24.9858499
+},
+{
+"lat": 60.2380624,
+"lon": 24.9863598
+},
+{
+"lat": 60.2380798,
+"lon": 24.9863316
+},
+{
+"lat": 60.2380915,
+"lon": 24.9863652
+},
+{
+"lat": 60.2381171,
+"lon": 24.9863312
+},
+{
+"lat": 60.2381409,
+"lon": 24.986328
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1161987900,
+"bounds": {
+"minlat": 60.2403008,
+"minlon": 24.9847998,
+"maxlat": 60.2405274,
+"maxlon": 24.9851703
+},
+"geometry": [
+{
+"lat": 60.2403008,
+"lon": 24.9850009
+},
+{
+"lat": 60.2403494,
+"lon": 24.9849278
+},
+{
+"lat": 60.2404682,
+"lon": 24.9847998
+},
+{
+"lat": 60.2404832,
+"lon": 24.9848333
+},
+{
+"lat": 60.2405274,
+"lon": 24.9850439
+},
+{
+"lat": 60.2403748,
+"lon": 24.9851703
+},
+{
+"lat": 60.2403605,
+"lon": 24.9850972
+},
+{
+"lat": 60.2403219,
+"lon": 24.985123
+},
+{
+"lat": 60.2403008,
+"lon": 24.9850009
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"fee": "yes",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 1161987901,
+"bounds": {
+"minlat": 60.2398531,
+"minlon": 24.9856701,
+"maxlat": 60.2401044,
+"maxlon": 24.9863954
+},
+"geometry": [
+{
+"lat": 60.2399829,
+"lon": 24.9856701
+},
+{
+"lat": 60.2398531,
+"lon": 24.9857794
+},
+{
+"lat": 60.2399783,
+"lon": 24.9863954
+},
+{
+"lat": 60.2401044,
+"lon": 24.9862918
+},
+{
+"lat": 60.2400731,
+"lon": 24.9861301
+},
+{
+"lat": 60.24003,
+"lon": 24.986156
+},
+{
+"lat": 60.2400187,
+"lon": 24.9860879
+},
+{
+"lat": 60.2400568,
+"lon": 24.9860554
+},
+{
+"lat": 60.2400224,
+"lon": 24.9858887
+},
+{
+"lat": 60.2399809,
+"lon": 24.9859206
+},
+{
+"lat": 60.2399668,
+"lon": 24.9858324
+},
+{
+"lat": 60.2400072,
+"lon": 24.9857986
+},
+{
+"lat": 60.2399829,
+"lon": 24.9856701
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1161987902,
+"bounds": {
+"minlat": 60.2395086,
+"minlon": 24.9843787,
+"maxlat": 60.2397732,
+"maxlon": 24.985017
+},
+"geometry": [
+{
+"lat": 60.2397732,
+"lon": 24.9848688
+},
+{
+"lat": 60.2396534,
+"lon": 24.985017
+},
+{
+"lat": 60.2395086,
+"lon": 24.9845302
+},
+{
+"lat": 60.2396338,
+"lon": 24.9843787
+},
+{
+"lat": 60.2397732,
+"lon": 24.9848688
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"fee": "yes",
+"parking": "surface",
+"surface": "paved"
+}
+},
+{
+"type": "way",
+"id": 1161987904,
+"bounds": {
+"minlat": 60.2396446,
+"minlon": 24.9819016,
+"maxlat": 60.2401661,
+"maxlon": 24.9833467
+},
+"geometry": [
+{
+"lat": 60.2397757,
+"lon": 24.9819016
+},
+{
+"lat": 60.2396446,
+"lon": 24.9820689
+},
+{
+"lat": 60.239715,
+"lon": 24.9822795
+},
+{
+"lat": 60.2397732,
+"lon": 24.9824435
+},
+{
+"lat": 60.2398009,
+"lon": 24.9824173
+},
+{
+"lat": 60.2400711,
+"lon": 24.9833467
+},
+{
+"lat": 60.2401661,
+"lon": 24.9832357
+},
+{
+"lat": 60.2397757,
+"lon": 24.9819016
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1161988964,
+"bounds": {
+"minlat": 60.2409335,
+"minlon": 24.9840628,
+"maxlat": 60.2414377,
+"maxlon": 24.9849198
+},
+"geometry": [
+{
+"lat": 60.2414377,
+"lon": 24.9848145
+},
+{
+"lat": 60.2412999,
+"lon": 24.9840628
+},
+{
+"lat": 60.2409335,
+"lon": 24.9843666
+},
+{
+"lat": 60.2409744,
+"lon": 24.9845577
+},
+{
+"lat": 60.2411831,
+"lon": 24.9843713
+},
+{
+"lat": 60.241273,
+"lon": 24.9846536
+},
+{
+"lat": 60.2413376,
+"lon": 24.9849198
+},
+{
+"lat": 60.2414377,
+"lon": 24.9848145
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1161988965,
+"bounds": {
+"minlat": 60.2409784,
+"minlon": 24.9843924,
+"maxlat": 60.2412587,
+"maxlon": 24.9848491
+},
+"geometry": [
+{
+"lat": 60.2412587,
+"lon": 24.9846583
+},
+{
+"lat": 60.2411755,
+"lon": 24.9843924
+},
+{
+"lat": 60.2409784,
+"lon": 24.9845725
+},
+{
+"lat": 60.2410455,
+"lon": 24.9848491
+},
+{
+"lat": 60.2412587,
+"lon": 24.9846583
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1161988966,
+"bounds": {
+"minlat": 60.241052,
+"minlon": 24.9846898,
+"maxlat": 60.2413302,
+"maxlon": 24.985131
+},
+"geometry": [
+{
+"lat": 60.2411169,
+"lon": 24.985131
+},
+{
+"lat": 60.241052,
+"lon": 24.9848742
+},
+{
+"lat": 60.2412677,
+"lon": 24.9846898
+},
+{
+"lat": 60.2413302,
+"lon": 24.9849426
+},
+{
+"lat": 60.2411169,
+"lon": 24.985131
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1180055460,
+"bounds": {
+"minlat": 60.2231525,
+"minlon": 24.9841323,
+"maxlat": 60.2232583,
+"maxlon": 24.9842804
+},
+"geometry": [
+{
+"lat": 60.2232439,
+"lon": 24.9842804
+},
+{
+"lat": 60.2232583,
+"lon": 24.9841933
+},
+{
+"lat": 60.2231668,
+"lon": 24.9841323
+},
+{
+"lat": 60.2231525,
+"lon": 24.9842194
+},
+{
+"lat": 60.2232439,
+"lon": 24.9842804
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1187642729,
+"bounds": {
+"minlat": 60.2463997,
+"minlon": 24.9683957,
+"maxlat": 60.2465921,
+"maxlon": 24.9689975
+},
+"geometry": [
+{
+"lat": 60.2465921,
+"lon": 24.9684292
+},
+{
+"lat": 60.2465874,
+"lon": 24.9685225
+},
+{
+"lat": 60.2465814,
+"lon": 24.9686412
+},
+{
+"lat": 60.2465635,
+"lon": 24.9689975
+},
+{
+"lat": 60.2463997,
+"lon": 24.968964
+},
+{
+"lat": 60.2464257,
+"lon": 24.9684477
+},
+{
+"lat": 60.2464283,
+"lon": 24.9683957
+},
+{
+"lat": 60.2465921,
+"lon": 24.9684292
+}
+],
+"tags": {
+"amenity": "parking"
+}
+},
+{
+"type": "way",
+"id": 1210418292,
+"bounds": {
+"minlat": 60.2382468,
+"minlon": 24.977879,
+"maxlat": 60.2391577,
+"maxlon": 24.9803867
+},
+"geometry": [
+{
+"lat": 60.2389181,
+"lon": 24.977879
+},
+{
+"lat": 60.2388258,
+"lon": 24.9779055
+},
+{
+"lat": 60.2386009,
+"lon": 24.9780594
+},
+{
+"lat": 60.2383301,
+"lon": 24.9784081
+},
+{
+"lat": 60.2383054,
+"lon": 24.9790384
+},
+{
+"lat": 60.2382468,
+"lon": 24.9794716
+},
+{
+"lat": 60.2382568,
+"lon": 24.9797478
+},
+{
+"lat": 60.2383596,
+"lon": 24.980352
+},
+{
+"lat": 60.2385417,
+"lon": 24.9800573
+},
+{
+"lat": 60.2386034,
+"lon": 24.9801296
+},
+{
+"lat": 60.2388192,
+"lon": 24.9803867
+},
+{
+"lat": 60.2391113,
+"lon": 24.9786064
+},
+{
+"lat": 60.2391577,
+"lon": 24.9783185
+},
+{
+"lat": 60.2390837,
+"lon": 24.9781767
+},
+{
+"lat": 60.2389181,
+"lon": 24.977879
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Oulunkylän rantapuiston jalopuulehto",
+"name:fi": "Oulunkylän rantapuiston jalopuulehto",
+"protect_class": "4",
+"ref": "75",
+"start_date": "31.10.2023"
+}
+},
+{
+"type": "way",
+"id": 1218963741,
+"bounds": {
+"minlat": 60.2287933,
+"minlon": 24.9775235,
+"maxlat": 60.2289105,
+"maxlon": 24.9778955
+},
+"geometry": [
+{
+"lat": 60.228887,
+"lon": 24.9778633
+},
+{
+"lat": 60.2288364,
+"lon": 24.9778955
+},
+{
+"lat": 60.2288017,
+"lon": 24.9776941
+},
+{
+"lat": 60.2287933,
+"lon": 24.9776425
+},
+{
+"lat": 60.2288639,
+"lon": 24.9775763
+},
+{
+"lat": 60.2288937,
+"lon": 24.9775235
+},
+{
+"lat": 60.2289042,
+"lon": 24.9775535
+},
+{
+"lat": 60.2289105,
+"lon": 24.9775718
+},
+{
+"lat": 60.2288683,
+"lon": 24.977655
+},
+{
+"lat": 60.2288932,
+"lon": 24.9778481
+},
+{
+"lat": 60.228887,
+"lon": 24.9778633
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1222268080,
+"bounds": {
+"minlat": 60.2215569,
+"minlon": 24.975223,
+"maxlat": 60.22723,
+"maxlon": 24.9831015
+},
+"geometry": [
+{
+"lat": 60.2215569,
+"lon": 24.9799995
+},
+{
+"lat": 60.2215753,
+"lon": 24.9798363
+},
+{
+"lat": 60.2216718,
+"lon": 24.9794069
+},
+{
+"lat": 60.2216909,
+"lon": 24.9793199
+},
+{
+"lat": 60.2217694,
+"lon": 24.9789542
+},
+{
+"lat": 60.2219456,
+"lon": 24.9781476
+},
+{
+"lat": 60.2220451,
+"lon": 24.9772774
+},
+{
+"lat": 60.2219425,
+"lon": 24.976999
+},
+{
+"lat": 60.2222428,
+"lon": 24.9762714
+},
+{
+"lat": 60.2222725,
+"lon": 24.9760939
+},
+{
+"lat": 60.2222309,
+"lon": 24.9759477
+},
+{
+"lat": 60.2222218,
+"lon": 24.9759181
+},
+{
+"lat": 60.2221318,
+"lon": 24.9756079
+},
+{
+"lat": 60.2221705,
+"lon": 24.9753838
+},
+{
+"lat": 60.2221894,
+"lon": 24.9752808
+},
+{
+"lat": 60.2229448,
+"lon": 24.975223
+},
+{
+"lat": 60.2230756,
+"lon": 24.9752307
+},
+{
+"lat": 60.2232042,
+"lon": 24.9753884
+},
+{
+"lat": 60.2232235,
+"lon": 24.9753861
+},
+{
+"lat": 60.2233592,
+"lon": 24.9753902
+},
+{
+"lat": 60.2234186,
+"lon": 24.9754012
+},
+{
+"lat": 60.2234532,
+"lon": 24.9753911
+},
+{
+"lat": 60.2236402,
+"lon": 24.9754026
+},
+{
+"lat": 60.2236698,
+"lon": 24.9753939
+},
+{
+"lat": 60.2237031,
+"lon": 24.9753746
+},
+{
+"lat": 60.2237807,
+"lon": 24.9753297
+},
+{
+"lat": 60.2238357,
+"lon": 24.9753251
+},
+{
+"lat": 60.2238824,
+"lon": 24.9753347
+},
+{
+"lat": 60.2240331,
+"lon": 24.9754154
+},
+{
+"lat": 60.2240722,
+"lon": 24.9754557
+},
+{
+"lat": 60.2240843,
+"lon": 24.9754763
+},
+{
+"lat": 60.224105,
+"lon": 24.9755781
+},
+{
+"lat": 60.2241216,
+"lon": 24.9756335
+},
+{
+"lat": 60.2241373,
+"lon": 24.9756688
+},
+{
+"lat": 60.2241698,
+"lon": 24.9757563
+},
+{
+"lat": 60.2241976,
+"lon": 24.975848
+},
+{
+"lat": 60.2242399,
+"lon": 24.9760327
+},
+{
+"lat": 60.2242736,
+"lon": 24.9761848
+},
+{
+"lat": 60.2243549,
+"lon": 24.9765294
+},
+{
+"lat": 60.2243958,
+"lon": 24.9767668
+},
+{
+"lat": 60.2245267,
+"lon": 24.9768347
+},
+{
+"lat": 60.2245863,
+"lon": 24.9768589
+},
+{
+"lat": 60.2246555,
+"lon": 24.9768791
+},
+{
+"lat": 60.2246967,
+"lon": 24.976886
+},
+{
+"lat": 60.2247472,
+"lon": 24.9769098
+},
+{
+"lat": 60.2247913,
+"lon": 24.9769314
+},
+{
+"lat": 60.2248364,
+"lon": 24.9769616
+},
+{
+"lat": 60.2248822,
+"lon": 24.9770028
+},
+{
+"lat": 60.2249354,
+"lon": 24.9770592
+},
+{
+"lat": 60.2249802,
+"lon": 24.9771224
+},
+{
+"lat": 60.2250214,
+"lon": 24.9771861
+},
+{
+"lat": 60.2251104,
+"lon": 24.9773268
+},
+{
+"lat": 60.2251222,
+"lon": 24.977341
+},
+{
+"lat": 60.2251434,
+"lon": 24.9773511
+},
+{
+"lat": 60.2252046,
+"lon": 24.9773608
+},
+{
+"lat": 60.2252699,
+"lon": 24.9773791
+},
+{
+"lat": 60.225325,
+"lon": 24.9774052
+},
+{
+"lat": 60.2253685,
+"lon": 24.9774313
+},
+{
+"lat": 60.2254088,
+"lon": 24.9774643
+},
+{
+"lat": 60.2255271,
+"lon": 24.977578
+},
+{
+"lat": 60.2255514,
+"lon": 24.9775917
+},
+{
+"lat": 60.225581,
+"lon": 24.9776133
+},
+{
+"lat": 60.2256056,
+"lon": 24.9776375
+},
+{
+"lat": 60.2256705,
+"lon": 24.9777022
+},
+{
+"lat": 60.2256948,
+"lon": 24.9777223
+},
+{
+"lat": 60.2257142,
+"lon": 24.9777361
+},
+{
+"lat": 60.2257296,
+"lon": 24.9777361
+},
+{
+"lat": 60.2257494,
+"lon": 24.9777333
+},
+{
+"lat": 60.2257779,
+"lon": 24.977726
+},
+{
+"lat": 60.225962,
+"lon": 24.9776293
+},
+{
+"lat": 60.2260297,
+"lon": 24.9781898
+},
+{
+"lat": 60.22723,
+"lon": 24.9813688
+},
+{
+"lat": 60.2271424,
+"lon": 24.9818871
+},
+{
+"lat": 60.2271469,
+"lon": 24.9821098
+},
+{
+"lat": 60.227151,
+"lon": 24.9822707
+},
+{
+"lat": 60.2269055,
+"lon": 24.9823261
+},
+{
+"lat": 60.2268522,
+"lon": 24.982371
+},
+{
+"lat": 60.226814,
+"lon": 24.9824416
+},
+{
+"lat": 60.2267667,
+"lon": 24.9825085
+},
+{
+"lat": 60.2266902,
+"lon": 24.982547
+},
+{
+"lat": 60.2266379,
+"lon": 24.9825433
+},
+{
+"lat": 60.2264426,
+"lon": 24.9826185
+},
+{
+"lat": 60.2263447,
+"lon": 24.9825962
+},
+{
+"lat": 60.2262737,
+"lon": 24.982624
+},
+{
+"lat": 60.2261757,
+"lon": 24.9827317
+},
+{
+"lat": 60.2260949,
+"lon": 24.9827276
+},
+{
+"lat": 60.2260826,
+"lon": 24.9827335
+},
+{
+"lat": 60.2260767,
+"lon": 24.9826629
+},
+{
+"lat": 60.2260544,
+"lon": 24.9824179
+},
+{
+"lat": 60.226005,
+"lon": 24.9824498
+},
+{
+"lat": 60.225886,
+"lon": 24.9826671
+},
+{
+"lat": 60.2252144,
+"lon": 24.9831015
+},
+{
+"lat": 60.2249377,
+"lon": 24.9830781
+},
+{
+"lat": 60.2248089,
+"lon": 24.9827628
+},
+{
+"lat": 60.2247882,
+"lon": 24.9827308
+},
+{
+"lat": 60.2247338,
+"lon": 24.9826914
+},
+{
+"lat": 60.2246664,
+"lon": 24.9826989
+},
+{
+"lat": 60.2245519,
+"lon": 24.9828023
+},
+{
+"lat": 60.2245204,
+"lon": 24.982821
+},
+{
+"lat": 60.2244447,
+"lon": 24.9828279
+},
+{
+"lat": 60.22433,
+"lon": 24.9827697
+},
+{
+"lat": 60.2241432,
+"lon": 24.9826455
+},
+{
+"lat": 60.2239976,
+"lon": 24.9824306
+},
+{
+"lat": 60.2238858,
+"lon": 24.982311
+},
+{
+"lat": 60.2238499,
+"lon": 24.9822212
+},
+{
+"lat": 60.2236691,
+"lon": 24.982355
+},
+{
+"lat": 60.2235672,
+"lon": 24.9822074
+},
+{
+"lat": 60.2234862,
+"lon": 24.9821423
+},
+{
+"lat": 60.2234252,
+"lon": 24.9820539
+},
+{
+"lat": 60.2234097,
+"lon": 24.9820117
+},
+{
+"lat": 60.2234108,
+"lon": 24.9819352
+},
+{
+"lat": 60.2234318,
+"lon": 24.9818257
+},
+{
+"lat": 60.2235476,
+"lon": 24.9814934
+},
+{
+"lat": 60.2235574,
+"lon": 24.9813541
+},
+{
+"lat": 60.2235162,
+"lon": 24.981289
+},
+{
+"lat": 60.2234973,
+"lon": 24.9812607
+},
+{
+"lat": 60.2234771,
+"lon": 24.9812304
+},
+{
+"lat": 60.2234677,
+"lon": 24.9812111
+},
+{
+"lat": 60.2234213,
+"lon": 24.9811942
+},
+{
+"lat": 60.223391,
+"lon": 24.9812331
+},
+{
+"lat": 60.2233182,
+"lon": 24.9814265
+},
+{
+"lat": 60.2232857,
+"lon": 24.9815819
+},
+{
+"lat": 60.2232882,
+"lon": 24.9816882
+},
+{
+"lat": 60.2232584,
+"lon": 24.9817359
+},
+{
+"lat": 60.2232251,
+"lon": 24.9817583
+},
+{
+"lat": 60.2231855,
+"lon": 24.9817579
+},
+{
+"lat": 60.2231575,
+"lon": 24.9817299
+},
+{
+"lat": 60.2230626,
+"lon": 24.9816818
+},
+{
+"lat": 60.2229978,
+"lon": 24.9816172
+},
+{
+"lat": 60.2229502,
+"lon": 24.9815397
+},
+{
+"lat": 60.2228931,
+"lon": 24.9814989
+},
+{
+"lat": 60.2228014,
+"lon": 24.9814132
+},
+{
+"lat": 60.2227652,
+"lon": 24.9814013
+},
+{
+"lat": 60.2227206,
+"lon": 24.9813518
+},
+{
+"lat": 60.2226732,
+"lon": 24.9813294
+},
+{
+"lat": 60.2226175,
+"lon": 24.9812799
+},
+{
+"lat": 60.2225804,
+"lon": 24.9811992
+},
+{
+"lat": 60.2224249,
+"lon": 24.9810471
+},
+{
+"lat": 60.2223805,
+"lon": 24.9810219
+},
+{
+"lat": 60.2223291,
+"lon": 24.9809747
+},
+{
+"lat": 60.222284,
+"lon": 24.9809101
+},
+{
+"lat": 60.2221985,
+"lon": 24.9808042
+},
+{
+"lat": 60.2221516,
+"lon": 24.9807579
+},
+{
+"lat": 60.2221036,
+"lon": 24.9806938
+},
+{
+"lat": 60.2220715,
+"lon": 24.9806333
+},
+{
+"lat": 60.2219276,
+"lon": 24.9804115
+},
+{
+"lat": 60.2218623,
+"lon": 24.9803459
+},
+{
+"lat": 60.22181,
+"lon": 24.9802841
+},
+{
+"lat": 60.2216484,
+"lon": 24.9800989
+},
+{
+"lat": 60.2215569,
+"lon": 24.9799995
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Veräjämäen metsän luonnonsuojelualue",
+"name:fi": "Veräjämäen metsän luonnonsuojelualue",
+"name:sv": "Naturskyddsområdet Grindbacka skog",
+"protect_class": "4",
+"protection_title": "Yksityiset suojelualueet",
+"ref": "75",
+"start_date": "02.11.2023"
+}
+},
+{
+"type": "way",
+"id": 1229986575,
+"bounds": {
+"minlat": 60.6497904,
+"minlon": 24.9914844,
+"maxlat": 60.6498602,
+"maxlon": 24.9916325
+},
+"geometry": [
+{
+"lat": 60.6498602,
+"lon": 24.9915232
+},
+{
+"lat": 60.649819,
+"lon": 24.9914844
+},
+{
+"lat": 60.6497904,
+"lon": 24.991611
+},
+{
+"lat": 60.6498133,
+"lon": 24.9916325
+},
+{
+"lat": 60.6498248,
+"lon": 24.9915817
+},
+{
+"lat": 60.6498431,
+"lon": 24.9915989
+},
+{
+"lat": 60.6498602,
+"lon": 24.9915232
+}
+],
+"tags": {
+"building": "yes",
+"man_made": "tower",
+"tower:type": "observation"
+}
+},
+{
+"type": "way",
+"id": 1229987167,
+"bounds": {
+"minlat": 60.6523047,
+"minlon": 24.9882902,
+"maxlat": 60.6530923,
+"maxlon": 24.9894747
+},
+"geometry": [
+{
+"lat": 60.6530923,
+"lon": 24.9885903
+},
+{
+"lat": 60.6530007,
+"lon": 24.9882902
+},
+{
+"lat": 60.6523047,
+"lon": 24.9891749
+},
+{
+"lat": 60.6523963,
+"lon": 24.9894747
+},
+{
+"lat": 60.6530923,
+"lon": 24.9885903
+}
+],
+"tags": {
+"amenity": "parking"
+}
+},
+{
+"type": "way",
+"id": 1236027679,
+"bounds": {
+"minlat": 60.2129127,
+"minlon": 24.977623,
+"maxlat": 60.2130995,
+"maxlon": 24.9781273
+},
+"geometry": [
+{
+"lat": 60.2130995,
+"lon": 24.9776264
+},
+{
+"lat": 60.2130921,
+"lon": 24.9781273
+},
+{
+"lat": 60.2129127,
+"lon": 24.9781141
+},
+{
+"lat": 60.2129476,
+"lon": 24.9779289
+},
+{
+"lat": 60.2130406,
+"lon": 24.9780023
+},
+{
+"lat": 60.2130535,
+"lon": 24.977623
+},
+{
+"lat": 60.2130995,
+"lon": 24.9776264
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1236027680,
+"bounds": {
+"minlat": 60.2131746,
+"minlon": 24.9786506,
+"maxlat": 60.2133335,
+"maxlon": 24.9789324
+},
+"geometry": [
+{
+"lat": 60.2131746,
+"lon": 24.97884
+},
+{
+"lat": 60.2132624,
+"lon": 24.9786506
+},
+{
+"lat": 60.2133335,
+"lon": 24.9786525
+},
+{
+"lat": 60.2133322,
+"lon": 24.9787468
+},
+{
+"lat": 60.2132935,
+"lon": 24.9789324
+},
+{
+"lat": 60.2131746,
+"lon": 24.97884
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1236027681,
+"bounds": {
+"minlat": 60.2138202,
+"minlon": 24.977993,
+"maxlat": 60.2140092,
+"maxlon": 24.9786718
+},
+"geometry": [
+{
+"lat": 60.2138202,
+"lon": 24.9786274
+},
+{
+"lat": 60.2139518,
+"lon": 24.977993
+},
+{
+"lat": 60.2140092,
+"lon": 24.9780363
+},
+{
+"lat": 60.2138949,
+"lon": 24.9785802
+},
+{
+"lat": 60.2138753,
+"lon": 24.9786718
+},
+{
+"lat": 60.2138202,
+"lon": 24.9786274
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1247764735,
+"bounds": {
+"minlat": 60.2248692,
+"minlon": 24.9866454,
+"maxlat": 60.2250351,
+"maxlon": 24.9867793
+},
+"geometry": [
+{
+"lat": 60.2250298,
+"lon": 24.9866454
+},
+{
+"lat": 60.2248692,
+"lon": 24.9866797
+},
+{
+"lat": 60.2248744,
+"lon": 24.9867793
+},
+{
+"lat": 60.2250351,
+"lon": 24.986745
+},
+{
+"lat": 60.2250298,
+"lon": 24.9866454
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764736,
+"bounds": {
+"minlat": 60.2245728,
+"minlon": 24.9866115,
+"maxlat": 60.224778,
+"maxlon": 24.986954
+},
+"geometry": [
+{
+"lat": 60.2247527,
+"lon": 24.986954
+},
+{
+"lat": 60.224778,
+"lon": 24.9868871
+},
+{
+"lat": 60.2245981,
+"lon": 24.9866115
+},
+{
+"lat": 60.2245728,
+"lon": 24.9866784
+},
+{
+"lat": 60.2245856,
+"lon": 24.9866981
+},
+{
+"lat": 60.2247527,
+"lon": 24.986954
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764737,
+"bounds": {
+"minlat": 60.2270909,
+"minlon": 24.9888042,
+"maxlat": 60.2271767,
+"maxlon": 24.9889168
+},
+"geometry": [
+{
+"lat": 60.2271767,
+"lon": 24.9888886
+},
+{
+"lat": 60.2271692,
+"lon": 24.9889168
+},
+{
+"lat": 60.2271315,
+"lon": 24.9888761
+},
+{
+"lat": 60.2270909,
+"lon": 24.9888324
+},
+{
+"lat": 60.2270984,
+"lon": 24.9888042
+},
+{
+"lat": 60.2271388,
+"lon": 24.9888478
+},
+{
+"lat": 60.2271767,
+"lon": 24.9888886
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764740,
+"bounds": {
+"minlat": 60.227194,
+"minlon": 24.9889154,
+"maxlat": 60.227278,
+"maxlon": 24.9890362
+},
+"geometry": [
+{
+"lat": 60.227278,
+"lon": 24.9890089
+},
+{
+"lat": 60.2272697,
+"lon": 24.9890362
+},
+{
+"lat": 60.2272333,
+"lon": 24.9889911
+},
+{
+"lat": 60.227194,
+"lon": 24.9889426
+},
+{
+"lat": 60.2272023,
+"lon": 24.9889154
+},
+{
+"lat": 60.2272414,
+"lon": 24.9889638
+},
+{
+"lat": 60.227278,
+"lon": 24.9890089
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764743,
+"bounds": {
+"minlat": 60.2275477,
+"minlon": 24.9893896,
+"maxlat": 60.2276296,
+"maxlon": 24.9895181
+},
+"geometry": [
+{
+"lat": 60.2276296,
+"lon": 24.9894918
+},
+{
+"lat": 60.2276205,
+"lon": 24.9895181
+},
+{
+"lat": 60.2275855,
+"lon": 24.9894688
+},
+{
+"lat": 60.2275477,
+"lon": 24.9894159
+},
+{
+"lat": 60.2275567,
+"lon": 24.9893896
+},
+{
+"lat": 60.2275944,
+"lon": 24.9894425
+},
+{
+"lat": 60.2276296,
+"lon": 24.9894918
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"capacity:disabled": "no",
+"fee": "no",
+"orientation": "parallel",
+"park_ride": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764746,
+"bounds": {
+"minlat": 60.2274518,
+"minlon": 24.9892549,
+"maxlat": 60.2275337,
+"maxlon": 24.9893833
+},
+"geometry": [
+{
+"lat": 60.2275337,
+"lon": 24.989357
+},
+{
+"lat": 60.2275247,
+"lon": 24.9893833
+},
+{
+"lat": 60.2274896,
+"lon": 24.989334
+},
+{
+"lat": 60.2274518,
+"lon": 24.9892811
+},
+{
+"lat": 60.2274608,
+"lon": 24.9892549
+},
+{
+"lat": 60.2274985,
+"lon": 24.9893077
+},
+{
+"lat": 60.2275337,
+"lon": 24.989357
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"capacity:disabled": "no",
+"fee": "no",
+"orientation": "parallel",
+"park_ride": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764750,
+"bounds": {
+"minlat": 60.2282201,
+"minlon": 24.9883982,
+"maxlat": 60.228307,
+"maxlon": 24.9886029
+},
+"geometry": [
+{
+"lat": 60.2282541,
+"lon": 24.9883982
+},
+{
+"lat": 60.228307,
+"lon": 24.9884442
+},
+{
+"lat": 60.228273,
+"lon": 24.9886029
+},
+{
+"lat": 60.2282201,
+"lon": 24.9885569
+},
+{
+"lat": 60.2282541,
+"lon": 24.9883982
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1247764751,
+"bounds": {
+"minlat": 60.2280629,
+"minlon": 24.9883004,
+"maxlat": 60.2281943,
+"maxlon": 24.9887258
+},
+"geometry": [
+{
+"lat": 60.2280629,
+"lon": 24.9886853
+},
+{
+"lat": 60.2281068,
+"lon": 24.9887258
+},
+{
+"lat": 60.2281943,
+"lon": 24.9883409
+},
+{
+"lat": 60.2281503,
+"lon": 24.9883004
+},
+{
+"lat": 60.2280629,
+"lon": 24.9886853
+}
+],
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1247764754,
+"bounds": {
+"minlat": 60.2281444,
+"minlon": 24.9900585,
+"maxlat": 60.2282328,
+"maxlon": 24.9901545
+},
+"geometry": [
+{
+"lat": 60.2282328,
+"lon": 24.9901248
+},
+{
+"lat": 60.2282269,
+"lon": 24.9901545
+},
+{
+"lat": 60.2281872,
+"lon": 24.9901225
+},
+{
+"lat": 60.2281444,
+"lon": 24.9900882
+},
+{
+"lat": 60.2281503,
+"lon": 24.9900585
+},
+{
+"lat": 60.2281929,
+"lon": 24.9900928
+},
+{
+"lat": 60.2282328,
+"lon": 24.9901248
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"capacity:disabled": "no",
+"fee": "no",
+"orientation": "parallel",
+"park_ride": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764757,
+"bounds": {
+"minlat": 60.2282627,
+"minlon": 24.9901527,
+"maxlat": 60.2283508,
+"maxlon": 24.9902508
+},
+"geometry": [
+{
+"lat": 60.2283508,
+"lon": 24.9902212
+},
+{
+"lat": 60.2283448,
+"lon": 24.9902508
+},
+{
+"lat": 60.2283053,
+"lon": 24.9902177
+},
+{
+"lat": 60.2282627,
+"lon": 24.9901822
+},
+{
+"lat": 60.2282688,
+"lon": 24.9901527
+},
+{
+"lat": 60.2283112,
+"lon": 24.9901881
+},
+{
+"lat": 60.2283508,
+"lon": 24.9902212
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"capacity:disabled": "no",
+"fee": "no",
+"orientation": "parallel",
+"park_ride": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764760,
+"bounds": {
+"minlat": 60.2283678,
+"minlon": 24.9902449,
+"maxlat": 60.2284562,
+"maxlon": 24.9903409
+},
+"geometry": [
+{
+"lat": 60.2284562,
+"lon": 24.9903112
+},
+{
+"lat": 60.2284503,
+"lon": 24.9903409
+},
+{
+"lat": 60.2284106,
+"lon": 24.9903089
+},
+{
+"lat": 60.2283678,
+"lon": 24.9902746
+},
+{
+"lat": 60.2283737,
+"lon": 24.9902449
+},
+{
+"lat": 60.2284163,
+"lon": 24.9902792
+},
+{
+"lat": 60.2284562,
+"lon": 24.9903112
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"capacity:disabled": "no",
+"fee": "no",
+"orientation": "parallel",
+"park_ride": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764763,
+"bounds": {
+"minlat": 60.228481,
+"minlon": 24.9903409,
+"maxlat": 60.2285694,
+"maxlon": 24.9904367
+},
+"geometry": [
+{
+"lat": 60.2285694,
+"lon": 24.990407
+},
+{
+"lat": 60.2285635,
+"lon": 24.9904367
+},
+{
+"lat": 60.2285238,
+"lon": 24.9904048
+},
+{
+"lat": 60.228481,
+"lon": 24.9903707
+},
+{
+"lat": 60.2284869,
+"lon": 24.9903409
+},
+{
+"lat": 60.2285295,
+"lon": 24.9903751
+},
+{
+"lat": 60.2285694,
+"lon": 24.990407
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764766,
+"bounds": {
+"minlat": 60.2285952,
+"minlon": 24.9904393,
+"maxlat": 60.2286833,
+"maxlon": 24.9905373
+},
+"geometry": [
+{
+"lat": 60.2286833,
+"lon": 24.9905077
+},
+{
+"lat": 60.2286772,
+"lon": 24.9905373
+},
+{
+"lat": 60.2286378,
+"lon": 24.9905043
+},
+{
+"lat": 60.2285952,
+"lon": 24.9904689
+},
+{
+"lat": 60.2286012,
+"lon": 24.9904393
+},
+{
+"lat": 60.2286437,
+"lon": 24.9904747
+},
+{
+"lat": 60.2286833,
+"lon": 24.9905077
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "2",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764770,
+"bounds": {
+"minlat": 60.2287053,
+"minlon": 24.9905296,
+"maxlat": 60.2288397,
+"maxlon": 24.9906755
+},
+"geometry": [
+{
+"lat": 60.2288397,
+"lon": 24.9906446
+},
+{
+"lat": 60.2288337,
+"lon": 24.9906755
+},
+{
+"lat": 60.2287926,
+"lon": 24.9906342
+},
+{
+"lat": 60.2287468,
+"lon": 24.9905947
+},
+{
+"lat": 60.2287053,
+"lon": 24.9905632
+},
+{
+"lat": 60.2287113,
+"lon": 24.9905296
+},
+{
+"lat": 60.2287538,
+"lon": 24.9905628
+},
+{
+"lat": 60.2287987,
+"lon": 24.9906037
+},
+{
+"lat": 60.2288397,
+"lon": 24.9906446
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "3",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1247764774,
+"bounds": {
+"minlat": 60.2289724,
+"minlon": 24.9908592,
+"maxlat": 60.2290727,
+"maxlon": 24.9911167
+},
+"geometry": [
+{
+"lat": 60.2289724,
+"lon": 24.9908824
+},
+{
+"lat": 60.2289848,
+"lon": 24.9908592
+},
+{
+"lat": 60.2290173,
+"lon": 24.9909323
+},
+{
+"lat": 60.2290474,
+"lon": 24.9910131
+},
+{
+"lat": 60.2290727,
+"lon": 24.9910966
+},
+{
+"lat": 60.2290591,
+"lon": 24.9911167
+},
+{
+"lat": 60.229034,
+"lon": 24.9910315
+},
+{
+"lat": 60.2290043,
+"lon": 24.9909578
+},
+{
+"lat": 60.2289724,
+"lon": 24.9908824
+}
+],
+"tags": {
+"amenity": "parking",
+"capacity": "3",
+"orientation": "parallel",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1262665490,
+"bounds": {
+"minlat": 60.2277019,
+"minlon": 24.986595,
+"maxlat": 60.2284346,
+"maxlon": 24.98758
+},
+"geometry": [
+{
+"lat": 60.2284346,
+"lon": 24.9874634
+},
+{
+"lat": 60.2283767,
+"lon": 24.9872624
+},
+{
+"lat": 60.2279535,
+"lon": 24.9868644
+},
+{
+"lat": 60.2278197,
+"lon": 24.9866915
+},
+{
+"lat": 60.2277658,
+"lon": 24.986595
+},
+{
+"lat": 60.2277019,
+"lon": 24.9867839
+},
+{
+"lat": 60.2277838,
+"lon": 24.9869809
+},
+{
+"lat": 60.2277678,
+"lon": 24.9872544
+},
+{
+"lat": 60.2277798,
+"lon": 24.98758
+},
+{
+"lat": 60.2281232,
+"lon": 24.9874755
+},
+{
+"lat": 60.228233,
+"lon": 24.9874313
+},
+{
+"lat": 60.2283248,
+"lon": 24.9874715
+},
+{
+"lat": 60.2284346,
+"lon": 24.9874634
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Viikinmäen pähkinäpensaslehto",
+"protect_class": "4",
+"protection_title": "Luontotyyppipäätökset"
+}
+},
+{
+"type": "way",
+"id": 1262711321,
+"bounds": {
+"minlat": 60.214838,
+"minlon": 24.9859293,
+"maxlat": 60.2158923,
+"maxlon": 24.9872821
+},
+"geometry": [
+{
+"lat": 60.214895,
+"lon": 24.9859293
+},
+{
+"lat": 60.214838,
+"lon": 24.9860617
+},
+{
+"lat": 60.2148892,
+"lon": 24.9861612
+},
+{
+"lat": 60.2149584,
+"lon": 24.9862709
+},
+{
+"lat": 60.2150383,
+"lon": 24.9863918
+},
+{
+"lat": 60.2151449,
+"lon": 24.9865093
+},
+{
+"lat": 60.2151615,
+"lon": 24.9865275
+},
+{
+"lat": 60.2154884,
+"lon": 24.9868517
+},
+{
+"lat": 60.2156396,
+"lon": 24.9870244
+},
+{
+"lat": 60.2157686,
+"lon": 24.9871808
+},
+{
+"lat": 60.215848,
+"lon": 24.9872821
+},
+{
+"lat": 60.2158923,
+"lon": 24.987155
+},
+{
+"lat": 60.2158281,
+"lon": 24.9870601
+},
+{
+"lat": 60.2157911,
+"lon": 24.9870162
+},
+{
+"lat": 60.2156675,
+"lon": 24.986863
+},
+{
+"lat": 60.2153645,
+"lon": 24.9865449
+},
+{
+"lat": 60.2151932,
+"lon": 24.9863819
+},
+{
+"lat": 60.2151001,
+"lon": 24.9862754
+},
+{
+"lat": 60.2149905,
+"lon": 24.9861105
+},
+{
+"lat": 60.214895,
+"lon": 24.9859293
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1291737305,
+"bounds": {
+"minlat": 60.2142568,
+"minlon": 24.9850988,
+"maxlat": 60.2146257,
+"maxlon": 24.9857924
+},
+"geometry": [
+{
+"lat": 60.214314,
+"lon": 24.9850988
+},
+{
+"lat": 60.2142734,
+"lon": 24.9851838
+},
+{
+"lat": 60.2142568,
+"lon": 24.9852187
+},
+{
+"lat": 60.2145747,
+"lon": 24.9857924
+},
+{
+"lat": 60.2146257,
+"lon": 24.9856781
+},
+{
+"lat": 60.214314,
+"lon": 24.9850988
+}
+],
+"tags": {
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1315802836,
+"bounds": {
+"minlat": 60.2427265,
+"minlon": 24.9782886,
+"maxlat": 60.2427803,
+"maxlon": 24.9784921
+},
+"geometry": [
+{
+"lat": 60.2427265,
+"lon": 24.9784775
+},
+{
+"lat": 60.2427599,
+"lon": 24.9782886
+},
+{
+"lat": 60.2427803,
+"lon": 24.9783032
+},
+{
+"lat": 60.2427468,
+"lon": 24.9784921
+},
+{
+"lat": 60.2427265,
+"lon": 24.9784775
+}
+],
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1332452292,
+"bounds": {
+"minlat": 60.2662302,
+"minlon": 24.9674471,
+"maxlat": 60.2662406,
+"maxlon": 24.9675641
+},
+"geometry": [
+{
+"lat": 60.2662406,
+"lon": 24.9674471
+},
+{
+"lat": 60.2662362,
+"lon": 24.9674955
+},
+{
+"lat": 60.2662302,
+"lon": 24.9675641
+}
+],
+"tags": {
+"waterway": "weir"
+}
+},
+{
+"type": "way",
+"id": 1342088732,
+"bounds": {
+"minlat": 60.2370092,
+"minlon": 24.97455,
+"maxlat": 60.2370461,
+"maxlon": 24.9746176
+},
+"geometry": [
+{
+"lat": 60.2370378,
+"lon": 24.9746176
+},
+{
+"lat": 60.2370461,
+"lon": 24.9745969
+},
+{
+"lat": 60.2370177,
+"lon": 24.97455
+},
+{
+"lat": 60.2370092,
+"lon": 24.9745707
+},
+{
+"lat": 60.2370378,
+"lon": 24.9746176
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "yes",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1359308480,
+"bounds": {
+"minlat": 60.2661341,
+"minlon": 24.9732585,
+"maxlat": 60.2661665,
+"maxlon": 24.9732838
+},
+"geometry": [
+{
+"lat": 60.2661665,
+"lon": 24.9732645
+},
+{
+"lat": 60.2661656,
+"lon": 24.9732838
+},
+{
+"lat": 60.2661341,
+"lon": 24.9732778
+},
+{
+"lat": 60.266135,
+"lon": 24.9732585
+},
+{
+"lat": 60.2661665,
+"lon": 24.9732645
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "yes",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1359308484,
+"bounds": {
+"minlat": 60.2652063,
+"minlon": 24.9740041,
+"maxlat": 60.2652246,
+"maxlon": 24.9740707
+},
+"geometry": [
+{
+"lat": 60.2652154,
+"lon": 24.9740041
+},
+{
+"lat": 60.2652246,
+"lon": 24.9740097
+},
+{
+"lat": 60.2652155,
+"lon": 24.9740707
+},
+{
+"lat": 60.2652063,
+"lon": 24.9740651
+},
+{
+"lat": 60.2652154,
+"lon": 24.9740041
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "yes",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1359308486,
+"bounds": {
+"minlat": 60.2651412,
+"minlon": 24.9724313,
+"maxlat": 60.2651735,
+"maxlon": 24.9724574
+},
+"geometry": [
+{
+"lat": 60.2651412,
+"lon": 24.9724506
+},
+{
+"lat": 60.2651422,
+"lon": 24.9724313
+},
+{
+"lat": 60.2651735,
+"lon": 24.9724381
+},
+{
+"lat": 60.2651725,
+"lon": 24.9724574
+},
+{
+"lat": 60.2651412,
+"lon": 24.9724506
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "yes",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1364043542,
+"bounds": {
+"minlat": 60.245978,
+"minlon": 24.9726049,
+"maxlat": 60.2461711,
+"maxlon": 24.9728248
+},
+"geometry": [
+{
+"lat": 60.245978,
+"lon": 24.9726049
+},
+{
+"lat": 60.2459941,
+"lon": 24.9727611
+},
+{
+"lat": 60.2461478,
+"lon": 24.9728248
+},
+{
+"lat": 60.2461711,
+"lon": 24.9727076
+},
+{
+"lat": 60.2461491,
+"lon": 24.9727019
+},
+{
+"lat": 60.2461153,
+"lon": 24.9726763
+},
+{
+"lat": 60.2460704,
+"lon": 24.9726571
+},
+{
+"lat": 60.2460304,
+"lon": 24.9726395
+},
+{
+"lat": 60.245978,
+"lon": 24.9726049
+}
+],
+"tags": {
+"leisure": "swimming_area"
+}
+},
+{
+"type": "way",
+"id": 1364043545,
+"bounds": {
+"minlat": 60.2274769,
+"minlon": 24.9827135,
+"maxlat": 60.2278679,
+"maxlon": 24.9841345
+},
+"geometry": [
+{
+"lat": 60.2277024,
+"lon": 24.9827135
+},
+{
+"lat": 60.2274769,
+"lon": 24.9829767
+},
+{
+"lat": 60.2274925,
+"lon": 24.9832229
+},
+{
+"lat": 60.2275268,
+"lon": 24.9835176
+},
+{
+"lat": 60.2276078,
+"lon": 24.9840115
+},
+{
+"lat": 60.2276843,
+"lon": 24.9841298
+},
+{
+"lat": 60.2276958,
+"lon": 24.9841345
+},
+{
+"lat": 60.2277013,
+"lon": 24.9841207
+},
+{
+"lat": 60.2277184,
+"lon": 24.9841216
+},
+{
+"lat": 60.2277395,
+"lon": 24.9841151
+},
+{
+"lat": 60.2277473,
+"lon": 24.984099
+},
+{
+"lat": 60.2277562,
+"lon": 24.9840939
+},
+{
+"lat": 60.2277711,
+"lon": 24.984091
+},
+{
+"lat": 60.2277891,
+"lon": 24.984074
+},
+{
+"lat": 60.2277973,
+"lon": 24.9840439
+},
+{
+"lat": 60.2278076,
+"lon": 24.9840026
+},
+{
+"lat": 60.227816,
+"lon": 24.9839872
+},
+{
+"lat": 60.227832,
+"lon": 24.9839552
+},
+{
+"lat": 60.2278581,
+"lon": 24.9837788
+},
+{
+"lat": 60.2278665,
+"lon": 24.9836665
+},
+{
+"lat": 60.2278679,
+"lon": 24.9835721
+},
+{
+"lat": 60.2278678,
+"lon": 24.9835039
+},
+{
+"lat": 60.2278625,
+"lon": 24.9834161
+},
+{
+"lat": 60.2278441,
+"lon": 24.9832875
+},
+{
+"lat": 60.2278269,
+"lon": 24.9831691
+},
+{
+"lat": 60.2277979,
+"lon": 24.9830321
+},
+{
+"lat": 60.2277635,
+"lon": 24.9828889
+},
+{
+"lat": 60.2277317,
+"lon": 24.9827876
+},
+{
+"lat": 60.2277024,
+"lon": 24.9827135
+}
+],
+"tags": {
+"access": "yes",
+"fee": "no",
+"leisure": "swimming_area",
+"note": "Rantapelastajat valvovat uimarantaa uimarantakaudella.",
+"supervised": "yes"
+}
+},
+{
+"type": "way",
+"id": 1364043546,
+"bounds": {
+"minlat": 60.2569097,
+"minlon": 24.9767907,
+"maxlat": 60.2572456,
+"maxlon": 24.9770728
+},
+"geometry": [
+{
+"lat": 60.2569097,
+"lon": 24.977015
+},
+{
+"lat": 60.2570419,
+"lon": 24.9768304
+},
+{
+"lat": 60.2571064,
+"lon": 24.9767907
+},
+{
+"lat": 60.2572142,
+"lon": 24.976795
+},
+{
+"lat": 60.2572456,
+"lon": 24.9769538
+},
+{
+"lat": 60.2571074,
+"lon": 24.9769628
+},
+{
+"lat": 60.2570667,
+"lon": 24.9770189
+},
+{
+"lat": 60.2569272,
+"lon": 24.9770728
+},
+{
+"lat": 60.2569184,
+"lon": 24.9770439
+},
+{
+"lat": 60.2569097,
+"lon": 24.977015
+}
+],
+"tags": {
+"access": "yes",
+"fee": "no",
+"leisure": "swimming_area",
+"lit": "no",
+"name": "Tapaninvainion uimaranta",
+"name:fi": "Tapaninvainion uimaranta",
+"name:sv": "Staffansslättens badstrand",
+"supervised": "no"
+}
+},
+{
+"type": "way",
+"id": 1385037209,
+"bounds": {
+"minlat": 60.6499229,
+"minlon": 24.9904601,
+"maxlat": 60.6500507,
+"maxlon": 24.9908425
+},
+"geometry": [
+{
+"lat": 60.6500099,
+"lon": 24.9904601
+},
+{
+"lat": 60.6500507,
+"lon": 24.9908425
+},
+{
+"lat": 60.6499954,
+"lon": 24.9907744
+},
+{
+"lat": 60.6499584,
+"lon": 24.9908372
+},
+{
+"lat": 60.6499239,
+"lon": 24.9908303
+},
+{
+"lat": 60.6499596,
+"lon": 24.9907314
+},
+{
+"lat": 60.6499229,
+"lon": 24.990554
+},
+{
+"lat": 60.6499639,
+"lon": 24.9905031
+},
+{
+"lat": 60.6500099,
+"lon": 24.9904601
+}
+],
+"tags": {
+"access": "yes",
+"leisure": "bathing_place",
+"shower": "no",
+"supervised": "no"
+}
+},
+{
+"type": "way",
+"id": 1393461860,
+"bounds": {
+"minlat": 60.2239588,
+"minlon": 24.9884949,
+"maxlat": 60.2239966,
+"maxlon": 24.9885283
+},
+"geometry": [
+{
+"lat": 60.2239966,
+"lon": 24.988506
+},
+{
+"lat": 60.2239949,
+"lon": 24.9885283
+},
+{
+"lat": 60.2239588,
+"lon": 24.9885172
+},
+{
+"lat": 60.2239605,
+"lon": 24.9884949
+},
+{
+"lat": 60.2239966,
+"lon": 24.988506
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "canopy",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1425062250,
+"bounds": {
+"minlat": 60.2336852,
+"minlon": 24.9966436,
+"maxlat": 60.2338046,
+"maxlon": 24.996869
+},
+"geometry": [
+{
+"lat": 60.2336852,
+"lon": 24.9967583
+},
+{
+"lat": 60.233764,
+"lon": 24.9966436
+},
+{
+"lat": 60.2338046,
+"lon": 24.996752
+},
+{
+"lat": 60.2337256,
+"lon": 24.996869
+},
+{
+"lat": 60.2336852,
+"lon": 24.9967583
+}
+],
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"capacity": "3",
+"maxstay:conditional": "4 hours @ (08:00-22:00)",
+"operator": "As Oy Pyynikintie 5",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 1467048869,
+"bounds": {
+"minlat": 60.2388723,
+"minlon": 24.9918313,
+"maxlat": 60.238965,
+"maxlon": 24.9920189
+},
+"geometry": [
+{
+"lat": 60.2389361,
+"lon": 24.9918313
+},
+{
+"lat": 60.2388723,
+"lon": 24.9919611
+},
+{
+"lat": 60.2389013,
+"lon": 24.9920189
+},
+{
+"lat": 60.238965,
+"lon": 24.991889
+},
+{
+"lat": 60.2389361,
+"lon": 24.9918313
+}
+],
+"tags": {
+"access": "employees",
+"amenity": "parking",
+"parking": "street_side"
+}
+},
+{
+"type": "way",
+"id": 1469377511,
+"bounds": {
+"minlat": 60.2170649,
+"minlon": 24.9788779,
+"maxlat": 60.2170794,
+"maxlon": 24.9789511
+},
+"geometry": [
+{
+"lat": 60.2170762,
+"lon": 24.9788779
+},
+{
+"lat": 60.2170794,
+"lon": 24.978949
+},
+{
+"lat": 60.2170682,
+"lon": 24.9789511
+},
+{
+"lat": 60.2170649,
+"lon": 24.97888
+},
+{
+"lat": 60.2170762,
+"lon": 24.9788779
+}
+],
+"tags": {
+"amenity": "shelter",
+"building": "canopy",
+"shelter_type": "public_transport"
+}
+},
+{
+"type": "way",
+"id": 1546923045,
+"bounds": {
+"minlat": 60.2285585,
+"minlon": 24.9826592,
+"maxlat": 60.2285747,
+"maxlon": 24.9826925
+},
+"geometry": [
+{
+"lat": 60.2285644,
+"lon": 24.9826925
+},
+{
+"lat": 60.2285747,
+"lon": 24.9826813
+},
+{
+"lat": 60.2285688,
+"lon": 24.9826592
+},
+{
+"lat": 60.2285585,
+"lon": 24.9826705
+},
+{
+"lat": 60.2285644,
+"lon": 24.9826925
+}
+],
+"tags": {
+"access": "yes",
+"amenity": "toilets",
+"building": "yes"
+}
+},
+{
+"type": "way",
+"id": 1564312831,
+"bounds": {
+"minlat": 60.632257,
+"minlon": 24.9765688,
+"maxlat": 60.6513014,
+"maxlon": 25.0039563
+},
+"geometry": [
+{
+"lat": 60.6423293,
+"lon": 24.9765688
+},
+{
+"lat": 60.6389728,
+"lon": 24.9830998
+},
+{
+"lat": 60.6328956,
+"lon": 24.9924003
+},
+{
+"lat": 60.6325028,
+"lon": 24.993739
+},
+{
+"lat": 60.6323387,
+"lon": 24.9943926
+},
+{
+"lat": 60.632257,
+"lon": 24.9950039
+},
+{
+"lat": 60.6323429,
+"lon": 24.9954875
+},
+{
+"lat": 60.6324828,
+"lon": 24.9955045
+},
+{
+"lat": 60.6327814,
+"lon": 24.9954066
+},
+{
+"lat": 60.6330946,
+"lon": 24.9951937
+},
+{
+"lat": 60.6331948,
+"lon": 24.9948701
+},
+{
+"lat": 60.6334161,
+"lon": 24.9944528
+},
+{
+"lat": 60.6338588,
+"lon": 24.9940739
+},
+{
+"lat": 60.6339945,
+"lon": 24.9939462
+},
+{
+"lat": 60.63422,
+"lon": 24.9937971
+},
+{
+"lat": 60.6344831,
+"lon": 24.9939632
+},
+{
+"lat": 60.6351157,
+"lon": 24.9946955
+},
+{
+"lat": 60.6357087,
+"lon": 24.9962581
+},
+{
+"lat": 60.6358214,
+"lon": 24.9967094
+},
+{
+"lat": 60.6362786,
+"lon": 24.9973311
+},
+{
+"lat": 60.6367505,
+"lon": 24.9980506
+},
+{
+"lat": 60.6369363,
+"lon": 24.9985019
+},
+{
+"lat": 60.637168,
+"lon": 24.9989149
+},
+{
+"lat": 60.6375522,
+"lon": 24.9995451
+},
+{
+"lat": 60.6379175,
+"lon": 24.9999922
+},
+{
+"lat": 60.6382891,
+"lon": 25.0000049
+},
+{
+"lat": 60.638573,
+"lon": 24.9999581
+},
+{
+"lat": 60.638928,
+"lon": 25.0001963
+},
+{
+"lat": 60.6390587,
+"lon": 25.0007082
+},
+{
+"lat": 60.6393735,
+"lon": 25.0014449
+},
+{
+"lat": 60.6392774,
+"lon": 25.0018132
+},
+{
+"lat": 60.6393404,
+"lon": 25.0020566
+},
+{
+"lat": 60.6395259,
+"lon": 25.0023844
+},
+{
+"lat": 60.6396883,
+"lon": 25.0029014
+},
+{
+"lat": 60.6402053,
+"lon": 25.003094
+},
+{
+"lat": 60.6403305,
+"lon": 25.0034672
+},
+{
+"lat": 60.6405267,
+"lon": 25.0033812
+},
+{
+"lat": 60.6409642,
+"lon": 25.0034558
+},
+{
+"lat": 60.641392,
+"lon": 25.0038971
+},
+{
+"lat": 60.641554,
+"lon": 25.0039563
+},
+{
+"lat": 60.6415733,
+"lon": 25.0037041
+},
+{
+"lat": 60.6415942,
+"lon": 25.0037058
+},
+{
+"lat": 60.6416863,
+"lon": 25.0037255
+},
+{
+"lat": 60.6417205,
+"lon": 25.0036121
+},
+{
+"lat": 60.6418088,
+"lon": 25.003625
+},
+{
+"lat": 60.6420317,
+"lon": 25.0035024
+},
+{
+"lat": 60.642069,
+"lon": 25.0034818
+},
+{
+"lat": 60.6421163,
+"lon": 25.0033191
+},
+{
+"lat": 60.6421761,
+"lon": 25.0033154
+},
+{
+"lat": 60.6422672,
+"lon": 25.0035014
+},
+{
+"lat": 60.6424067,
+"lon": 25.0035422
+},
+{
+"lat": 60.6425598,
+"lon": 25.0034645
+},
+{
+"lat": 60.643023,
+"lon": 25.0031038
+},
+{
+"lat": 60.643381,
+"lon": 25.0026841
+},
+{
+"lat": 60.6434416,
+"lon": 25.0022604
+},
+{
+"lat": 60.6433997,
+"lon": 25.0020351
+},
+{
+"lat": 60.6434959,
+"lon": 25.0019902
+},
+{
+"lat": 60.6435376,
+"lon": 25.0021243
+},
+{
+"lat": 60.6436472,
+"lon": 25.0021359
+},
+{
+"lat": 60.6437241,
+"lon": 25.0019191
+},
+{
+"lat": 60.6437944,
+"lon": 25.001839
+},
+{
+"lat": 60.6438935,
+"lon": 25.0016368
+},
+{
+"lat": 60.6438716,
+"lon": 25.0010748
+},
+{
+"lat": 60.6438392,
+"lon": 25.0012025
+},
+{
+"lat": 60.6438131,
+"lon": 25.0011919
+},
+{
+"lat": 60.6438048,
+"lon": 25.0010067
+},
+{
+"lat": 60.6438444,
+"lon": 25.000864
+},
+{
+"lat": 60.6437787,
+"lon": 25.0005
+},
+{
+"lat": 60.6438153,
+"lon": 25.0003281
+},
+{
+"lat": 60.6438872,
+"lon": 25.0001317
+},
+{
+"lat": 60.6440365,
+"lon": 24.9999167
+},
+{
+"lat": 60.6442911,
+"lon": 24.9998847
+},
+{
+"lat": 60.6443432,
+"lon": 24.9998625
+},
+{
+"lat": 60.6444934,
+"lon": 25.0000887
+},
+{
+"lat": 60.6445215,
+"lon": 25.0002569
+},
+{
+"lat": 60.6445946,
+"lon": 25.0004698
+},
+{
+"lat": 60.6446447,
+"lon": 25.0004315
+},
+{
+"lat": 60.6448364,
+"lon": 25.0003165
+},
+{
+"lat": 60.6448794,
+"lon": 25.0002907
+},
+{
+"lat": 60.6449353,
+"lon": 25.0002843
+},
+{
+"lat": 60.6450188,
+"lon": 25.0001727
+},
+{
+"lat": 60.6449637,
+"lon": 25.0000211
+},
+{
+"lat": 60.644971,
+"lon": 24.9998019
+},
+{
+"lat": 60.6449293,
+"lon": 24.9995677
+},
+{
+"lat": 60.6448823,
+"lon": 24.999325
+},
+{
+"lat": 60.6449074,
+"lon": 24.9992058
+},
+{
+"lat": 60.6449843,
+"lon": 24.9991653
+},
+{
+"lat": 60.6450471,
+"lon": 24.9991755
+},
+{
+"lat": 60.6450889,
+"lon": 24.999044
+},
+{
+"lat": 60.6451984,
+"lon": 24.9991601
+},
+{
+"lat": 60.6452836,
+"lon": 24.9991072
+},
+{
+"lat": 60.6452956,
+"lon": 24.9988714
+},
+{
+"lat": 60.6452398,
+"lon": 24.9984405
+},
+{
+"lat": 60.6453833,
+"lon": 24.997977
+},
+{
+"lat": 60.6457021,
+"lon": 24.9973672
+},
+{
+"lat": 60.6459931,
+"lon": 24.9972778
+},
+{
+"lat": 60.6461964,
+"lon": 24.99692
+},
+{
+"lat": 60.646326,
+"lon": 24.9969727
+},
+{
+"lat": 60.6463778,
+"lon": 24.9967818
+},
+{
+"lat": 60.6464277,
+"lon": 24.9968696
+},
+{
+"lat": 60.6464844,
+"lon": 24.9967809
+},
+{
+"lat": 60.6464814,
+"lon": 24.9964174
+},
+{
+"lat": 60.6465539,
+"lon": 24.9958505
+},
+{
+"lat": 60.6466928,
+"lon": 24.9953698
+},
+{
+"lat": 60.6468952,
+"lon": 24.9950063
+},
+{
+"lat": 60.6470857,
+"lon": 24.9948598
+},
+{
+"lat": 60.6472619,
+"lon": 24.9948347
+},
+{
+"lat": 60.6474479,
+"lon": 24.9947721
+},
+{
+"lat": 60.6476443,
+"lon": 24.9946119
+},
+{
+"lat": 60.6478104,
+"lon": 24.994883
+},
+{
+"lat": 60.6479071,
+"lon": 24.9948152
+},
+{
+"lat": 60.6481314,
+"lon": 24.9948873
+},
+{
+"lat": 60.6482016,
+"lon": 24.9948374
+},
+{
+"lat": 60.6482788,
+"lon": 24.9946949
+},
+{
+"lat": 60.6483405,
+"lon": 24.9947079
+},
+{
+"lat": 60.6483975,
+"lon": 24.9948385
+},
+{
+"lat": 60.648419,
+"lon": 24.9948246
+},
+{
+"lat": 60.6485349,
+"lon": 24.9947521
+},
+{
+"lat": 60.6485462,
+"lon": 24.9945789
+},
+{
+"lat": 60.6487107,
+"lon": 24.9943419
+},
+{
+"lat": 60.6489521,
+"lon": 24.9942148
+},
+{
+"lat": 60.6492538,
+"lon": 24.9936325
+},
+{
+"lat": 60.6493072,
+"lon": 24.9936666
+},
+{
+"lat": 60.6494,
+"lon": 24.9936282
+},
+{
+"lat": 60.6494096,
+"lon": 24.9934953
+},
+{
+"lat": 60.6493327,
+"lon": 24.9933178
+},
+{
+"lat": 60.6492632,
+"lon": 24.9929728
+},
+{
+"lat": 60.6493055,
+"lon": 24.9927324
+},
+{
+"lat": 60.6495381,
+"lon": 24.9922456
+},
+{
+"lat": 60.6497148,
+"lon": 24.9916394
+},
+{
+"lat": 60.649832,
+"lon": 24.9911727
+},
+{
+"lat": 60.64988,
+"lon": 24.9909517
+},
+{
+"lat": 60.6499239,
+"lon": 24.9908303
+},
+{
+"lat": 60.6499596,
+"lon": 24.9907314
+},
+{
+"lat": 60.6499229,
+"lon": 24.990554
+},
+{
+"lat": 60.6498851,
+"lon": 24.9903719
+},
+{
+"lat": 60.649914,
+"lon": 24.9897716
+},
+{
+"lat": 60.6499381,
+"lon": 24.9894745
+},
+{
+"lat": 60.6500174,
+"lon": 24.9888843
+},
+{
+"lat": 60.6500999,
+"lon": 24.987941
+},
+{
+"lat": 60.6509491,
+"lon": 24.9863478
+},
+{
+"lat": 60.6512507,
+"lon": 24.9849423
+},
+{
+"lat": 60.6513014,
+"lon": 24.9847063
+},
+{
+"lat": 60.6512128,
+"lon": 24.9829625
+},
+{
+"lat": 60.651049,
+"lon": 24.9821635
+},
+{
+"lat": 60.650415,
+"lon": 24.9807163
+},
+{
+"lat": 60.6502567,
+"lon": 24.9798738
+},
+{
+"lat": 60.6499184,
+"lon": 24.9788537
+},
+{
+"lat": 60.649758,
+"lon": 24.9788698
+},
+{
+"lat": 60.6497765,
+"lon": 24.9792688
+},
+{
+"lat": 60.649748,
+"lon": 24.9797623
+},
+{
+"lat": 60.649693,
+"lon": 24.98008
+},
+{
+"lat": 60.6495763,
+"lon": 24.9805127
+},
+{
+"lat": 60.6494106,
+"lon": 24.9806054
+},
+{
+"lat": 60.6493697,
+"lon": 24.9805491
+},
+{
+"lat": 60.6493111,
+"lon": 24.9804684
+},
+{
+"lat": 60.648989,
+"lon": 24.9809566
+},
+{
+"lat": 60.648751,
+"lon": 24.9807152
+},
+{
+"lat": 60.6481277,
+"lon": 24.9779371
+},
+{
+"lat": 60.6480819,
+"lon": 24.9778567
+},
+{
+"lat": 60.6480633,
+"lon": 24.9776229
+},
+{
+"lat": 60.6481673,
+"lon": 24.9770917
+},
+{
+"lat": 60.6481267,
+"lon": 24.9770062
+},
+{
+"lat": 60.6468986,
+"lon": 24.9782982
+},
+{
+"lat": 60.6423293,
+"lon": 24.9765688
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Ridasjärvi",
+"start_date": "2008-12-10"
+}
+},
+{
+"type": "way",
+"id": 1564312832,
+"bounds": {
+"minlat": 60.6208207,
+"minlon": 24.944221,
+"maxlat": 60.6556391,
+"maxlon": 25.0046899
+},
+"geometry": [
+{
+"lat": 60.6390587,
+"lon": 25.0007082
+},
+{
+"lat": 60.6376983,
+"lon": 25.0017385
+},
+{
+"lat": 60.6374675,
+"lon": 25.0046899
+},
+{
+"lat": 60.6319006,
+"lon": 24.9957351
+},
+{
+"lat": 60.6318394,
+"lon": 24.9958512
+},
+{
+"lat": 60.631759,
+"lon": 24.9959826
+},
+{
+"lat": 60.6317109,
+"lon": 24.996186
+},
+{
+"lat": 60.6316596,
+"lon": 24.9963637
+},
+{
+"lat": 60.631622,
+"lon": 24.996548
+},
+{
+"lat": 60.6315941,
+"lon": 24.9967262
+},
+{
+"lat": 60.6315757,
+"lon": 24.9968797
+},
+{
+"lat": 60.6315581,
+"lon": 24.9970261
+},
+{
+"lat": 60.6315215,
+"lon": 24.9971724
+},
+{
+"lat": 60.6314581,
+"lon": 24.9972916
+},
+{
+"lat": 60.6314065,
+"lon": 24.9974477
+},
+{
+"lat": 60.6313004,
+"lon": 24.9978004
+},
+{
+"lat": 60.6312518,
+"lon": 24.9979206
+},
+{
+"lat": 60.6312075,
+"lon": 24.9979827
+},
+{
+"lat": 60.6311685,
+"lon": 24.9979776
+},
+{
+"lat": 60.6311199,
+"lon": 24.9979211
+},
+{
+"lat": 60.6310486,
+"lon": 24.997823
+},
+{
+"lat": 60.6309917,
+"lon": 24.9977491
+},
+{
+"lat": 60.6309116,
+"lon": 24.9976777
+},
+{
+"lat": 60.630836,
+"lon": 24.9976264
+},
+{
+"lat": 60.6307806,
+"lon": 24.9976207
+},
+{
+"lat": 60.6307212,
+"lon": 24.9976865
+},
+{
+"lat": 60.6306824,
+"lon": 24.9977332
+},
+{
+"lat": 60.6306766,
+"lon": 24.9978236
+},
+{
+"lat": 60.6306754,
+"lon": 24.9982297
+},
+{
+"lat": 60.6306769,
+"lon": 24.9984886
+},
+{
+"lat": 60.6306749,
+"lon": 24.9986857
+},
+{
+"lat": 60.6306451,
+"lon": 24.998868
+},
+{
+"lat": 60.6305875,
+"lon": 24.9990673
+},
+{
+"lat": 60.6305557,
+"lon": 24.9991464
+},
+{
+"lat": 60.6304804,
+"lon": 24.9992568
+},
+{
+"lat": 60.6303895,
+"lon": 24.9993851
+},
+{
+"lat": 60.6303522,
+"lon": 24.9994899
+},
+{
+"lat": 60.6302961,
+"lon": 24.9996111
+},
+{
+"lat": 60.6302039,
+"lon": 24.9997405
+},
+{
+"lat": 60.6301175,
+"lon": 24.9998298
+},
+{
+"lat": 60.6299443,
+"lon": 25.0001338
+},
+{
+"lat": 60.6297692,
+"lon": 25.0004517
+},
+{
+"lat": 60.6296355,
+"lon": 25.0006458
+},
+{
+"lat": 60.6294693,
+"lon": 25.0010782
+},
+{
+"lat": 60.6293617,
+"lon": 25.001318
+},
+{
+"lat": 60.6293058,
+"lon": 25.0013801
+},
+{
+"lat": 60.6292514,
+"lon": 25.0013765
+},
+{
+"lat": 60.6292209,
+"lon": 25.0013488
+},
+{
+"lat": 60.629191,
+"lon": 25.0012615
+},
+{
+"lat": 60.6291517,
+"lon": 25.0011038
+},
+{
+"lat": 60.6291078,
+"lon": 25.0009441
+},
+{
+"lat": 60.6290779,
+"lon": 25.000901
+},
+{
+"lat": 60.6290247,
+"lon": 25.0008871
+},
+{
+"lat": 60.6289713,
+"lon": 25.0009077
+},
+{
+"lat": 60.6288603,
+"lon": 25.0009467
+},
+{
+"lat": 60.6288149,
+"lon": 25.0010114
+},
+{
+"lat": 60.6287225,
+"lon": 25.0012163
+},
+{
+"lat": 60.6286502,
+"lon": 25.0013981
+},
+{
+"lat": 60.6286376,
+"lon": 25.0014736
+},
+{
+"lat": 60.6286132,
+"lon": 25.0015917
+},
+{
+"lat": 60.6285903,
+"lon": 25.0016199
+},
+{
+"lat": 60.6285593,
+"lon": 25.0016841
+},
+{
+"lat": 60.6284276,
+"lon": 25.001966
+},
+{
+"lat": 60.6282679,
+"lon": 25.0023101
+},
+{
+"lat": 60.6282044,
+"lon": 25.0024595
+},
+{
+"lat": 60.628185,
+"lon": 25.0025581
+},
+{
+"lat": 60.6281692,
+"lon": 25.002745
+},
+{
+"lat": 60.6281178,
+"lon": 25.0028539
+},
+{
+"lat": 60.6280808,
+"lon": 25.0028534
+},
+{
+"lat": 60.6280344,
+"lon": 25.0027953
+},
+{
+"lat": 60.6279372,
+"lon": 25.0024518
+},
+{
+"lat": 60.6278836,
+"lon": 25.0022274
+},
+{
+"lat": 60.627875,
+"lon": 25.0020667
+},
+{
+"lat": 60.6278929,
+"lon": 25.0018998
+},
+{
+"lat": 60.6279334,
+"lon": 25.0018079
+},
+{
+"lat": 60.6280281,
+"lon": 25.0017314
+},
+{
+"lat": 60.6280964,
+"lon": 25.0016287
+},
+{
+"lat": 60.6281029,
+"lon": 25.0015393
+},
+{
+"lat": 60.6280939,
+"lon": 25.001452
+},
+{
+"lat": 60.6280835,
+"lon": 25.001376
+},
+{
+"lat": 60.6280372,
+"lon": 25.0012995
+},
+{
+"lat": 60.6279775,
+"lon": 25.0012589
+},
+{
+"lat": 60.6279284,
+"lon": 25.0012199
+},
+{
+"lat": 60.6278621,
+"lon": 25.0012122
+},
+{
+"lat": 60.6277959,
+"lon": 25.0012368
+},
+{
+"lat": 60.6276947,
+"lon": 25.0013072
+},
+{
+"lat": 60.6275549,
+"lon": 25.0013591
+},
+{
+"lat": 60.6274549,
+"lon": 25.0013698
+},
+{
+"lat": 60.6273856,
+"lon": 25.0013519
+},
+{
+"lat": 60.6273299,
+"lon": 25.0013087
+},
+{
+"lat": 60.627263,
+"lon": 25.0012081
+},
+{
+"lat": 60.6271902,
+"lon": 25.0011218
+},
+{
+"lat": 60.6271078,
+"lon": 25.0010787
+},
+{
+"lat": 60.627067,
+"lon": 25.0010561
+},
+{
+"lat": 60.6270214,
+"lon": 25.0010474
+},
+{
+"lat": 60.6269806,
+"lon": 25.0010443
+},
+{
+"lat": 60.6269322,
+"lon": 25.0010648
+},
+{
+"lat": 60.6268534,
+"lon": 25.0011393
+},
+{
+"lat": 60.6267852,
+"lon": 25.0012389
+},
+{
+"lat": 60.6267286,
+"lon": 25.001331
+},
+{
+"lat": 60.6264405,
+"lon": 25.0004127
+},
+{
+"lat": 60.6257893,
+"lon": 24.9985287
+},
+{
+"lat": 60.6251894,
+"lon": 24.9967906
+},
+{
+"lat": 60.6245183,
+"lon": 24.9947926
+},
+{
+"lat": 60.6243475,
+"lon": 24.9954369
+},
+{
+"lat": 60.6230182,
+"lon": 24.9934581
+},
+{
+"lat": 60.6234237,
+"lon": 24.9923425
+},
+{
+"lat": 60.6236132,
+"lon": 24.9923113
+},
+{
+"lat": 60.6228842,
+"lon": 24.9900797
+},
+{
+"lat": 60.6221176,
+"lon": 24.9905075
+},
+{
+"lat": 60.621192,
+"lon": 24.9911565
+},
+{
+"lat": 60.6208207,
+"lon": 24.9879242
+},
+{
+"lat": 60.6214188,
+"lon": 24.9855704
+},
+{
+"lat": 60.6210199,
+"lon": 24.9839963
+},
+{
+"lat": 60.6212177,
+"lon": 24.9835084
+},
+{
+"lat": 60.6214347,
+"lon": 24.9816285
+},
+{
+"lat": 60.6217666,
+"lon": 24.981505
+},
+{
+"lat": 60.6223141,
+"lon": 24.9822879
+},
+{
+"lat": 60.6228141,
+"lon": 24.9822879
+},
+{
+"lat": 60.6333163,
+"lon": 24.967425
+},
+{
+"lat": 60.634099,
+"lon": 24.968875
+},
+{
+"lat": 60.6350502,
+"lon": 24.9682742
+},
+{
+"lat": 60.6356226,
+"lon": 24.9670811
+},
+{
+"lat": 60.6352144,
+"lon": 24.9649353
+},
+{
+"lat": 60.6364677,
+"lon": 24.9631553
+},
+{
+"lat": 60.6359996,
+"lon": 24.9615108
+},
+{
+"lat": 60.6351304,
+"lon": 24.9608043
+},
+{
+"lat": 60.6357758,
+"lon": 24.9589705
+},
+{
+"lat": 60.6357944,
+"lon": 24.9587418
+},
+{
+"lat": 60.6355545,
+"lon": 24.9585487
+},
+{
+"lat": 60.6373564,
+"lon": 24.9534016
+},
+{
+"lat": 60.6377673,
+"lon": 24.9533671
+},
+{
+"lat": 60.6380897,
+"lon": 24.9536628
+},
+{
+"lat": 60.6384634,
+"lon": 24.9544104
+},
+{
+"lat": 60.6387004,
+"lon": 24.9544989
+},
+{
+"lat": 60.6392046,
+"lon": 24.9548323
+},
+{
+"lat": 60.6394695,
+"lon": 24.9550207
+},
+{
+"lat": 60.6396255,
+"lon": 24.9548975
+},
+{
+"lat": 60.6397977,
+"lon": 24.9546827
+},
+{
+"lat": 60.6401156,
+"lon": 24.9540724
+},
+{
+"lat": 60.6401132,
+"lon": 24.9537094
+},
+{
+"lat": 60.6399044,
+"lon": 24.9531224
+},
+{
+"lat": 60.6396592,
+"lon": 24.9524849
+},
+{
+"lat": 60.6394431,
+"lon": 24.9519234
+},
+{
+"lat": 60.6393282,
+"lon": 24.9516246
+},
+{
+"lat": 60.6391668,
+"lon": 24.9511044
+},
+{
+"lat": 60.6399378,
+"lon": 24.9496699
+},
+{
+"lat": 60.6398677,
+"lon": 24.9489452
+},
+{
+"lat": 60.6390725,
+"lon": 24.9480381
+},
+{
+"lat": 60.6385625,
+"lon": 24.947979
+},
+{
+"lat": 60.6388183,
+"lon": 24.945224
+},
+{
+"lat": 60.6402386,
+"lon": 24.9444547
+},
+{
+"lat": 60.6410412,
+"lon": 24.9442387
+},
+{
+"lat": 60.6429114,
+"lon": 24.9444392
+},
+{
+"lat": 60.6437147,
+"lon": 24.944221
+},
+{
+"lat": 60.6444865,
+"lon": 24.9445607
+},
+{
+"lat": 60.6452512,
+"lon": 24.9452705
+},
+{
+"lat": 60.6455275,
+"lon": 24.9466592
+},
+{
+"lat": 60.6459702,
+"lon": 24.9474709
+},
+{
+"lat": 60.6461366,
+"lon": 24.9486301
+},
+{
+"lat": 60.6476777,
+"lon": 24.9511407
+},
+{
+"lat": 60.6491748,
+"lon": 24.9514501
+},
+{
+"lat": 60.649937,
+"lon": 24.9535382
+},
+{
+"lat": 60.6508687,
+"lon": 24.9541748
+},
+{
+"lat": 60.6527326,
+"lon": 24.9556188
+},
+{
+"lat": 60.6531155,
+"lon": 24.9565237
+},
+{
+"lat": 60.6534431,
+"lon": 24.9577643
+},
+{
+"lat": 60.6538275,
+"lon": 24.9602972
+},
+{
+"lat": 60.6539862,
+"lon": 24.962246
+},
+{
+"lat": 60.654427,
+"lon": 24.9638311
+},
+{
+"lat": 60.6544208,
+"lon": 24.9651765
+},
+{
+"lat": 60.6548854,
+"lon": 24.9661235
+},
+{
+"lat": 60.6546733,
+"lon": 24.9669169
+},
+{
+"lat": 60.6546381,
+"lon": 24.9693023
+},
+{
+"lat": 60.6548378,
+"lon": 24.9703452
+},
+{
+"lat": 60.6547191,
+"lon": 24.9705932
+},
+{
+"lat": 60.6549511,
+"lon": 24.9713877
+},
+{
+"lat": 60.654831,
+"lon": 24.9715961
+},
+{
+"lat": 60.6547375,
+"lon": 24.9715871
+},
+{
+"lat": 60.6546462,
+"lon": 24.9715244
+},
+{
+"lat": 60.6545156,
+"lon": 24.971236
+},
+{
+"lat": 60.6543705,
+"lon": 24.971203
+},
+{
+"lat": 60.6543033,
+"lon": 24.9713082
+},
+{
+"lat": 60.654241,
+"lon": 24.9716202
+},
+{
+"lat": 60.6541337,
+"lon": 24.9718841
+},
+{
+"lat": 60.6540815,
+"lon": 24.9720359
+},
+{
+"lat": 60.6541029,
+"lon": 24.9722761
+},
+{
+"lat": 60.6539995,
+"lon": 24.9725017
+},
+{
+"lat": 60.653896,
+"lon": 24.972589
+},
+{
+"lat": 60.6538925,
+"lon": 24.9727637
+},
+{
+"lat": 60.6540209,
+"lon": 24.9729238
+},
+{
+"lat": 60.6540672,
+"lon": 24.9731494
+},
+{
+"lat": 60.6540066,
+"lon": 24.9733313
+},
+{
+"lat": 60.6538675,
+"lon": 24.9733386
+},
+{
+"lat": 60.6537712,
+"lon": 24.9734768
+},
+{
+"lat": 60.6538782,
+"lon": 24.9743938
+},
+{
+"lat": 60.6538241,
+"lon": 24.9745998
+},
+{
+"lat": 60.6556391,
+"lon": 24.9809773
+},
+{
+"lat": 60.6551028,
+"lon": 24.9813815
+},
+{
+"lat": 60.6532145,
+"lon": 24.9864707
+},
+{
+"lat": 60.6529863,
+"lon": 24.9873733
+},
+{
+"lat": 60.6525349,
+"lon": 24.9884666
+},
+{
+"lat": 60.6521306,
+"lon": 24.9891046
+},
+{
+"lat": 60.6523109,
+"lon": 24.9899715
+},
+{
+"lat": 60.652067,
+"lon": 24.9904329
+},
+{
+"lat": 60.6516015,
+"lon": 24.9893734
+},
+{
+"lat": 60.6508927,
+"lon": 24.9909306
+},
+{
+"lat": 60.6500542,
+"lon": 24.9894831
+},
+{
+"lat": 60.6500174,
+"lon": 24.9888843
+},
+{
+"lat": 60.6500999,
+"lon": 24.987941
+},
+{
+"lat": 60.6509491,
+"lon": 24.9863478
+},
+{
+"lat": 60.6512507,
+"lon": 24.9849423
+},
+{
+"lat": 60.6513014,
+"lon": 24.9847063
+},
+{
+"lat": 60.6512128,
+"lon": 24.9829625
+},
+{
+"lat": 60.651049,
+"lon": 24.9821635
+},
+{
+"lat": 60.650415,
+"lon": 24.9807163
+},
+{
+"lat": 60.6502567,
+"lon": 24.9798738
+},
+{
+"lat": 60.6499184,
+"lon": 24.9788537
+},
+{
+"lat": 60.649758,
+"lon": 24.9788698
+},
+{
+"lat": 60.6494114,
+"lon": 24.9787106
+},
+{
+"lat": 60.6493462,
+"lon": 24.978504
+},
+{
+"lat": 60.6491494,
+"lon": 24.9782424
+},
+{
+"lat": 60.6491036,
+"lon": 24.9777474
+},
+{
+"lat": 60.6492684,
+"lon": 24.9773178
+},
+{
+"lat": 60.6494332,
+"lon": 24.9768321
+},
+{
+"lat": 60.6495385,
+"lon": 24.9761409
+},
+{
+"lat": 60.6494872,
+"lon": 24.975002
+},
+{
+"lat": 60.6497055,
+"lon": 24.9732586
+},
+{
+"lat": 60.6495094,
+"lon": 24.9714113
+},
+{
+"lat": 60.648715,
+"lon": 24.9701235
+},
+{
+"lat": 60.6479629,
+"lon": 24.9694703
+},
+{
+"lat": 60.6479915,
+"lon": 24.9688972
+},
+{
+"lat": 60.646658,
+"lon": 24.9679113
+},
+{
+"lat": 60.6463197,
+"lon": 24.9674923
+},
+{
+"lat": 60.6457549,
+"lon": 24.9675539
+},
+{
+"lat": 60.645625,
+"lon": 24.9671657
+},
+{
+"lat": 60.6454347,
+"lon": 24.9669685
+},
+{
+"lat": 60.6452021,
+"lon": 24.967178
+},
+{
+"lat": 60.6448003,
+"lon": 24.9670054
+},
+{
+"lat": 60.6435134,
+"lon": 24.9672643
+},
+{
+"lat": 60.6427956,
+"lon": 24.9679872
+},
+{
+"lat": 60.6413081,
+"lon": 24.9693594
+},
+{
+"lat": 60.6405739,
+"lon": 24.970142
+},
+{
+"lat": 60.6398386,
+"lon": 24.9709775
+},
+{
+"lat": 60.6391811,
+"lon": 24.9709923
+},
+{
+"lat": 60.6384923,
+"lon": 24.9716147
+},
+{
+"lat": 60.6381841,
+"lon": 24.9713929
+},
+{
+"lat": 60.6375731,
+"lon": 24.9711247
+},
+{
+"lat": 60.6358303,
+"lon": 24.973223
+},
+{
+"lat": 60.634126,
+"lon": 24.9753489
+},
+{
+"lat": 60.6338783,
+"lon": 24.9754475
+},
+{
+"lat": 60.6337455,
+"lon": 24.9760383
+},
+{
+"lat": 60.6333982,
+"lon": 24.9769718
+},
+{
+"lat": 60.633143,
+"lon": 24.9771971
+},
+{
+"lat": 60.6328537,
+"lon": 24.978683
+},
+{
+"lat": 60.6324906,
+"lon": 24.9804157
+},
+{
+"lat": 60.632488,
+"lon": 24.9816442
+},
+{
+"lat": 60.6320039,
+"lon": 24.9833715
+},
+{
+"lat": 60.6324459,
+"lon": 24.9862254
+},
+{
+"lat": 60.6327221,
+"lon": 24.9876416
+},
+{
+"lat": 60.6329379,
+"lon": 24.9891383
+},
+{
+"lat": 60.6330799,
+"lon": 24.9902594
+},
+{
+"lat": 60.6329826,
+"lon": 24.9909568
+},
+{
+"lat": 60.6331093,
+"lon": 24.9911968
+},
+{
+"lat": 60.6331128,
+"lon": 24.9915347
+},
+{
+"lat": 60.6330373,
+"lon": 24.9919173
+},
+{
+"lat": 60.6328956,
+"lon": 24.9924003
+},
+{
+"lat": 60.6325028,
+"lon": 24.993739
+},
+{
+"lat": 60.6323387,
+"lon": 24.9943926
+},
+{
+"lat": 60.632257,
+"lon": 24.9950039
+},
+{
+"lat": 60.6323108,
+"lon": 24.9953124
+},
+{
+"lat": 60.6323429,
+"lon": 24.9954875
+},
+{
+"lat": 60.6324828,
+"lon": 24.9955045
+},
+{
+"lat": 60.6327814,
+"lon": 24.9954066
+},
+{
+"lat": 60.6330946,
+"lon": 24.9951937
+},
+{
+"lat": 60.6331948,
+"lon": 24.9948701
+},
+{
+"lat": 60.6334161,
+"lon": 24.9944528
+},
+{
+"lat": 60.6339945,
+"lon": 24.9939462
+},
+{
+"lat": 60.63422,
+"lon": 24.9937971
+},
+{
+"lat": 60.6344831,
+"lon": 24.9939632
+},
+{
+"lat": 60.6351157,
+"lon": 24.9946955
+},
+{
+"lat": 60.6357087,
+"lon": 24.9962581
+},
+{
+"lat": 60.6358214,
+"lon": 24.9967094
+},
+{
+"lat": 60.6362786,
+"lon": 24.9973311
+},
+{
+"lat": 60.6367505,
+"lon": 24.9980506
+},
+{
+"lat": 60.6369363,
+"lon": 24.9985019
+},
+{
+"lat": 60.6375522,
+"lon": 24.9995451
+},
+{
+"lat": 60.6379175,
+"lon": 24.9999922
+},
+{
+"lat": 60.6382891,
+"lon": 25.0000049
+},
+{
+"lat": 60.638573,
+"lon": 24.9999581
+},
+{
+"lat": 60.638928,
+"lon": 25.0001963
+},
+{
+"lat": 60.6390587,
+"lon": 25.0007082
+}
+],
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Järvisuon-Ritassaarensuon soidensuojelualue",
+"start_date": "1982-01-01"
+}
+},
+{
+"type": "relation",
+"id": 3934298,
+"bounds": {
+"minlat": 60.2157241,
+"minlon": 24.981726,
+"maxlat": 60.2166717,
+"maxlon": 24.9840967
+},
+"tags": {
+"addr:city": "Helsinki",
+"addr:housenumber": "1",
+"addr:postcode": "00560",
+"addr:street": "Viikintie",
+"building": "museum",
+"building:levels": "1",
+"name": "Tekniikan museo",
+"name:en": "The Museum of Technology",
+"name:sv": "Tekniska museet",
+"opening_hours": "Tu-We 09:00-17:00; Th 09:00-19:00; Fr 09:00-17:00; Sa-Su 11:00-17:00",
+"tourism": "museum",
+"type": "multipolygon",
+"website": "https://tekniikanmuseo.fi/",
+"wikidata": "Q5549583",
+"wikipedia": "fi:Tekniikan museo"
+}
+},
+{
+"type": "relation",
+"id": 14730533,
+"bounds": {
+"minlat": 60.2154697,
+"minlon": 24.9806739,
+"maxlat": 60.2169297,
+"maxlon": 24.9852816
+},
+"tags": {
+"name": "Vanhankaupunginkoski",
+"name:fi": "Vanhankaupunginkoski",
+"name:sv": "Gammelstadsforsen",
+"natural": "water",
+"rapids": "5",
+"tourism": "attraction",
+"type": "multipolygon",
+"water": "rapids"
+}
+},
+{
+"type": "relation",
+"id": 21470061,
+"bounds": {
+"minlat": 60.6327788,
+"minlon": 24.999044,
+"maxlat": 60.6457751,
+"maxlon": 25.0242539
+},
+"tags": {
+"leisure": "nature_reserve",
+"name": "Marttilansalo",
+"type": "multipolygon"
+}
+},
+{
+"type": "relation",
+"id": 21470063,
+"bounds": {
+"minlat": 60.6320039,
+"minlon": 24.9669685,
+"maxlat": 60.6497055,
+"maxlon": 24.9924003
+},
+"tags": {
+"boundary": "protected_area",
+"leisure": "nature_reserve",
+"name": "Ridasjärven luonnonsuojelualue",
+"start_date": "2021-05-21",
+"type": "multipolygon"
+}
+}
+]
+}

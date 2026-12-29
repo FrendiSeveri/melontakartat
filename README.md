@@ -1,0 +1,42 @@
+# Melontakartat
+
+Satelliittikartat Vantaanjoesta, Keravanjoesta, Karvianjoesta ja Mustijoesta: kosket, padot, rantautumispaikat ja ohitukset.
+
+Sivu: https://frendiseveri.github.io/melontakartat/
+
+## Näin muutat karttoja
+
+Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
+
+1. Lataa projekti: `git clone https://github.com/FrendiSeveri/melontakartat.git`
+2. Muokkaa tiedostoja kansiossa `tyotiedostot/`.
+3. Tee kartat: `python3 tee_kartat.py` (tai vain yksi: `python3 tee_kartat.py vantaanjoki`)
+4. Katso tulos: `python3 -m http.server 8000` ja avaa http://localhost:8000
+5. Tallenna muutos (`git add`, `git commit`, `git push`). Sivu päivittyy `main`-haarasta muutamassa minuutissa.
+
+**Älä muokkaa juuren karttoja (`vantaanjoki.html` jne.) tai GPX-tiedostoja käsin.** `tee_kartat.py` kirjoittaa ne aina uudelleen. `index.html` on tavallinen käsin muokattava sivu.
+
+## Mitä missäkin on
+
+| Tiedosto | Sisältö |
+|---|---|
+| `tyotiedostot/pohja.html` | Kaikkien karttojen yhteinen ulkoasu ja toiminnot (Leaflet), myös Näytä sijaintini |
+| `tyotiedostot/<joki>/build.py` | Joen kosket ja ohjeet (`RAP`), osuudet (`segs`) ja rantautumispaikat |
+| `tyotiedostot/<joki>/lib.py` | Jokilinja ja kilometrien laskeminen |
+| `tyotiedostot/<joki>/*.json` | OpenStreetMapista haettu aineisto |
+
+Kosken rivi on muotoa `(nimi, joen kilometri, taso, ohje)`. Tasot: `carry` = kanna ohi, `hard` = vaikea, `ok` = laskettava.
+
+Karvianjoen, Vantaanjoen ja Mustijoen `build.py` korvaa `pohja.html`:n Keravanjoki-tekstejä omillaan (`rp(...)`). Jos muutat niitä tekstejä pohjassa, päivitä myös korvaukset. Muuten skripti pysähtyy virheeseen.
+
+## Turvallisuus
+
+Kartan mukaan melotaan oikeasti. Tarkista erityisesti patojen maihinnousupaikat ja se, kummalla rannalla ne ovat. Osa paikoista on arvioitu opaskartoista, ja se lukee kohteen tekstissä. Karvianjoen koskitiedot ovat vuodelta 1992.
+
+## Lähteet
+
+- Joet ja kohteet: © [OpenStreetMapin tekijät](https://www.openstreetmap.org/copyright), ODbL
+- Vantaanjoki ja Keravanjoki: VHVSY, Virkisty Vantaanjoella / Keravanjoella (2025)
+- Mustijoki: Itä-Uudenmaan ja Porvoonjoen vesien- ja ilmansuojeluyhdistys, Mustijoen melontareitti (2021)
+- Karvianjoki: Karvianjoen vesistön melontareitit (1992)
+- Satelliittikuva: Esri, Maxar, Earthstar Geographics

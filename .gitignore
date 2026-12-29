@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+tyotiedostot/*/*-kartta.html
+tyotiedostot/*/*.gpx

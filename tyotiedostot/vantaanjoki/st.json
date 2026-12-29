@@ -1,0 +1,99 @@
+{
+"version": 0.6,
+"generator": "Overpass API via overpass-rust v.0.5.0",
+"osm3s": {
+"timestamp_osm_base": "2026-12-29T14:49:39Z",
+"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+},
+"elements": [
+{
+"type": "node",
+"id": 214674242,
+"lat": 60.5527967,
+"lon": 24.9706765,
+"tags": {
+"addr:city": "Jokela",
+"addr:postcode": "05400",
+"addr:street": "Asemanraitti",
+"alt_name": "Jokelan rautatieasema",
+"name": "Jokela",
+"name:fi": "Jokela",
+"network": "HSL",
+"network:wikidata": "Q473211",
+"operator": "Väylävirasto",
+"operator:wikidata": "Q3360446",
+"public_transport": "station",
+"railway": "station",
+"railway:position:exact": "47.937",
+"railway:ref": "Jk",
+"train": "yes",
+"uic_ref": "1000028",
+"wheelchair": "yes",
+"wikidata": "Q6269699",
+"wikipedia": "fi:Jokelan rautatieasema"
+}
+},
+{
+"type": "node",
+"id": 556979106,
+"lat": 60.6313724,
+"lon": 24.8577789,
+"tags": {
+"addr:city": "Hyvinkää",
+"addr:housenumber": "9",
+"addr:postcode": "05800",
+"addr:street": "Rautatienkatu",
+"alt_name": "Hyvinkään rautatieasema",
+"name": "Hyvinkää",
+"name:fi": "Hyvinkää",
+"name:sv": "Hyvinge",
+"network": "VR",
+"network:wikidata": "Q913248",
+"operator": "Väylävirasto",
+"operator:wikidata": "Q3360446",
+"public_transport": "station",
+"railway": "station",
+"railway:name": "Hyvinkää asema",
+"railway:position:exact": "58.792",
+"railway:ref": "Hy",
+"shelter": "yes",
+"start_date": "1862-03-17",
+"train": "yes",
+"uic_ref": "1000030",
+"wheelchair": "limited",
+"wikidata": "Q4348424",
+"wikipedia": "fi:Hyvinkään rautatieasema"
+}
+},
+{
+"type": "node",
+"id": 3275586015,
+"lat": 60.7360777,
+"lon": 24.7812421,
+"tags": {
+"addr:city": "Riihimäki",
+"addr:postcode": "11130",
+"addr:street": "Asema-aukio",
+"alt_name": "Riihimäen rautatieasema",
+"name": "Riihimäki",
+"name:fi": "Riihimäki",
+"network": "VR",
+"network:wikidata": "Q913248",
+"operator": "Väylävirasto",
+"operator:wikidata": "Q3360446",
+"public_transport": "station",
+"railway": "station",
+"railway:name": "Riihimäki asema",
+"railway:position:exact": "71.410",
+"railway:ref": "Ri",
+"start_date": "1862-03-17",
+"train": "yes",
+"uic_ref": "1000040",
+"website": "https://www.vr.fi/cs/vr/fi/riihimaki_fi",
+"wheelchair": "limited",
+"wikidata": "Q3493838",
+"wikipedia": "fi:Riihimäen rautatieasema"
+}
+}
+]
+}

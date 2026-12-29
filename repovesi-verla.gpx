@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Melontakartat" xmlns="http://www.topografix.com/GPX/1/1">
+<wpt lat="61.102217" lon="26.722206"><name>Pytinkikoski</name><desc>Kapea kohta, joka on kartassa nimetty koskeksi. Kuvausta ei löytynyt.</desc></wpt>
+<wpt lat="61.093299" lon="26.712704"><name>Siikakosken voimalaitos</name><desc>HENGENVAARALLINEN: voimalaitos ja pato. Nouse maihin hyvissä ajoin. Kantoreittiä ei ole merkitty lähteisiin, mutta tie kulkee aivan padon vieressä.</desc></wpt>
+<wpt lat="61.063284" lon="26.637231"><name>Verlan pato ja voimalaitos</name><desc>HENGENVAARALLINEN: pato ja voimalaitos. Reitti päättyy tähän. Nouse maihin kylän rannassa ennen patoa.</desc></wpt>
+<wpt lat="61.184415" lon="26.824637"><name>Karhulahti</name><desc></desc></wpt>
+<wpt lat="61.195316" lon="26.78782"><name>Hillosensalmi</name><desc></desc></wpt>
+<wpt lat="61.184391" lon="26.825566"><name>Karhulahti varauskota</name><desc></desc></wpt>
+<wpt lat="61.178609" lon="26.847094"><name>Kuutinkämppä</name><desc></desc></wpt>
+<wpt lat="61.17761" lon="26.849794"><name>Mustavuoren varauskota</name><desc></desc></wpt>
+<wpt lat="61.063913" lon="26.636896"><name>Tulipaikka</name><desc></desc></wpt>
+<wpt lat="61.063057" lon="26.636903"><name>Rantautumispaikka</name><desc></desc></wpt>
+<wpt lat="61.063025" lon="26.637085"><name>Taukopaikka</name><desc></desc></wpt>
+<wpt lat="61.184078" lon="26.824883"><name>Laavu tai katos</name><desc></desc></wpt>
+<wpt lat="61.198237" lon="26.788724"><name>Rantautumispaikka</name><desc></desc></wpt>
+<wpt lat="61.063136" lon="26.643114"><name>Tulipaikka</name><desc></desc></wpt>
+<wpt lat="61.06213" lon="26.644267"><name>Tulipaikka</name><desc></desc></wpt>
+<wpt lat="61.059206" lon="26.646885"><name>Tulipaikka</name><desc></desc></wpt>
+<trk><name>Repovesi–Siikakoski</name><trkseg><trkpt lat="61.175565" lon="26.836887"/><trkpt lat="61.178037" lon="26.824267"/><trkpt lat="61.184109" lon="26.823175"/><trkpt lat="61.183329" lon="26.814519"/><trkpt lat="61.185445" lon="26.809193"/><trkpt lat="61.188599" lon="26.80891"/><trkpt lat="61.19227" lon="26.812429"/><trkpt lat="61.197286" lon="26.804118"/><trkpt lat="61.199737" lon="26.802097"/><trkpt lat="61.199501" lon="26.786322"/><trkpt lat="61.197896" lon="26.783681"/><trkpt lat="61.194645" lon="26.785802"/><trkpt lat="61.191025" lon="26.764925"/><trkpt lat="61.184143" lon="26.772389"/><trkpt lat="61.173048" lon="26.772079"/><trkpt lat="61.171434" lon="26.772873"/><trkpt lat="61.166152" lon="26.779594"/><trkpt lat="61.145316" lon="26.780812"/><trkpt lat="61.142407" lon="26.782784"/><trkpt lat="61.140415" lon="26.782037"/><trkpt lat="61.136398" lon="26.783172"/><trkpt lat="61.126946" lon="26.790022"/><trkpt lat="61.124823" lon="26.791012"/><trkpt lat="61.123605" lon="26.789138"/><trkpt lat="61.121618" lon="26.783945"/><trkpt lat="61.120029" lon="26.774313"/><trkpt lat="61.119135" lon="26.76085"/><trkpt lat="61.114821" lon="26.738063"/><trkpt lat="61.113826" lon="26.73596"/><trkpt lat="61.110784" lon="26.735723"/><trkpt lat="61.109754" lon="26.734876"/><trkpt lat="61.108862" lon="26.73197"/><trkpt lat="61.10345" lon="26.725569"/><trkpt lat="61.102863" lon="26.723645"/><trkpt lat="61.099576" lon="26.716321"/><trkpt lat="61.098351" lon="26.71467"/><trkpt lat="61.096359" lon="26.714267"/><trkpt lat="61.093567" lon="26.713413"/><trkpt lat="61.093316" lon="26.712871"/><trkpt lat="61.093263" lon="26.71234"/></trkseg></trk>
+<trk><name>Siikakoski–Verla</name><trkseg><trkpt lat="61.093263" lon="26.71234"/><trkpt lat="61.092948" lon="26.709153"/><trkpt lat="61.093253" lon="26.706668"/><trkpt lat="61.096215" lon="26.701444"/><trkpt lat="61.097252" lon="26.697683"/><trkpt lat="61.097362" lon="26.695247"/><trkpt lat="61.097005" lon="26.692758"/><trkpt lat="61.083578" lon="26.67447"/><trkpt lat="61.079569" lon="26.672741"/><trkpt lat="61.075857" lon="26.675611"/><trkpt lat="61.074997" lon="26.674676"/><trkpt lat="61.074517" lon="26.665342"/><trkpt lat="61.072548" lon="26.650692"/><trkpt lat="61.070609" lon="26.646953"/><trkpt lat="61.069557" lon="26.646272"/><trkpt lat="61.068367" lon="26.639742"/><trkpt lat="61.06618" lon="26.636372"/><trkpt lat="61.064377" lon="26.636091"/><trkpt lat="61.063309" lon="26.637057"/><trkpt lat="61.063283" lon="26.637237"/></trkseg></trk>
+</gpx>

@@ -27,6 +27,8 @@ Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
 
 Kosken rivi on muotoa `(nimi, joen kilometri, taso, ohje)`. Tasot: `carry` = kanna ohi, `hard` = vaikea, `ok` = laskettava.
 
+Jokaisella koskella on lisäksi rivi `NAYTTO`-listassa, samassa järjestyksessä: `(maihinnousun tai kosken alun km, kosken lopun km, lyhyt ohje)`. Seuraavan kosken näyttö laskee matkan ensimmäiseen kilometriin, joten merkitse se mieluummin liian aikaiseksi kuin liian myöhäiseksi. Jos lisäät kosken, lisää rivi molempiin listoihin.
+
 Karvianjoen, Vantaanjoen ja Mustijoen `build.py` korvaa `pohja.html`:n Keravanjoki-tekstejä omillaan (`rp(...)`). Jos muutat niitä tekstejä pohjassa, päivitä myös korvaukset. Muuten skripti pysähtyy virheeseen.
 
 ## Turvallisuus

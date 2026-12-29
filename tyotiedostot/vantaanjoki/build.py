@@ -45,7 +45,58 @@ RAP=[("Käräjäkoski",6.5,"ok","Pieni, kunnostettu yläjuoksun koski. Esitteess
 ("Niskalankoski",93.6,"hard","Noin 200 m. Hyvä korkealla vedellä, kivinen matalalla."),
 ("Ruutinkoski",94.3,"hard","300 m, pudotus 3 m. Joen vaativin laskettava koski: vauhdikas korkealla, kivikkoinen ja hankala matalalla vedellä. Ohitus oikeaa rantaa polkua pitkin."),
 ("Vanhankaupunginkoski ja pato",103.1,"carry","ÄLÄ MELO PADOLLE. Pudotus noin 6 m. Nouse Lahdenväylän siltojen jälkeen heti oikealle rannalle tai vasemman rannan kanoottilaiturille.")]
+# Sijaintinäyttö, yksi rivi jokaista RAP-koskea kohti samassa järjestyksessä:
+# (km jossa viimeistään maihin tai kosken alku, km jossa koski loppuu, lyhyt ohje)
+NAYTTO=[
+(6.4, 6.6, 'Tarkista rannalta ennen laskua'),
+(8.7, 10.1, 'Älä melo putkiin. Nouse maihin'),
+(16.1, 16.65, 'Tarkista rannalta ennen laskua'),
+(19.4, 19.6, 'Tarkista rannalta ennen laskua'),
+(21.0, 21.2, 'Tarkista rannalta ennen laskua'),
+(21.7, 21.9, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(25.55, 25.85, 'Nouse maihin vasemmalle ennen siltaa, kanto noin 200 m'),
+(26.8, 27.1, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(27.9, 28.05, 'Tarkista rannalta ennen laskua'),
+(30.8, 31.0, 'Tarkista rannalta ennen laskua'),
+(33.35, 34.2, 'Kivikkoinen. Ohitus vasemmalta'),
+(34.25, 34.5, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(37.0, 37.5, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(38.1, 38.25, 'Tarkista rannalta ennen laskua'),
+(39.0, 39.2, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(39.4, 39.6, 'Tarkista rannalta ennen laskua'),
+(39.85, 40.4, 'Kalliokynnyksiä. Tarkista rannalta ennen laskua'),
+(40.65, 40.95, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(41.95, 42.25, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(43.35, 43.65, 'Suuria kiviä. Nukarinkosket ovat lähellä'),
+(44.5, 46.1, 'Nouse maihin vasemmalle ennen jalankulkusiltaa, kanto noin 1 100 m'),
+(46.15, 46.65, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(46.9, 47.3, 'Uomassa voi olla puita. Ohitus vasemmalta'),
+(48.5, 49.35, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(50.85, 51.0, 'Matala kynnys'),
+(55.7, 55.9, 'Tarkista rannalta ennen laskua'),
+(56.4, 56.85, 'Kivinen. Pysy vasemmalla, Myllykoski on lähellä'),
+(57.05, 57.45, 'Nouse maihin vasemmalle ennen korkeaa maantiesiltaa'),
+(57.7, 58.1, 'Tarkista rannalta ennen laskua'),
+(60.2, 60.35, 'Tarkista rannalta ennen laskua'),
+(61.95, 62.2, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(66.25, 66.35, 'Tarkista rannalta ennen laskua'),
+(68.1, 68.65, 'Tarkista rannalta ennen laskua'),
+(72.3, 72.5, 'Tarkista rannalta ennen laskua'),
+(77.75, 78.0, 'Tarkista rannalta ennen laskua'),
+(79.0, 79.15, 'Vuolas. Nouse maihin oikealle tai laske oikeaa laitaa'),
+(86.15, 86.9, 'Nouse maihin vasemmalle ennen Kehä III:a, kanto noin 500 m'),
+(86.91, 87.15, 'Tarkista ennen lähtöä'),
+(91.15, 92.4, 'Nouse maihin vasemmalle juuri ennen pohjapatoa ja tarkista'),
+(92.9, 93.1, 'Suuria kiviä. Tarkista rannalta ennen laskua'),
+(93.45, 93.75, 'Tarkista rannalta ennen laskua'),
+(94.05, 94.45, 'Vaativa. Ohitus oikealta'),
+(102.85, 103.3, 'Nouse maihin heti Lahdenväylän siltojen jälkeen')]
 rap=[dict(n=n,km=k,l=l,t=t,p=at(k)[1]) for n,k,l,t in RAP]
+assert len(NAYTTO)==len(rap),"NAYTTO ja RAP eripituiset"
+for r_,(a_,b_,s_) in zip(rap,NAYTTO):
+    assert a_<b_ and a_<=r_["km"]<=b_+.05,(r_["n"],a_,b_)
+    r_.update(a=a_,b=b_,s=s_)
+assert all(x["b"]<=y["a"]+.001 for x,y in zip(rap,rap[1:])),"kosket päällekkäin"
 JU={'Riihimäki','Hyvinkää','Jokela','Vantaankoski','Vehkala','Martinlaakso','Louhela','Myyrmäki','Malminkartano','Malmi','Pukinmäki','Oulunkylä','Käpylä'}
 els=list({(e['type'],e['id']):e for f in('poi.json','st.json') for e in json.load(open(f))['elements']}.values());PORT=[];pois=[];areas=[];bridges=[]
 def cat(t):

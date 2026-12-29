@@ -30,7 +30,34 @@ RAP=[("Karankoski",3.54,"hard","30 m, kivinen ja kapea. Vaikeahko korkeallakin v
 ("Tikkurilankoski",61.47,"carry","300 m, pudotus 5 m. Melottavissa, mutta hyvin haastava. Ohitus vasenta rantaa, noin 400 m."),
 ("Kirkonkylänkoski ja pato",65.92,"carry","Noin 130 m, pudotus 2 m (blogi 2021). Pato oli suunniteltu purettavaksi. Tarkista tilanne ja ohitusreitti paikan päällä."),
 ("Vanhankaupunginkosken pato",74.26,"carry","Pato ja noin 6 m pudotus. ÄLÄ MELO PADOLLE. Nouse maihin viimeistään edeltävillä rantautumispaikoilla.")]
+# Sijaintinäyttö, yksi rivi jokaista RAP-koskea kohti samassa järjestyksessä:
+# (km jossa viimeistään maihin tai kosken alku, km jossa koski loppuu, lyhyt ohje)
+NAYTTO=[
+(4.57, 4.7, 'Vaikea. Ohitus vasemmalta'),
+(5.45, 6.4, 'Nouse maihin oikealle, kanto noin 1 000 m'),
+(6.8, 6.96, 'Nouse maihin oikealle ennen siltaa, kanto 100 m'),
+(8.1, 8.3, 'Nouse maihin oikealle, kanto 100 m'),
+(8.5, 8.9, 'Nouse maihin vasemmalle ennen patoa, kanto 500 m'),
+(9.3, 9.5, 'Vaikeahko. Ohitus vasemmalta'),
+(12.0, 12.7, 'Laskettava'),
+(21.0, 21.25, 'Nouse maihin ennen patoa, kanto noin 150 m'),
+(30.6, 30.75, 'Nouse maihin vasemmalle ennen patoa'),
+(41.95, 42.15, 'Laskettava. Ohitus vasemmalta'),
+(45.5, 45.65, 'Melo saaren oikealta puolelta'),
+(54.15, 54.75, 'Vaativa. Nouse maihin oikealle ennen pohjapatoa'),
+(55.45, 55.72, 'Vaativa. Nouse maihin vasemmalle ennen maantiesiltaa'),
+(56.55, 56.9, 'Vaativa. Nouse maihin vasemmalle ennen pohjapatoa'),
+(58.2, 58.5, 'Erittäin vaikea. Tarkista rannalta ennen laskua'),
+(59.5, 59.75, 'Vaikea. Tarkista rannalta ennen laskua'),
+(62.3, 62.73, 'Nouse maihin vasemmalle, kanto noin 400 m'),
+(66.9, 67.15, 'Nouse maihin ennen patoa ja tarkista reitti'),
+(75.05, 75.5, 'Nouse maihin ennen patoa')]
 rap=[dict(n=n,km=k(r),l=l,t=t,p=at(r+LK)[1]) for n,r,l,t in RAP]
+assert len(NAYTTO)==len(rap),"NAYTTO ja RAP eripituiset"
+for r_,(a_,b_,s_) in zip(rap,NAYTTO):
+    assert a_<b_ and a_<=r_["km"]<=b_+.05,(r_["n"],a_,b_)
+    r_.update(a=a_,b=b_,s=s_)
+assert all(x["b"]<=y["a"]+.001 for x,y in zip(rap,rap[1:])),"kosket päällekkäin"
 # places
 seen={};pois=[];areas=[];bridges=[]
 els=[e for f in('poi.json','poi2.json') for e in json.load(open(f))['elements']]

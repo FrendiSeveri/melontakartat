@@ -24,7 +24,38 @@ RAP=[("Kalkinkoski",13.55,"ok","Merkitty reitti alkaa tästä, Tikkatie 490. Pys
 ("Boenkoski",62.3,"hard","Lyhyt ja jyrkähkö. Ohita vasemmalta kallion yli. Jos virtaa on paljon, melo Vekkosken alta suoraan joen poikki vasemmalle ja kierrä maitse."),
 ("Tyysterinkoski ja voimalaitos",70.2,"carry","Rantaudu vasemmalle ennen koskea, Tyysterintien sillan jälkeen. Ohitus ensin tietä, sitten joen ja pellon välistä. Voimalaitosalueella liikkuminen on kielletty."),
 ("Brasaksen pato",75.2,"carry","Merkitty reitti päättyy tähän, Koskoksentie 110. Rantaudu oikealle veneiden siirtoluiskalle ennen patoa.")]
+# Sijaintinäyttö, yksi rivi jokaista RAP-koskea kohti samassa järjestyksessä:
+# (km jossa viimeistään maihin tai kosken alku, km jossa koski loppuu, lyhyt ohje)
+NAYTTO=[
+(13.5, 13.6, 'Reitin lähtöpaikka'),
+(15.15, 15.25, 'Nouse maihin vasemmalle'),
+(19.25, 19.4, 'Nouse maihin vasemmalle'),
+(23.3, 23.7, 'Laskettava runsaalla vedellä, muuten uita tai kanna'),
+(26.0, 26.1, 'Nouse maihin oikealle hiihtokeskuksen pihalle'),
+(27.45, 27.71, 'Nouse maihin vasemmalle ennen kivisiltaa, kanto noin 300 m'),
+(28.88, 29.48, 'Nouse maihin vasemmalle ennen koskea'),
+(35.35, 35.65, 'Nouse maihin oikealle laituriin ennen siltaa'),
+(39.8, 40.13, 'Nouse maihin oikealle laituriin ennen siltaa'),
+(44.33, 44.71, 'Nouse maihin oikealle laituriin, kanto noin 250 m'),
+(44.8, 45.0, 'Tarkista rannalta ennen laskua. Ohitus vasemmalta'),
+(45.35, 45.46, 'Nouse maihin oikealle'),
+(47.24, 47.43, 'Nouse maihin vasemmalle ennen kivikkoa'),
+(47.6, 47.86, 'Nouse maihin vasemmalle ennen kalliorantaa'),
+(48.65, 48.9, 'Valitse vasen uoma'),
+(51.65, 51.9, 'Laske keskeltä tai ohita vasemmalta'),
+(54.5, 54.76, 'Nouse maihin oikealle pian vanhan kivisillan jälkeen'),
+(55.15, 55.38, 'Nouse maihin ennen koskea. Oppaan mukaan oikealle'),
+(57.65, 58.1, 'Vaikea. Ohitus oikealta'),
+(62.05, 62.22, 'Nouse maihin oikealle rautatiesillan jälkeen'),
+(62.24, 62.35, 'Ohita vasemmalta'),
+(70.08, 70.4, 'Nouse maihin vasemmalle ennen koskea'),
+(75.1, 75.35, 'Nouse maihin oikealle veneluiskalle ennen patoa')]
 rap=[dict(n=n,km=k,l=l,t=t,p=at(k)[1]) for n,k,l,t in RAP]
+assert len(NAYTTO)==len(rap),"NAYTTO ja RAP eripituiset"
+for r_,(a_,b_,s_) in zip(rap,NAYTTO):
+    assert a_<b_ and a_<=r_["km"]<=b_+.05,(r_["n"],a_,b_)
+    r_.update(a=a_,b=b_,s=s_)
+assert all(x["b"]<=y["a"]+.001 for x,y in zip(rap,rap[1:])),"kosket päällekkäin"
 JU={'Mäntsälä'}
 els=list({(e['type'],e['id']):e for f in('poi.json',) for e in json.load(open(f))['elements']}.values());PORT=[];pois=[];areas=[];bridges=[]
 def cat(t):

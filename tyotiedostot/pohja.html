@@ -14,14 +14,17 @@ button{font:inherit;color:inherit;cursor:pointer}.row{display:flex;gap:10px;widt
 .leaflet-tooltip.nm{background:#0009;color:#fff;border:0;box-shadow:none;font-weight:600;padding:2px 6px}.leaflet-tooltip.nm:before{display:none}
 .leaflet-popup-content{font:14px/1.45 system-ui}.leaflet-control-layers{font:14px/1.7 system-ui}#t{display:none}
 .loc{background:#fff;border:2px solid #0004;border-radius:6px;padding:9px 13px;min-height:44px;font-weight:700;background-clip:padding-box}.loc[aria-pressed=true]{background-color:#1267e8;color:#fff}
-#msg{position:fixed;left:12px;top:150px;z-index:1002;max-width:min(330px,calc(100vw - 24px));background:#fff;border-radius:8px;padding:10px 13px;box-shadow:0 2px 10px #0008}#msg:empty{display:none}
+#msg{position:fixed;left:12px;top:212px;z-index:1002;max-width:min(330px,calc(100vw - 24px));background:#fff;border-radius:8px;padding:10px 13px;box-shadow:0 2px 10px #0008}#msg:empty{display:none}
+.back{display:block;background:#fff;border:2px solid #0004;border-radius:6px;padding:9px 13px;min-height:44px;font:700 15px/22px system-ui;background-clip:padding-box}.leaflet-container a.back{color:#13222b;text-decoration:none}
+#next{position:fixed;left:12px;bottom:46px;z-index:999;width:min(350px,calc(100vw - 24px));background:#fff;border-left:9px solid #7b8790;border-radius:8px;padding:10px 13px;box-shadow:0 2px 10px #0008}#next[hidden]{display:none}#next b{display:block;font-size:20px;line-height:1.2}#next i{display:block;font-style:normal;font-weight:600;margin-top:3px}#next small{display:block;font-size:13px;color:#50626c;margin-top:4px}#next.near{background:#ffe9e7}
 @media(max-width:760px){body{display:block}#map{height:100%}#side{position:fixed;inset:auto 0 0 0;width:auto;height:55%;z-index:1000;display:none;box-shadow:0 -3px 14px #0006}#side.o{display:block}#t{display:block;position:fixed;left:12px;bottom:26px;z-index:1001;background:#fff;border:0;border-radius:22px;padding:11px 18px;font-weight:700;box-shadow:0 2px 8px #0007}}
+@media(max-width:760px){#next{bottom:86px}}
 </style></head><body><div id="map"></div>
 <aside id="side"><h1>Keravanjoki</h1><p>Ridasjärven lähtörannalta Vanhankaupunginlahdelle on kartan mukaan <b id="tot"></b>. Paina osuutta tai koskea, niin kartta siirtyy siihen. Rannat, taukopaikat ja kilometrit tulevat näkyviin, kun zoomaat lähemmäs.</p>
 <h2>Osuudet</h2><div id="segs"></div><h2>Kosket ja padot</h2>
 <p class="small"><span style="color:#d3202a">●</span> kanna ohi &nbsp;<span style="color:#e07a00">●</span> vaikea, tarkista rannalta &nbsp;<span style="color:#13863f">●</span> laskettava</p><div id="raps"></div>
-<h2>Muista</h2><p class="small">Sijainnit ovat suuntaa antavia. Kaatuneet puut, vedenkorkeus ja patotyöt eivät näy kartalla. Satelliittikuva vaatii verkkoyhteyden, joten vie GPX-tiedosto puhelimen karttasovellukseen ennen lähtöä.</p>
-<p class="small">Koskitiedot: VHVSY, Virkisty Keravanjoella 2025. Joki ja kohteet: © OpenStreetMapin tekijät.</p></aside><div id="msg" role="status"></div><button id="t">Kosket ja osuudet</button>
+<h2>Muista</h2><p class="small">Sijainnit ovat suuntaa antavia. Kun painat Näytä sijaintini, kartta kertoo myös matkan seuraavalle koskelle alavirtaan. Kaatuneet puut, vedenkorkeus ja patotyöt eivät näy kartalla. Satelliittikuva vaatii verkkoyhteyden, joten vie GPX-tiedosto puhelimen karttasovellukseen ennen lähtöä.</p>
+<p class="small">Koskitiedot: VHVSY, Virkisty Keravanjoella 2025. Joki ja kohteet: © OpenStreetMapin tekijät.</p></aside><div id="next" role="status" hidden></div><div id="msg" role="status"></div><button id="t">Kosket ja osuudet</button>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script>
 const A=/*DATA*/;
@@ -52,16 +55,29 @@ A.rap.forEach((r,i)=>$('raps').append(row('<span class="dot" style="background:'
 $('t').onclick=()=>$('side').classList.toggle('o');
 map.on('zoomend',()=>$('map').classList.toggle('far',map.getZoom()<12));
 map.fitBounds(L.latLngBounds(A.segs.flatMap(s=>s.g)),{padding:[20,20]});$('map').classList.toggle('far',map.getZoom()<12);
+// Takaisin joen valintaan
+{const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div'),a=L.DomUtil.create('a','back',d);a.href=location.protocol==='file:'?'https://frendiseveri.github.io/melontakartat/':'./';a.textContent='← Valitse joki';L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);const e=c.getContainer();e.parentNode.prepend(e)}
+// Seuraava koski: sijainti joen kilometreiksi ja matka maihinnousukohtaan (r.a), ei kosken keskelle
+const LINE=[],CUM=[0];A.segs.forEach(s=>s.g.forEach(p=>{const q=LINE[LINE.length-1];if(q&&q[0]===p[0]&&q[1]===p[1])return;if(q)CUM.push(CUM[CUM.length-1]+map.distance(q,p));LINE.push(p)}));
+const onRiver=q=>{let d=1e12,m=0;const k=Math.cos(q[0]*Math.PI/180);for(let i=1;i<LINE.length;i++){const a=LINE[i-1],b=LINE[i],x=(b[1]-a[1])*k,y=b[0]-a[0],l=x*x+y*y,t=l?Math.max(0,Math.min(1,((q[1]-a[1])*k*x+(q[0]-a[0])*y)/l)):0,p=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],e=map.distance(q,p);if(e<d){d=e;m=CUM[i-1]+t*(CUM[i]-CUM[i-1])}}return{d,km:m/1000}};
+const far=k=>k<1?Math.max(50,Math.floor(k*20+1e-6)*50)+' m':n1((Math.floor(k*10+1e-6)/10).toFixed(1))+' km';
+const nextView=(q,acc)=>{const o=onRiver(q);if(acc>150)return{h:'Sijainti on epätarkka',t:'Tarkkuus noin '+Math.round(acc)+' m. Matkaa koskelle ei voi laskea luotettavasti.'};
+ if(o.d>Math.max(300,acc*2))return{h:'Et ole joella',t:'Joelle on noin '+far(o.d/1000)+' linnuntietä.'};
+ const i=A.rap.findIndex(r=>r.b>o.km);if(i<0)return{h:'Ei enää koskia',t:'Kartalla ei ole koskia tästä alavirtaan.'};
+ const r=A.rap[i],n=A.rap[i+1],k=r.a-o.km;return{c:RC[r.l],near:r.l!=='ok'&&k<.5,h:k>0?r.n+' '+far(k):'Kosken kohdalla: '+r.n,t:r.s,after:n?'Sen jälkeen: '+n.n+', '+far(n.a-Math.max(o.km,0)):'',km:o.km}};
+const showNext=(q,acc,age)=>{const e=$('next');if(!q){e.hidden=true;return}const v=nextView(q,acc);e.hidden=false;e.classList.toggle('near',!!v.near);e.style.borderColor=age?'#7b8790':v.c||'#7b8790';
+ e.innerHTML=(age?'<i style="color:#b3141d">'+h(age)+'</i>':'')+'<b>'+h(v.h)+'</b><i>'+h(v.t)+'</i>'+(v.after?'<small>'+h(v.after)+'</small>':'')+(v.c?'<small>Matka alavirtaan, suuntaa antava. Katso aina itse.</small>':'')};
 // Oma sijainti
-{let id=null,follow=false,pos=null,tm;const dotM=L.circleMarker([0,0],{radius:9,color:'#fff',weight:3,fillColor:'#1267e8',fillOpacity:1}),ring=L.circle([0,0],{radius:1,color:'#1267e8',weight:1.5,fillOpacity:.15,interactive:false}),b=document.createElement('button');
+{let id=null,follow=false,pos=null,tm,acc=0,at=0,lost=false;const dotM=L.circleMarker([0,0],{radius:9,color:'#fff',weight:3,fillColor:'#1267e8',fillOpacity:1}),ring=L.circle([0,0],{radius:1,color:'#1267e8',weight:1.5,fillOpacity:.15,interactive:false}),b=document.createElement('button');
 b.className='loc';b.type='button';const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div');d.append(b);L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);
 const say=(m,s)=>{clearTimeout(tm);$('msg').textContent=m;if(s)tm=setTimeout(()=>$('msg').textContent='',s*1000)};
+const nx=()=>{const s=Math.round((Date.now()-at)/1000);showNext(pos,acc,lost||s>=60?'Vanha sijainti, päivitetty '+(s<60?s+' s':Math.floor(s/60)+' min')+' sitten':'')};setInterval(()=>{if(pos)nx()},10000);
 const ui=()=>{b.textContent=id===null?'Näytä sijaintini':!pos?'Haetaan sijaintia…':follow?'Piilota sijaintini':'Keskitä sijaintiini';b.setAttribute('aria-pressed',id!==null)};
-const off=()=>{if(id!==null)navigator.geolocation.clearWatch(id);id=null;pos=null;follow=false;dotM.remove();ring.remove();ui()};
-const ok=p=>{const first=!pos;pos=[p.coords.latitude,p.coords.longitude];const a=Math.round(p.coords.accuracy);dotM.setLatLng(pos).setStyle({fillColor:'#1267e8'}).bindPopup('<b>Olet tässä</b><br>Tarkkuus noin '+a+' m').addTo(map);ring.setLatLng(pos).setRadius(a).addTo(map);dotM.bringToFront();
+const off=()=>{if(id!==null)navigator.geolocation.clearWatch(id);id=null;pos=null;follow=false;dotM.remove();ring.remove();showNext(null);ui()};
+const ok=p=>{const first=!pos;pos=[p.coords.latitude,p.coords.longitude];const a=Math.round(p.coords.accuracy);acc=p.coords.accuracy;at=Date.now();lost=false;nx();dotM.setLatLng(pos).setStyle({fillColor:'#1267e8'}).bindPopup('<b>Olet tässä</b><br>Tarkkuus noin '+a+' m').addTo(map);ring.setLatLng(pos).setRadius(a).addTo(map);dotM.bringToFront();
  if(first){say(a>200?'Sijainti on epätarkka, noin '+a+' m. Tietokoneessa ei yleensä ole GPS:ää.':'',10);map.setView(pos,Math.max(map.getZoom(),15))}else if(follow)map.panTo(pos);ui()};
 const bad=e=>{if(e.code===1){off();say('Sijainnin käyttö on estetty. Salli sijainti selaimen ja laitteen asetuksista. Jos avasit kartan suoraan tiedostona, selain voi estää sijainnin kokonaan.',15)}
- else if(pos){dotM.setStyle({fillColor:'#7b8790'});say('Sijainti katosi hetkeksi. Harmaa piste on viimeisin tiedossa oleva paikka.',10)}else{off();say('Sijaintia ei löytynyt. Kokeile ulkona uudelleen.',12)}};
+ else if(pos){lost=true;nx();dotM.setStyle({fillColor:'#7b8790'});say('Sijainti katosi hetkeksi. Harmaa piste on viimeisin tiedossa oleva paikka.',10)}else{off();say('Sijaintia ei löytynyt. Kokeile ulkona uudelleen.',12)}};
 b.onclick=()=>{if(id!==null){if(pos&&!follow){follow=true;map.setView(pos,Math.max(map.getZoom(),15));ui()}else{off();say('')}return}
  if(!navigator.geolocation||!window.isSecureContext){say('Selain ei anna sijaintia tässä osoitteessa. Käytä joella GPX-tiedostoa karttasovelluksessa.',15);return}
  follow=true;say('');id=navigator.geolocation.watchPosition(ok,bad,{enableHighAccuracy:true,maximumAge:5000,timeout:30000});ui()};

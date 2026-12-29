@@ -22,7 +22,35 @@ RAP=[("Kantinkoski ja pato",9.3,"carry","Pato: nouse maihin oikealle heti vedenk
 ("Mateenpalonkoski",85.4,"ok","Pienempi koskipaikka. Oppaassa ei ole erillistä kuvausta, tarkista tilanne."),
 ("Majankoski",91.4,"carry","Vaarallinen stoppari kosken lopussa. Korkealla vedellä oppaan mukaan lähes hengenvaarallinen. Suunniteltu retki päättyy ennen tätä. Ohitus oikean puolen tietä pitkin."),
 ("Harjakosken säännöstelypato",98.2,"carry","Nouse sillan pielestä vasemmalle rannalle, kanna tien yli ja laske vesille heti padon jälkeen vasemmalta.")]
+# Sijaintinäyttö, yksi rivi jokaista RAP-koskea kohti samassa järjestyksessä:
+# (km jossa viimeistään maihin tai kosken alku, km jossa koski loppuu, lyhyt ohje)
+NAYTTO=[
+(9.1, 9.5, 'Nouse maihin oikealle, kanto noin 300 m'),
+(25.6, 26.2, 'Vaikea. Tarkista rannalta ennen laskua'),
+(32.4, 32.75, 'Uudesta koskesta ei ole kuvausta. Tarkista rannalta ennen laskua'),
+(34.0, 34.3, 'Laskettava. Aloita keskeltä, siirry vasempaan laitaan'),
+(41.6, 42.0, 'Laskettava'),
+(42.6, 43.0, 'Laskettava'),
+(45.8, 46.2, 'Laskettava, alaosa kivinen'),
+(47.1, 47.4, 'Laskettava. Lankoski on lähellä'),
+(47.9, 48.3, 'Vaikea. Tarkista ennen siltaa'),
+(58.7, 59.0, 'Laskettava'),
+(59.2, 59.6, 'Vauhdikas. Laske vasenta laitaa'),
+(62.8, 63.3, 'Nouse maihin vasemmalle ennen siltaa, kanto noin 550 m'),
+(79.1, 79.35, 'Katso koko koskijakso rannalta. Paattikoski on lähellä'),
+(79.4, 79.6, 'Rantaudu heti tämän jälkeen, Paattikoski alkaa pian'),
+(79.65, 79.95, 'Hankala. Nouse maihin oikealle ja tarkista'),
+(83.2, 83.4, 'Tarkista rannalta ennen laskua'),
+(83.75, 84.45, 'Vaikea. Tarkista rannalta ennen laskua. Ohitus oikealta'),
+(85.2, 85.5, 'Tarkista rannalta ennen laskua'),
+(91.0, 91.8, 'Vaarallinen. Nouse maihin oikealle'),
+(98.0, 98.3, 'Nouse maihin vasemmalle sillan pielestä')]
 rap=[dict(n=n,km=k,l=l,t=t,p=at(k)[1]) for n,k,l,t in RAP]
+assert len(NAYTTO)==len(rap),"NAYTTO ja RAP eripituiset"
+for r_,(a_,b_,s_) in zip(rap,NAYTTO):
+    assert a_<b_ and a_<=r_["km"]<=b_+.05,(r_["n"],a_,b_)
+    r_.update(a=a_,b=b_,s=s_)
+assert all(x["b"]<=y["a"]+.001 for x,y in zip(rap,rap[1:])),"kosket päällekkäin"
 els=json.load(open('poi.json'))['elements'];pois=[];areas=[];bridges=[]
 def cat(t):
     if t.get('waterway')=='access_point' or t.get('canoe')=='put_in' or t.get('leisure')=='slipway':return 'ranta','Rantautumispaikka',400

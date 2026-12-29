@@ -6,7 +6,7 @@ from pathlib import Path
 
 JUURI = Path(__file__).resolve().parent
 TYO = JUURI / "tyotiedostot"
-JOET = {"keravanjoki": "Keravanjoki", "karvianjoki": "Karvianjoki", "vantaanjoki": "Vantaanjoki", "mustijoki": "Mustijoki", "karjaanjoki": "Karjaanjoki", "siuntionjoki": "Siuntionjoki"}
+JOET = {"keravanjoki": "Keravanjoki", "karvianjoki": "Karvianjoki", "vantaanjoki": "Vantaanjoki", "mustijoki": "Mustijoki", "karjaanjoki": "Karjaanjoki", "siuntionjoki": "Siuntionjoki", "porvoonjoki": "Porvoonjoki"}
 VIEWPORT = '<meta name="viewport"'
 NOINDEX = '<meta name="robots" content="noindex">'
 

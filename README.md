@@ -1,6 +1,6 @@
 # Melontakartat
 
-Satelliittikartat Vantaanjoesta, Keravanjoesta, Karvianjoesta, Mustijoesta ja Karjaanjoesta: kosket, padot, rantautumispaikat ja ohitukset.
+Satelliittikartat Vantaanjoesta, Keravanjoesta, Karvianjoesta, Mustijoesta, Karjaanjoesta ja Siuntionjoesta: kosket, padot, rantautumispaikat ja ohitukset.
 
 Sivu: https://frendiseveri.github.io/melontakartat/
 
@@ -31,7 +31,7 @@ Jokaisella koskella on lisäksi rivi `NAYTTO`-listassa, samassa järjestyksessä
 
 Vedenkorkeuden linkit ovat jokaisen joen `build.py`:n `VESI`-listassa. Ensimmäinen aukeaa kartan Vedenkorkeus-napista. Etusivun linkki on erikseen tiedostossa `index.html`.
 
-Karvianjoen, Vantaanjoen, Mustijoen ja Karjaanjoen `build.py` korvaa `pohja.html`:n Keravanjoki-tekstejä omillaan (`rp(...)`). Jos muutat niitä tekstejä pohjassa, päivitä myös korvaukset. Muuten skripti pysähtyy virheeseen.
+Karvianjoen, Vantaanjoen, Mustijoen, Karjaanjoen ja Siuntionjoen `build.py` korvaa `pohja.html`:n Keravanjoki-tekstejä omillaan (`rp(...)`). Jos muutat niitä tekstejä pohjassa, päivitä myös korvaukset. Muuten skripti pysähtyy virheeseen.
 
 ## Turvallisuus
 
@@ -44,4 +44,5 @@ Kartan mukaan melotaan oikeasti. Tarkista erityisesti patojen maihinnousupaikat 
 - Mustijoki: Itä-Uudenmaan ja Porvoonjoen vesien- ja ilmansuojeluyhdistys, Mustijoen melontareitti (2021)
 - Karvianjoki: Karvianjoen vesistön melontareitit (1992)
 - Karjaanjoki (Vanjoki): virallista melontaopasta ei löytynyt. Tiedot on koottu melojien kertomuksista 2019–2022 ([kohinaa.com](http://www.kohinaa.com/keskustelu/viewtopic.php?t=4982), melontareitit.com, [patikalla.com](https://patikalla.com/2021/05/13/vanjoki-hiidenvesi-18-4-19-4-tulvapeltoa-ja-esterataa/), [Katiskan foorumi](https://foorumi.katiska.eu/t/pyhajarvi-karjaanjoki-vanjoki-hiidenvesi/1333)), [Karkkilan kaupungilta](https://karkkila.fi/ruukkimuseo/karkkilan-koskireitti/), [Virholta](https://virho.fi/karkkilan-maijalankoskea-elvytetaan-saadaanko-isot-vaelluslohikalat-takaisin/), LUVYn julkaisusta 264/2016 ja [Wikipediasta](https://fi.wikipedia.org/wiki/Karjaanjoen_vesist%C3%B6alueen_kosket_ja_padot). Maihinnousurannat on katsottu kartasta ja satelliittikuvasta.
+- Siuntionjoki: yhtenäistä virallista melontaopasta ei löytynyt. Koskien paikat [ELY-keskuksen päätösluonnoksesta 2024](https://www.sipoo.fi/wp-content/uploads/2024/07/Paatosluonnos-pdf.pdf), kuvaukset [Koskimelonta.comista](https://koskimelonta.com/kosket/siuntionjoki-myllykyla-evitskogintie/), [avisuora.comista](https://avisuora.com/2017/03/31/paakaupunkiseudun-jokireittiopas-15-jokea/), [Retkipaikasta](https://retkipaikka.fi/voivatko-nama-maisemat-olla-suomesta-siuntionjoen-reitti-melojan-silmin/), [Henri Korhosen blogista](https://henrikorhonen.wordpress.com/2014/05/06/siuntionjoki-paasta-paahan-melonta-2012/), [Avokanoottiyhdistykseltä](https://avokanoottiyhdistys.nettisivut.fi/tapahtumat/siuntionjoki-nummenjoki/), LUVYn raportista 626/2017 ja [Wikipediasta](https://fi.wikipedia.org/wiki/Siuntionjoki). Pappilan alapuoliset maihinnousupaikat OpenStreetMapista. Osa yläosan rannoista on katsottu vain satelliittikuvasta.
 - Satelliittikuva: Esri, Maxar, Earthstar Geographics

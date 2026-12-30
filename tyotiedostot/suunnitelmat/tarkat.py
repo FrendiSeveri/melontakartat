@@ -1,4 +1,4 @@
-"""Tarkemmat suunnitelmat. kulku: joka päivälle [km, paikka, teksti]. Lähteet on katsottu 29.12.2026."""
+"""Tarkemmat suunnitelmat. kulku: joka päivälle [km, paikka, teksti]. Lähteet on katsottu 29.–30.12.2026."""
 T={}
 T['hauho']=dict(
 kulku=[
@@ -40,3 +40,60 @@ lahteet=[
  ['Vanajavesikeskuksen esite','https://www.vanajavesi.fi/2018/wp-content/uploads/2019/08/Hauho_melontareitti.pdf'],
  ['Mäntysaaren virkistysalue','https://hameenvirkistysalueyhdistys.fi/alue/mantysaaren-virkistysalue/'],
  ['Iloranta','https://iloranta.fi/iloranta/yhteystiedot']])
+T['tainionvirta']=dict(
+kulku=[
+ [[0,'Koskenniska, Hartola','Aurinkorannantie 86. Maksuton pysäköinti noin kymmenelle autolle, venelaituri ja nuotiopaikka. Vieressä on uimaranta, jossa on wc.'],
+  [0.5,'Ekonkoski','Heti alussa. Tule oikeanpuoleista väylää ja laske oikeaa laitaa. Rannalla on laavu.'],
+  [2.8,'Kuninkaanportti','Laituri huoltoaseman ja ravintolan kohdalla. Viimeinen helppo paikka ostaa jotain ennen Sysmää.'],
+  [3.6,'Vuoteenkoski ja Koskenniemi','Leppoisa virtapaikka. Heti sen jälkeen vasemmalla on leirintäalueen ranta.'],
+  [5.8,'Vanhanmyllynkoski','Reitin vaikein koski: kiviä, voimakas virta ja lopussa mutka vasemmalle. Nouse rannalle katsomaan tai kanna ohi.'],
+  [6.9,'Hotilankosken pato','Ala hidastaa heti Hotilantien sillan jälkeen ja pysy oikealla. Nouse maihin oikealle. Kyltti on ollut kasvien peitossa. Kanto noin 170 m.'],
+  [7.6,'Keijulankoski','Tauolle laavulle noustaan oikealle ennen koskea. Kosken helpoin väylä kulkee saaren vasemmalta puolelta.'],
+  [11.7,'Kirveskosken pato','Nouse maihin oikealle ennen siltaa. Kanoottia voi uittaa viimeiset 20 m puroa pitkin laiturille. Kanto noin 80 m.'],
+  [12.4,'Pintakivet','Joki näyttää jakautuvan kahtia. Ohita kivet oikealta.'],
+  [14.5,'Harvalanselkä','Ensimmäinen järvi, noin 3 km. Jos tuulee, melo rantaa pitkin.'],
+  [17.4,'Haavistonniemi, ensimmäinen yö','Laavu, nuotiopaikka ja puucee noin 200 m reitin sivussa. Laituri on ollut huono ja puut lopussa, joten ota keitin mukaan.']],
+ [[17.4,'Haavistonniemi','Matka jatkuu vuorotellen järveä ja jokea.'],
+  [19.6,'Muitterinkoski','Karttaan merkitty virtapaikka. Katso vesi ennen laskua.'],
+  [23,'Eno- ja Keihäsjärvi','Kovalla tuulella pysy lähellä rantaa. Kohdassa km 23,2–23,7 on yksityinen luonnonsuojelualue, joten älä pysähdy sen rannalle.'],
+  [26.7,'Nuoramoisten silta','Joki haarautuu kaksi kertaa: valitse aina vasen haara. Alita silta oikealta.'],
+  [27.2,'Maatiaiskosken pato','Toimiva voimalaitos. Nouse maihin oikealle. Paikka on aivan padon lähellä, joten pysy oikeassa reunassa hyvissä ajoin. Kanto noin 30 m.'],
+  [28.5,'Nuoramoisjärvi','Reitin suurin ja avoimin selkä. Jos aallot murtuvat, odota rannalla.'],
+  [30.5,'Rouvasaari, toinen yö','Nuotiopaikka ja puucee, noin 400 m reitin sivussa. Nouse maihin luoteisrannalta. Koillisrannalla on paljon pintakiviä.']],
+ [[30.5,'Rouvasaari','Lähde aamulla, kun järvellä on yleensä tyynempää.'],
+  [32.3,'Joki alkaa','Noin 3 km helppoa jokea ja muutama virtapaikka.'],
+  [34.3,'Virtaan kanoottimaja','Laavu ja nuotiopaikka melojille. Hyvä tauko ennen Virtaankoskea ja varapaikka toiseksi yöksi.'],
+  [35.2,'Virtaankoski','Pato purettiin keväällä 2025. Tilalla on pohjapato ja noin 300 m koskea, jossa vesi putoaa noin 4 m. Nouse maihin vasemmalle hyvissä ajoin ja katso koski. Suosittelen kantamaan ohi, jos teillä ei ole koskikokemusta.'],
+  [36.3,'Järviosuus Sysmään','Noin 6,6 km rantaa pitkin. Matkalla ei ole yleisiä taukopaikkoja, ja vastatuulessa tämä on raskas.'],
+  [43.1,'Camping Sysmä','Huitilantie 3. Ranta, uimala, wc ja sauna kesällä. Ruokakaupat ovat noin kilometrin päässä.']]],
+lisa=[
+ ['Vanhat esitteet','Reittiesitteissä Virtaankoskella on vielä pato ja noin 50 m:n kanto vasemmalta. Pato on purettu, enkä löytänyt uutta ohjetta kannolle. Kysy se ennen lähtöä.'],
+ ['Kahdella autolla','Vie toinen auto Camping Sysmään. Siirto Koskenniskaan on noin 25 km ja puoli tuntia. Hartolaan ja Sysmään kulkee myös busseja, mutta tarkista vuorot.'],
+ ['Matka Helsingistä','Ajomatka Hartolaan tai Sysmään on noin 180 km ja runsaat kaksi tuntia.'],
+ ['Helpompi versio','Aloita Kirveskoskelta (km 11,7). Alun kosket ja Hotilankosken kanto jäävät pois, ja matkaa on noin 31 km. Selvitä pysäköinti etukäteen.'],
+ ['Lyhyempi loppu','Lopeta Virtaankoskelle (km 35,2), jos järvellä tuulee. Karttaan on merkitty pysäköintialue. Kysy, saako auton jättää sinne.'],
+ ['Sisämajoitus','Krouvin Camping on noin 900 m:n kävelymatkan päässä rannasta Enojärven jälkeen, noin km 22–23. Kesäperjantaisin siellä on tansseja.'],
+ ['Kalastus','Koskissa kalastukseen tarvitaan oma lupa. Virtaankoskella on omat tiukat säännöt, eikä veneestä saa kalastaa.']],
+soita=[
+ ['Virtaankoski','050 535 4357','Saako puhallettavalla laskea, tarvitaanko varaus tai maksu, mistä kannetaan ohi ja saako auton jättää'],
+ ['Camping Sysmä','044 974 9378','Auton jättäminen, telttapaikka ja vuokravälineet'],
+ ['Sysmän tekninen toimi','044 713 4533','Kuka hoitaa Haavistonniemeä ja Rouvasaarta, ja saako siellä yöpyä ja tehdä tulen'],
+ ['Krouvin Camping','0400 497 768','Majoitus ja tarkka rantautumispaikka'],
+ ['Miikka Kähönen, Hartola','0400 196 240','Kanoottivuokraus. Kysy, saako häneltä myös kuljetuksen']],
+maa=[
+ ['Kenen reitti?','Ei Metsähallituksen. Reitti näkyy Metsähallituksen Luontoon.fi-palvelussa, mutta palvelu esittelee myös muiden reittejä. Rekisterissä reitille ei ole merkitty omistajaa.'],
+ ['Rannat','Pääosin tavallisia tiloja, joista useimmat ovat todennäköisesti yksityisten. Omistajien nimet eivät näy avoimissa tiedoissa.'],
+ ['Vesialueet','Ainakin puolet reitistä kulkee yhteisillä alueilla. Niitä hoitavat yleensä osakaskunnat, eli paikalliset maanomistajat yhdessä.'],
+ ['Kunnan paikat','Koskenniskan venesatama ja nuotiopaikka sekä Aurinkorannan, Hartolan keskustan ja Sysmän uimarannat ovat kuntien.'],
+ ['Yöpaikat','Haavistonniemen laavun, Rouvasaaren ja Virtaan kanoottimajan omistajaksi on merkitty "muu", joten lupa pitää kysyä. Haavistonniemen laavu on tavallisen tilan maalla.'],
+ ['Virtaankoski','Kosken kunnosti Sysmän Tainionvirta Oy. Vesialuetta hallinnoi Virtaan osakaskunta.']],
+lahteet=[
+ ['Visit Päijänne, reittikuvaus','https://visitpaijanne.fi/aktiviteetit/retkeilyreitit/tainionvirran-melontareitti-43-km/'],
+ ['Reittiopas ja kartta','https://visitpaijanne.fi/wp-content/uploads/2017/11/Tainionvirta_fieng_web.pdf'],
+ ['Virtaankoski, ajankohtaista','https://www.virtaankoski.fi/ajankohtaista/'],
+ ['Sukellus-Kotka, uusi koski','https://www.sukelluskotka.fi/yritys/paeaeurakoitsijana-virtaankosken-ennallistamishankkeessa'],
+ ['Outdooractive','https://www.outdooractive.com/en/route/canoeing/paeijaet-haeme/tainionvirta-paddling-route-hartola-sysmae/19296764/'],
+ ['Etureppu, retkikertomus','https://etureppu.fi/reissut/1-3-yon-retket/tainionvirta-melontareitti/'],
+ ['Melomalla, retkikertomus 2024','https://www.melomalla.fi/2024/06/helteinen-paiva-tainionvirralla.html'],
+ ['Nelinvoimaa, retkikertomus','https://nelinvoimaa.fi/vieraskyna-tainionvirtaa-meloen/'],
+ ['Liikuntapaikat: LIPAS, Jyväskylän yliopisto','https://www.lipas.fi/']])

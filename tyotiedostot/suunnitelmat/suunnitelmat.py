@@ -30,9 +30,9 @@ r('koskenkylanjoki','varoen','Kaksi päivää yläosan järvillä. Vaikeat koske
 r('taasianjoki','varoen','Kimonkylästä Harsböleen. Harsböle–Tesjoki jätetään väliin, koska se on vaikea. Lopuksi helppo pätkä merelle.',
  [(0,'Kimonkyläntien silta',17.3,'Ennen Lindkoskea',OMA),(17.3,'Ennen Lindkoskea',37.9,'Ennen Harsbölen siltaa',OMA+' Siirry autolla Tesjoelle.'),(46.75,'Tesjoki',52.7,'Krokholmen','Veneluiska ja pysäköinti.')],
  'Auto tarvitaan Harsbölen ja Tesjoen välillä.',['Yöpaikat puuttuvat','Kasvillisuus alkumatkalla kesällä'])
-r('tainionvirta','hyva','Hartolasta Sysmään. Laavuja, helppoja koskia ja lyhyt viimeinen päivä. Neljä patoa kannetaan ohi.',
- [(0,'Koskenniska, Hartola',17.4,'Haavistonniemen laavu','Laavu ja tulipaikka.'),(17.4,'Haavistonniemen laavu',34.3,'Laavu ennen Virtaankoskea','Laavu ja tulipaikka joen rannalla.'),(34.3,'Laavu ennen Virtaankoskea',43.0,'Camping Sysmä','Leirintäalue. Tänne voi jäädä vielä yöksi.')],
- 'Jätä toinen auto Camping Sysmään. Reitti on yli 150 km Helsingistä.',['Laavujen kunto ja puut','Tuuli Joutsjärvellä'])
+r('tainionvirta','hyva','Hartolasta Sysmään jokea ja järviä pitkin. Ensimmäinen yö laavulla, toinen saaressa. Kolme patoa kannetaan ohi, ja Virtaankosken uusi koski katsotaan ensin rannalta.',
+ [(0,'Koskenniska, Hartola',17.4,'Haavistonniemen laavu','Laavu, nuotiopaikka ja puucee. Pisin päivä, joten lähde aamulla.'),(17.4,'Haavistonniemen laavu',30.5,'Rouvasaari','Saari Nuoramoisjärvellä. Nuotiopaikka ja puucee.'),(30.5,'Rouvasaari',43.1,'Camping Sysmä','Leirintäalue. Tänne voi jäädä vielä yöksi.')],
+ 'Jätä toinen auto Camping Sysmään. Ajomatka Helsingistä on noin 180 km eli pidempi kuin toivomanne 150 km.',['Saako Haavistonniemessä ja Rouvasaaressa yöpyä ja tehdä tulen?','Saako Virtaankosken laskea, ja mistä se kannetaan ohi?','Tuuliennuste Harvalanselälle, Nuoramoisjärvelle ja Sysmän järviosuudelle','Auton yöpysäköinti Koskenniskassa ja Sysmässä'])
 r('vanajavesi','hyva','Leppäkoskelta Hämeenlinnan läpi Vanajavedelle. Osuudella ei ole yhtään merkittyä patoa tai kantoa, ja laavuja on matkan varrella.',
  [(70.9,'Leppäkosken uimaranta',86.9,'Ämmännokan laavu','Laavu rannalla Harvialassa.'),(86.9,'Ämmännokan laavu',101.9,'Laavu Hämeenlinnan jälkeen','Laavu rannalla lähellä kaupunkia. Varmista yöpyminen.'),(101.9,'Laavu Hämeenlinnan jälkeen',115.9,'Grillikatos Vanajavedellä','Alueella on useita laavuja ja tulipaikkoja.')],
  'Turengissa ja Hämeenlinnassa on juna-asema lähellä jokea.',['Autotie lopetuspaikalle','Tuuli Vanajavedellä'])

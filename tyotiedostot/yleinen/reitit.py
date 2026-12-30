@@ -120,8 +120,8 @@ K["tainionvirta"]=dict(
  vesi=[
   ("Jääsjärvi, Hartola", "14/l148211001y"),
  ],
- intro="Hartolasta Sysmään. Rauhallista jokea, järviä ja kuusi helppoa koskea. Sopii myös aloittelijoille, ja reitillä on useita laavuja. Neljä patoa pitää kantaa ohi. Järvillä kannattaa meloa rantoja pitkin, jos tuulee.",
- lahde="Koskitiedot: Visit Päijänne, Tainionvirran melontareitti 43 km.",
+ intro="Hartolasta Sysmään. Rauhallista jokea, järviä ja kuusi helppoa koskea. Sopii myös aloittelijoille, ja reitillä on useita laavuja. Kolme patoa pitää kantaa ohi. <b>Virtaankosken pato purettiin keväällä 2025</b>, ja tilalla on uusi koski. Katso se rannalta ennen laskua. Järvillä kannattaa meloa rantoja pitkin, jos tuulee.",
+ lahde="Koskitiedot: Visit Päijänne, Tainionvirran melontareitti 43 km. Virtaankoski: virtaankoski.fi ja Sukellus-Kotka.",
  taso="opas",
  osat=[
   ("Koskenniska–Kirveskoski", 0, 11.7),
@@ -144,14 +144,14 @@ K["tainionvirta"]=dict(
   ("Maatiaiskosken pato", 27.22, "carry", "HENGENVAARALLINEN: pato. Joki jakautuu ennen patoa kaksi kertaa: valitse aina vasen puoli. Nuoramoisten silta alitetaan oikealta. Nouse maihin oikealle aivan padon lähellä.", 27.0, 27.35, "Nouse maihin oikealle ennen patoa"),
   ("Virtapaikka ennen laavua", 33.66, "ok", "Merkitty virtapaikaksi OpenStreetMapiin. Tarkkaa kuvausta ei löytynyt.", 33.5, 33.8, "Virtapaikka. Katso ennen laskua"),
   ("Laavun virtapaikka", 34.44, "ok", "Merkitty virtapaikaksi OpenStreetMapiin. Tarkkaa kuvausta ei löytynyt.", 34.3, 34.6, "Virtapaikka. Katso ennen laskua"),
-  ("Virtaankosken pato", 35.24, "carry", "HENGENVAARALLINEN: pato. Nouse maihin vasemmalle. Kantomatka on noin 50 m.", 34.95, 35.45, "Nouse maihin vasemmalle ennen patoa"),
+  ("Virtaankoski", 35.24, "hard", "Pato purettiin keväällä 2025. Tilalla on pohjapato ja uusi, noin 300 m pitkä koski, jossa vesi putoaa noin 4 m. Nouse maihin vasemmalle hyvissä ajoin ja katso koski rannalta. Kanna ohi, jos olet epävarma. Uudelle koskelle ei löytynyt laskuohjetta.", 34.95, 35.6, "Uusi koski. Nouse maihin vasemmalle ja katso ensin"),
   ("Virtapaikka Virtaankosken jälkeen", 36.11, "ok", "Merkitty virtapaikaksi OpenStreetMapiin. Tarkkaa kuvausta ei löytynyt.", 35.95, 36.25, "Virtapaikka. Katso ennen laskua"),
  ],
  ranta=[
   ("Koskenniska, Hartola", 0, "Lähtöpaikka, pysäköinti."),
  ],
  yo=[
-  ("Joutsjärven laavu", 20.5, "Laavu järven rannalla. Paikka on suuntaa antava."),
+  ("Joutsjärven laavu", 20.5, "Mainitaan reittiesitteessä, mutta ei löytynyt liikuntapaikkarekisteristä. Paikka on suuntaa antava."),
  ],
 )
 

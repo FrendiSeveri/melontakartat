@@ -25,7 +25,7 @@ Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
 | `tyotiedostot/<joki>/lib.py` | Jokilinja ja kilometrien laskeminen |
 | `tyotiedostot/<joki>/*.json` | OpenStreetMapista haettu aineisto |
 | `tyotiedostot/suunnitelmat/suunnitelmat.py` | Retkisuunnitelmat: päivät, yöpaikat ja selvitettävät asiat. `suunnitelmat.html` tehdään näistä |
-| `tyotiedostot/suunnitelmat/tarkat.py` | Tarkemmat suunnitelmat reitti kerrallaan (nyt Hauho ja Tainionvirta) |
+| `tyotiedostot/suunnitelmat/tarkat.py` | Tarkemmat suunnitelmat reitti kerrallaan (kaikki 23 reittiä) |
 | `tyotiedostot/suunnitelmat/maa.json` | Maanomistus reiteittäin (Maanmittauslaitoksen kiinteistörajat ja suojelualueet, katsottu 29.12.2026) |
 | `tyotiedostot/suunnitelmat/tausta.py`, `tausta.js` | Päiväkirjan taustakartta: maakunnat (Tilastokeskus, CC BY 4.0), järvet ja paikat (OpenStreetMapin tekijät, ODbL) |
 | `tyotiedostot/suunnitelmat/pohja.html`, `muistio.js` | Suunnitelmasivun ulkoasu. `muistio.js` on vain yksityisessä päiväkirjassa |

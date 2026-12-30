@@ -19,7 +19,7 @@ RAP=[("Karankoski",3.54,"hard","30 m, kivinen ja kapea. Vaikeahko korkeallakin v
 ("Seppälänkoski",8.32,"hard","20 m, vaikeahko. Ohitus vasemmalta, 40 m."),
 ("Santakoski",11.15,"ok","500 m laskettavaa, nopeaa virtaa ja pieniä koskia. Suojelualue."),
 ("Kellokoski ja pato",20.01,"carry","100 m, pudotus 7 m, laskukelvoton. Rantaudu ennen patoa, kanto noin 150 m tehdasalueen läpi."),
-("Kaitarannankoski, Haarajoen pato",29.56,"carry","60 m, pudotus 4 m. Suunniteltu retki päättyy tähän: nouse maihin vasemmalle ennen patoa. Padon purun arvioitiin alkavan kesällä 2027, tarkista tilanne."),
+("Kaitarannankoski, Haarajoen pato",29.56,"carry","60 m, pudotus 4 m. Suunniteltu retki päättyy tähän: nouse maihin vasemmalle ennen patoa. Padon purun piti alkaa kesällä 2026. Valmistumisesta ei löytynyt vahvistusta, tarkista tilanne."),
 ("Keravankoski",40.92,"ok","100 m, helpohko. Varo kiviä loppuosassa. Ohitus etelärannalta (vasen), 100 m. Pohjoisrannalle rantautuminen on kielletty (nuorisovankila)."),
 ("Jaakkolan pohjapato",44.47,"hard","Melo saaren oikealta puolelta. Matalalla vedellä kajakki nostetaan pohjapadon yli."),
 ("Matarinkoski",53.35,"hard","500 m, pudotus noin 6 m, vaativa. Rantaudu ennen pohjapatoa oikealle, kanto 500 m."),
@@ -28,7 +28,7 @@ RAP=[("Karankoski",3.54,"hard","30 m, kivinen ja kapea. Vaikeahko korkeallakin v
 ("Virtapaikka (OSM)",57.24,"hard","OpenStreetMapin mukaan erittäin vaikea virtapaikka ja hankala kiertää. Tarkista rannalta."),
 ("Virtapaikka Hanabölen rantatiellä (OSM)",58.52,"hard","OpenStreetMapin mukaan vaikea virtapaikka. Tarkista rannalta."),
 ("Tikkurilankoski",61.47,"carry","300 m, pudotus 5 m. Melottavissa, mutta hyvin haastava. Ohitus vasenta rantaa, noin 400 m."),
-("Kirkonkylänkoski ja pato",65.92,"carry","Noin 130 m, pudotus 2 m (blogi 2021). Pato oli suunniteltu purettavaksi. Tarkista tilanne ja ohitusreitti paikan päällä."),
+("Kirkonkylänkoski",65.92,"hard","Noin 130 m. Padosta on purettu 10 metrin osuus, ja rannassa on rantautumispaikkoja melojille (Vantaan kaupunki). Uudesta koskesta ei löytynyt melontakuvausta. Katso rannalta ennen laskua."),
 ("Vanhankaupunginkosken pato",74.26,"carry","Pato ja noin 6 m pudotus. ÄLÄ MELO PADOLLE. Nouse maihin viimeistään edeltävillä rantautumispaikoilla.")]
 # Sijaintinäyttö, yksi rivi jokaista RAP-koskea kohti samassa järjestyksessä:
 # (km jossa viimeistään maihin tai kosken alku, km jossa koski loppuu, lyhyt ohje)

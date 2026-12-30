@@ -1,54 +1,31 @@
 {
  "mantyharju-repovesi": {
   "o": "Ei valtion metsämaata, mutta matkalla on valtion suojelumaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Hätälammenkankaan valtion suojelualue on lähellä kohdassa km 26–26,5, juuri ennen toista yöpaikkaa. Tarkista säännöt ennen telttailua.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 2,9–3,2, 10,3–10,5, 35,8–36. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "karjaanjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 3,5–4,2, 4,6–6,2, 18,2–19,3. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "suolajarvi-karijarvi": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita."
-  ]
+  "t": []
  },
  "kymijoki-ita": {
   "o": "Osa rannoista on valtion metsämaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Valtion metsämaata on reitin varrella km 20,8–23,8. Sen käytöstä voi kysyä Metsähallitukselta.",
-   "Kuovinkallion taukopaikka on kunnan.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 16,8–17,3, 18,3–19,3, 19,6–19,8, 21–21,3, 22–22,6, 23,2–23,3, 23,6–24,2. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "siuntionjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 29–29,4, 32,2–32,4, 34,9–37,2. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "paimionjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita."
-  ]
+  "t": []
  },
  "kimola": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Hiidensaaren retkisatama on yhdistyksen.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 6,3–6,5, 7,8–9,1, 11,8–12,1, 29,1–29,5. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "tainionvirta": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
@@ -56,107 +33,59 @@
  },
  "karvianjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 65,7–66. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "keravanjoki": {
   "o": "Ei valtion metsämaata, mutta matkalla on valtion suojelumaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Valtion suojelualueita on kolme: Järvisuon–Ritassaarensuon soidensuojelualue (km 0,3–2,3), Ridasjärven alue (noin km 1) ja Keravanjokikanjonin lehto (km 5,8–16,1). Myös Kaukasin yöpaikka on tällä välillä, joten tarkista suojelualueen säännöt ennen telttailua.",
-   "Matkan varrella on 9 kohtaa, joissa ranta on yksityistä suojelualuetta. Katso kieltotaulut ennen rantautumista."
-  ]
+  "t": []
  },
  "repovesi-verla": {
   "o": "Ei valtion metsämaata, mutta matkalla on valtion suojelumaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Lähtöpaikka on Repoveden kansallispuiston reunalla (km 0–0,5). Puistoa hoitaa Metsähallitus, ja siellä telttaillaan vain merkityillä paikoilla.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 0, 1,2–3,1, 3,7–4, 16,2. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "kymenkaanne": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 16,3–16,7, 26,5–27,3, 30,9–31,4. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "loimijoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Ensimmäisen yön laavu (Nirpanpuisto) on kunnan.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 2,2–2,5. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "valivayla": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita."
-  ]
+  "t": []
  },
  "taasianjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 20–20,2. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "aurajoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 18,7–19,1. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "vantaanjoki": {
   "o": "Ei valtion metsämaata, mutta matkalla on valtion suojelumaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Kaanaan vanhan metsän valtion suojelualue on rannalla km 58,5–59,5. Suunnitellut yöpaikat eivät ole siellä.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 47,3–47,6, 53,1–53,6. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "mustijoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita."
-  ]
+  "t": []
  },
  "porvoonjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 75,4, 89,6–89,7. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "kymijoki-lansi": {
   "o": "Osa rannoista on valtion metsämaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Valtion metsämaata on reitin varrella km 20,5–24,7, ja Valkmusan kansallispuisto on lähellä kohdassa km 26,2–26,5. Toinen yöpaikka on niiden välissä. Metsähallitukselta voi kysyä, saako siellä telttailla.",
-   "Kuovinkallion taukopaikka on kunnan.",
-   "Matkan varrella on 9 kohtaa, joissa ranta on yksityistä suojelualuetta. Katso kieltotaulut ennen rantautumista."
-  ]
+  "t": []
  },
  "vanajavesi": {
   "o": "Ei valtion metsämaata, mutta matkalla on valtion suojelumaata.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Valtion suojelualueita on kaksi: Raimansuo (km 88,3–89,1) ja Miemalanharju (km 89,4–89,8). Suunnitellut yöpaikat eivät ole niillä.",
-   "Ämmännokan laavu on kunnan.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 73,3–75,4, 104,9–105,1, 106,8–107. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "koskenkylanjoki": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",
-  "t": [
-   "Alle 100 metrin päässä reitistä maat ovat pääosin tavallisia tiloja tai kylien yhteisiä alueita. Suurin osa niistä on todennäköisesti yksityisten, ja joukossa voi olla kuntien ja yritysten maita.",
-   "Yksityisiä suojelualueita on reitin varrella kohdissa km 25,7–26,1, 57–58,2, 65,2–66,8. Vältä niillä rantautumista ja telttailua, ellet ole tarkistanut sääntöjä."
-  ]
+  "t": []
  },
  "hauho": {
   "o": "Ei valtion metsämaata suunnitellun reitin varrella.",

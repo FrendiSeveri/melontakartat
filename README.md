@@ -27,6 +27,7 @@ Tarvitset vain Python 3:n. Lisäkirjastoja ei ole.
 | `tyotiedostot/suunnitelmat/suunnitelmat.py` | Retkisuunnitelmat: päivät, yöpaikat ja selvitettävät asiat. `suunnitelmat.html` tehdään näistä |
 | `tyotiedostot/suunnitelmat/tarkat.py` | Tarkemmat suunnitelmat reitti kerrallaan (nyt Hauho) |
 | `tyotiedostot/suunnitelmat/maa.json` | Maanomistus reiteittäin (Maanmittauslaitoksen kiinteistörajat ja suojelualueet, katsottu 29.12.2026) |
+| `tyotiedostot/suunnitelmat/tausta.py`, `tausta.js` | Päiväkirjan taustakartta: maakunnat (Tilastokeskus, CC BY 4.0), järvet ja paikat (OpenStreetMapin tekijät, ODbL) |
 | `tyotiedostot/suunnitelmat/pohja.html`, `muistio.js` | Suunnitelmasivun ulkoasu. `muistio.js` on vain yksityisessä päiväkirjassa |
 | `tyotiedostot/yleinen/reitit.py` | 16 muun reitin kosket, osuudet, tekstit ja vedenkorkeuden linkit |
 | `tyotiedostot/yleinen/build.py` | Tekee kartan yhdestä `reitit.py`:n reitistä |

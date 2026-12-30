@@ -35,9 +35,9 @@ const sat=L.tileLayer(E+'World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,a
 const topo=L.tileLayer(E+'World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Kartta: Esri'});
 const names=L.layerGroup([L.tileLayer(E+'Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,opacity:.75}),L.tileLayer(E+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19})]);
 sat.addTo(map);names.addTo(map);
-const G={};['areas','river','rap','ranta','tauko','juna','uinti','palvelu','nahta','park','bridges'].forEach(k=>G[k]=L.layerGroup());
+map.createPane('joki').style.zIndex=390;const G={};['areas','river','rap','ranta','tauko','juna','uinti','palvelu','nahta','park','bridges'].forEach(k=>G[k]=L.layerGroup());
 A.areas.forEach(a=>a.r.length&&L.polygon(a.r.map(r=>[r]),{color:'#9dff7a',weight:1.5,dashArray:'5 5',fillColor:'#7dff5a',fillOpacity:.13}).bindPopup('<b>'+h(a.n)+'</b><br>Suojelualue. Tarkista säännöt ennen maihinnousua ja leiriytymistä.').addTo(G.areas));
-A.segs.forEach(s=>{L.polyline(s.g,{color:'#001a26',weight:10,opacity:.75}).addTo(G.river);s.l=L.polyline(s.g,{color:s.c,weight:5.5}).bindPopup('<b>'+h(s.t)+'</b>').addTo(G.river);
+A.segs.forEach(s=>{L.polyline(s.g,{pane:'joki',color:'#001a26',weight:10,opacity:.75}).addTo(G.river);s.l=L.polyline(s.g,{pane:'joki',color:s.c,weight:5.5}).bindPopup('<b>'+h(s.t)+'</b>').addTo(G.river);
  let m=0;for(let i=1;i<s.g.length;i++)m+=map.distance(s.g[i-1],s.g[i]);s.k=m/1000});
 A.carry.forEach(g=>L.polyline(g,{color:'#ff3d3d',weight:6}).bindPopup('<b>Kanna ohi</b>').addTo(G.river));
 A.port.forEach(g=>L.polyline(g,{color:'#ff2fd0',weight:4,dashArray:'7 6'}).bindPopup('<b>Kosken ohituspolku</b><br>OpenStreetMapista. Tarkista kulku paikan päällä.').addTo(G.river));
@@ -73,7 +73,7 @@ const showNext=(q,acc,age)=>{const e=$('next');if(!q){e.hidden=true;return}const
  e.innerHTML=(age?'<i style="color:#b3141d">'+h(age)+'</i>':'')+'<b>'+h(v.h)+'</b><i>'+h(v.t)+'</i>'+(v.after?'<small>'+h(v.after)+'</small>':'')+(v.c?'<small>Matka alavirtaan, suuntaa antava. Katso aina itse.</small>':'')};
 // Oma sijainti
 {let id=null,follow=false,pos=null,tm,acc=0,at=0,lost=false;const dotM=L.circleMarker([0,0],{radius:9,color:'#fff',weight:3,fillColor:'#1267e8',fillOpacity:1}),ring=L.circle([0,0],{radius:1,color:'#1267e8',weight:1.5,fillOpacity:.15,interactive:false}),b=document.createElement('button');
-b.className='loc';b.type='button';const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div');d.append(b);L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);
+b.className='loc';b.type='button';const c=L.control({position:'topleft'});c.onAdd=()=>{const d=L.DomUtil.create('div');const v=document.createElement('button');v.className='loc';v.type='button';v.id='viiva';const vp=map.getPane('joki'),vt=()=>v.textContent=vp.style.display?'Näytä jokiviiva':'Piilota jokiviiva';v.onclick=()=>{vp.style.display=vp.style.display?'':'none';map.closePopup();vt()};vt();d.style.cssText='display:flex;gap:8px';d.append(b,v);L.DomEvent.disableClickPropagation(d);return d};c.addTo(map);
 const say=(m,s)=>{clearTimeout(tm);$('msg').textContent=m;if(s)tm=setTimeout(()=>$('msg').textContent='',s*1000)};
 const nx=()=>{const s=Math.round((Date.now()-at)/1000);showNext(pos,acc,lost||s>=60?'Vanha sijainti, päivitetty '+(s<60?s+' s':Math.floor(s/60)+' min')+' sitten':'')};setInterval(()=>{if(pos)nx()},10000);
 const ui=()=>{b.textContent=id===null?'Näytä sijaintini':!pos?'Haetaan sijaintia…':follow?'Piilota sijaintini':'Keskitä sijaintiini';b.setAttribute('aria-pressed',id!==null)};

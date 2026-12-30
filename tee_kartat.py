@@ -13,6 +13,13 @@ VIEWPORT = '<meta name="viewport"'
 NOINDEX = '<meta name="robots" content="noindex">'
 
 def tee(joki):
+    tulos = rakenna(joki)
+    if tulos.startswith("valmis"):  # Päiväkirja-nappi avaa päiväkirjan saman reitin kohdalta
+        p = JUURI / f"{joki}.html"
+        p.write_text(p.read_text("utf-8").replace("/*SLUG*/", joki), "utf-8")
+    return tulos
+
+def rakenna(joki):
     if joki in REITIT:
         r = subprocess.run([sys.executable, "-X", "utf8", "build.py", joki], cwd=YLEINEN, capture_output=True, text=True, encoding="utf-8")
         return f"VIRHE {joki}:\n{r.stderr}" if r.returncode else f"valmis: {joki}"
